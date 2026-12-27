@@ -1,0 +1,213 @@
+{
+  "p0_holdout_audit": {
+    "total_p0_holdout": 4305,
+    "direct_p0_match": 225,
+    "near_p0_flagged": 527,
+    "blocked_by_l3_taint": {
+      "l3_has_near_p0": 422,
+      "l3_has_p0_match": 371
+    },
+    "blocked_by_quality_flag_top10": {
+      "p0_holdout|multiple_targets": 320,
+      "p0_holdout|alpha_review": 260,
+      "p0_holdout|color_review": 175,
+      "p0_holdout|alpha_review|layout_review": 65,
+      "p0_holdout|layout_review": 64,
+      "p0_holdout|multiple_targets|alpha_review|layout_review": 64,
+      "p0_holdout|multiple_targets|color_review|weak_signal": 41,
+      "p0_holdout|alpha_review|color_review|weak_signal": 40,
+      "p0_holdout|multiple_targets|alpha_review": 37,
+      "p0_holdout|alpha_review|weak_signal": 31
+    },
+    "recoverable_clean_total": 2283,
+    "recoverable_by_route": {
+      "new-block": 646,
+      "new-item": 582,
+      "gt5-item": 901,
+      "gt5-block": 154
+    },
+    "recoverable_by_category": {
+      "block": 800,
+      "item": 1483
+    },
+    "note": "Candidates pass P2 quality checks AND belong to l3 families with ZERO direct p0_match, ZERO near_p0, and ZERO overlap with old P2 val/test l3. They MUST be re-verified at pixel level (perceptual/LR-mask/HR-hash vs P0 and old val/test) before creating P7.9 split v2."
+  },
+  "material_series_clean": {
+    "current_p2_train": {
+      "rows": 159,
+      "materials": 126,
+      "ge2_forms": 9,
+      "ge3_forms": 2,
+      "ge4_forms": 1,
+      "key_forms": {
+        "ingot": 2,
+        "plate": 8,
+        "stick": 9,
+        "dust": 1,
+        "nugget": 9,
+        "gear": 3,
+        "geargt": 1,
+        "geargtsmall": 1,
+        "block": 64,
+        "ore": 25,
+        "pipe": 14,
+        "screw": 1
+      }
+    },
+    "recoverable_from_p0_transitive": {
+      "rows": 463,
+      "materials": 206,
+      "ge2_forms": 28,
+      "ge3_forms": 25,
+      "ge4_forms": 24,
+      "key_forms": {
+        "ingot": 1,
+        "plate": 6,
+        "stick": 24,
+        "dust": 8,
+        "nugget": 9,
+        "geargt": 3,
+        "geargtsmall": 4,
+        "block": 152,
+        "ore": 11,
+        "pipe": 4,
+        "screw": 11
+      }
+    },
+    "projected_train_plus_recoverable": {
+      "rows": 622,
+      "materials": 324,
+      "ge2_forms": 37,
+      "ge3_forms": 27,
+      "ge4_forms": 24,
+      "key_forms": {
+        "ingot": 3,
+        "plate": 14,
+        "stick": 33,
+        "dust": 9,
+        "nugget": 18,
+        "gear": 3,
+        "geargt": 4,
+        "geargtsmall": 5,
+        "block": 216,
+        "ore": 36,
+        "pipe": 18,
+        "screw": 12
+      }
+    },
+    "p0_holdout_clean_breakdown": {
+      "recoverable_clean": 463,
+      "quality_flag_multiple_targets": 92,
+      "l3_has_near_p0": 65,
+      "l3_has_p0_match": 17,
+      "quality_flag_layout_review": 19,
+      "quality_flag_multiple_targets|color_review": 14,
+      "quality_flag_multiple_targets|layout_review": 2,
+      "quality_flag_multiple_targets|color_review|layout_review": 15,
+      "quality_flag_color_review": 15,
+      "quality_flag_color_review|layout_review": 4
+    }
+  },
+  "gt_materialicons": {
+    "total": 5782,
+    "by_split": {
+      "excluded": 3464,
+      "separate": 179,
+      "p0_holdout": 1940,
+      "train": 55,
+      "review": 113,
+      "validation": 8,
+      "duplicate": 14,
+      "test": 9
+    },
+    "lr_only": 2400,
+    "hr_only": 850,
+    "recoverable_clean_transitive": 870
+  },
+  "oof_5fold_isolation": {
+    "new-item": {
+      "n_rows": 4438,
+      "n_l3": 2241,
+      "n_lock": 1869,
+      "l3_5fold_cross_lock_groups": 150,
+      "l3_5fold_cross_lock_images": 2045,
+      "fold_sizes": {
+        "0": 874,
+        "1": 723,
+        "2": 913,
+        "3": 1008,
+        "4": 920
+      },
+      "cross_fold_groups": {
+        "lock": 0,
+        "l3": 0,
+        "lr": 0,
+        "hr": 0
+      },
+      "manifest": "reports/v9/p79/oof_5fold_lock_new-item.csv"
+    },
+    "gt5-item": {
+      "n_rows": 434,
+      "n_l3": 203,
+      "n_lock": 152,
+      "l3_5fold_cross_lock_groups": 26,
+      "l3_5fold_cross_lock_images": 167,
+      "fold_sizes": {
+        "0": 72,
+        "1": 126,
+        "2": 72,
+        "3": 78,
+        "4": 86
+      },
+      "cross_fold_groups": {
+        "lock": 0,
+        "l3": 0,
+        "lr": 0,
+        "hr": 0
+      },
+      "manifest": "reports/v9/p79/oof_5fold_lock_gt5-item.csv"
+    },
+    "new-block": {
+      "n_rows": 4170,
+      "n_l3": 2939,
+      "n_lock": 2500,
+      "l3_5fold_cross_lock_groups": 127,
+      "l3_5fold_cross_lock_images": 1159,
+      "fold_sizes": {
+        "0": 852,
+        "1": 792,
+        "2": 826,
+        "3": 907,
+        "4": 793
+      },
+      "cross_fold_groups": {
+        "lock": 0,
+        "l3": 0,
+        "lr": 0,
+        "hr": 0
+      },
+      "manifest": "reports/v9/p79/oof_5fold_lock_new-block.csv"
+    },
+    "gt5-block": {
+      "n_rows": 161,
+      "n_l3": 112,
+      "n_lock": 89,
+      "l3_5fold_cross_lock_groups": 14,
+      "l3_5fold_cross_lock_images": 66,
+      "fold_sizes": {
+        "0": 31,
+        "1": 33,
+        "2": 36,
+        "3": 28,
+        "4": 33
+      },
+      "cross_fold_groups": {
+        "lock": 0,
+        "l3": 0,
+        "lr": 0,
+        "hr": 0
+      },
+      "manifest": "reports/v9/p79/oof_5fold_lock_gt5-block.csv"
+    }
+  }
+}

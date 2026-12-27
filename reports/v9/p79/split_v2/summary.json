@@ -1,0 +1,127 @@
+{
+  "version": "p7.9-split-v2",
+  "policy": {
+    "old_p2_preserved": true,
+    "validation_v2_identical_to_p2": true,
+    "test_v2_identical_to_p2": true,
+    "ingot_l3_2082_10285_kept_quarantined": true,
+    "ingot_p0_blocked_rows": 88,
+    "note": "Recovered rows with requires_pixel_verify=1 were not listed in item/block-families.csv.gz and MUST pass pixel-level SHA/IoU/similarity verification against P0 and old val/test on the archive/Colab before entering real GPU training."
+  },
+  "counts": {
+    "train_p2_orig": 9203,
+    "recovered_added": 2283,
+    "recovered_with_family_hashes": 1811,
+    "recovered_requires_pixel_verify": 472,
+    "train_v2_total": 11486,
+    "validation_v2_total": 1152,
+    "test_v2_total": 1150,
+    "rejected_p0_rows": {
+      "quality_flag": 1229,
+      "l3_has_near_p0": 422,
+      "l3_has_p0_match": 371
+    }
+  },
+  "sha256": {
+    "train_v2.csv.gz": "5ec408eec442998e7e19e45fec815d47ea265725b09e1db582c55b30ed45a1a6",
+    "validation_v2.csv.gz": "7e27c43b4b7f7029b47944b8a2d6d736de8e908e6f56cbdc0f57ff19edfdeca0",
+    "test_v2.csv.gz": "b6d7255f0b1a12bd542e81cde687e0f9145f76f7e6329d47d222122a6df3cb68"
+  },
+  "isolation_assertions": {
+    "train_v2_vs_val_v2": {
+      "key": 0,
+      "l3": 0,
+      "lr_known": 0,
+      "hr_known": 0
+    },
+    "train_v2_vs_test_v2": {
+      "key": 0,
+      "l3": 0,
+      "lr_known": 0,
+      "hr_known": 0
+    },
+    "ingot_l3_2082_10285_leaked_to_train_v2": 0
+  },
+  "routes": {
+    "new-item": {
+      "total": 5020,
+      "p2_train": 4438,
+      "recovered": 582,
+      "fold_sizes": {
+        "0": 1068,
+        "1": 834,
+        "2": 1010,
+        "3": 1020,
+        "4": 1088
+      },
+      "cross_fold_leaks": {
+        "fold_group": 0,
+        "l3": 0,
+        "lr": 0,
+        "hr": 0,
+        "p2_orig_lock": 0
+      },
+      "manifest": "reports/v9/p79/split_v2/oof_5fold_v2_new-item.csv"
+    },
+    "gt5-item": {
+      "total": 1335,
+      "p2_train": 434,
+      "recovered": 901,
+      "fold_sizes": {
+        "0": 344,
+        "1": 282,
+        "2": 272,
+        "3": 209,
+        "4": 228
+      },
+      "cross_fold_leaks": {
+        "fold_group": 0,
+        "l3": 0,
+        "lr": 0,
+        "hr": 0,
+        "p2_orig_lock": 0
+      },
+      "manifest": "reports/v9/p79/split_v2/oof_5fold_v2_gt5-item.csv"
+    },
+    "new-block": {
+      "total": 4816,
+      "p2_train": 4170,
+      "recovered": 646,
+      "fold_sizes": {
+        "0": 1048,
+        "1": 878,
+        "2": 1124,
+        "3": 861,
+        "4": 905
+      },
+      "cross_fold_leaks": {
+        "fold_group": 0,
+        "l3": 0,
+        "lr": 0,
+        "hr": 0,
+        "p2_orig_lock": 0
+      },
+      "manifest": "reports/v9/p79/split_v2/oof_5fold_v2_new-block.csv"
+    },
+    "gt5-block": {
+      "total": 315,
+      "p2_train": 161,
+      "recovered": 154,
+      "fold_sizes": {
+        "0": 66,
+        "1": 36,
+        "2": 42,
+        "3": 62,
+        "4": 109
+      },
+      "cross_fold_leaks": {
+        "fold_group": 0,
+        "l3": 0,
+        "lr": 0,
+        "hr": 0,
+        "p2_orig_lock": 0
+      },
+      "manifest": "reports/v9/p79/split_v2/oof_5fold_v2_gt5-block.csv"
+    }
+  }
+}
