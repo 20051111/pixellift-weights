@@ -1,0 +1,195 @@
+{
+  "basic_overlay": {
+    "status": {
+      "animation": 8,
+      "hr_only": 41,
+      "lr_only": 43,
+      "size_review": 39,
+      "static_16": 141,
+      "transparent": 26
+    },
+    "templates": {
+      "l1": {
+        "shared_groups": 12,
+        "shared_paths": 30,
+        "variant_groups": 2,
+        "variant_paths": 5
+      },
+      "l2": {
+        "shared_groups": 17,
+        "shared_paths": 43,
+        "variant_groups": 7,
+        "variant_paths": 17
+      },
+      "l3": {
+        "shared_groups": 18,
+        "shared_paths": 47,
+        "variant_groups": 8,
+        "variant_paths": 21
+      }
+    }
+  },
+  "casing": {
+    "status": {
+      "lr_only": 195,
+      "size_review": 4,
+      "static_16": 64
+    },
+    "templates": {
+      "l1": {
+        "shared_groups": 0,
+        "shared_paths": 0,
+        "variant_groups": 0,
+        "variant_paths": 0
+      },
+      "l2": {
+        "shared_groups": 9,
+        "shared_paths": 31,
+        "variant_groups": 9,
+        "variant_paths": 31
+      },
+      "l3": {
+        "shared_groups": 9,
+        "shared_paths": 33,
+        "variant_groups": 9,
+        "variant_paths": 33
+      }
+    }
+  },
+  "coil": {
+    "status": {
+      "animation": 6,
+      "lr_only": 6,
+      "metadata_review": 3,
+      "size_review": 5,
+      "static_16": 32
+    },
+    "templates": {
+      "l1": {
+        "shared_groups": 0,
+        "shared_paths": 0,
+        "variant_groups": 0,
+        "variant_paths": 0
+      },
+      "l2": {
+        "shared_groups": 10,
+        "shared_paths": 27,
+        "variant_groups": 10,
+        "variant_paths": 27
+      },
+      "l3": {
+        "shared_groups": 8,
+        "shared_paths": 27,
+        "variant_groups": 8,
+        "variant_paths": 27
+      }
+    }
+  },
+  "hatch": {
+    "status": {
+      "lr_only": 50,
+      "static_16": 1
+    },
+    "templates": {
+      "l1": {
+        "shared_groups": 0,
+        "shared_paths": 0,
+        "variant_groups": 0,
+        "variant_paths": 0
+      },
+      "l2": {
+        "shared_groups": 0,
+        "shared_paths": 0,
+        "variant_groups": 0,
+        "variant_paths": 0
+      },
+      "l3": {
+        "shared_groups": 0,
+        "shared_paths": 0,
+        "variant_groups": 0,
+        "variant_paths": 0
+      }
+    }
+  },
+  "other_machine": {
+    "status": {
+      "lr_only": 6,
+      "static_16": 13
+    },
+    "templates": {
+      "l1": {
+        "shared_groups": 3,
+        "shared_paths": 10,
+        "variant_groups": 0,
+        "variant_paths": 0
+      },
+      "l2": {
+        "shared_groups": 2,
+        "shared_paths": 10,
+        "variant_groups": 1,
+        "variant_paths": 8
+      },
+      "l3": {
+        "shared_groups": 2,
+        "shared_paths": 10,
+        "variant_groups": 1,
+        "variant_paths": 8
+      }
+    }
+  },
+  "other_overlay": {
+    "status": {
+      "animation": 11,
+      "lr_only": 169,
+      "size_review": 11,
+      "static_16": 103,
+      "transparent": 5
+    },
+    "templates": {
+      "l1": {
+        "shared_groups": 7,
+        "shared_paths": 70,
+        "variant_groups": 1,
+        "variant_paths": 2
+      },
+      "l2": {
+        "shared_groups": 8,
+        "shared_paths": 72,
+        "variant_groups": 2,
+        "variant_paths": 4
+      },
+      "l3": {
+        "shared_groups": 10,
+        "shared_paths": 76,
+        "variant_groups": 4,
+        "variant_paths": 8
+      }
+    }
+  },
+  "tier_face": {
+    "status": {
+      "lr_only": 3,
+      "static_16": 45
+    },
+    "templates": {
+      "l1": {
+        "shared_groups": 0,
+        "shared_paths": 0,
+        "variant_groups": 0,
+        "variant_paths": 0
+      },
+      "l2": {
+        "shared_groups": 3,
+        "shared_paths": 6,
+        "variant_groups": 3,
+        "variant_paths": 6
+      },
+      "l3": {
+        "shared_groups": 6,
+        "shared_paths": 12,
+        "variant_groups": 6,
+        "variant_paths": 12
+      }
+    }
+  }
+}

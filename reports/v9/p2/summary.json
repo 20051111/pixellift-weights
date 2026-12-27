@@ -1,0 +1,98 @@
+{
+  "all_reasons": {
+    "alpha_review": 2964,
+    "color_review": 1568,
+    "duplicate": 461,
+    "layout_review": 2556,
+    "multiple_targets": 1748,
+    "nearest": 67,
+    "p0_holdout": 4255,
+    "pass": 11505,
+    "weak_signal": 225
+  },
+  "by_type": {
+    "block": {
+      "l1": {
+        "shared_groups": 635,
+        "shared_paths": 2149,
+        "variant_groups": 366,
+        "variant_paths": 1357
+      },
+      "l2": {
+        "shared_groups": 1145,
+        "shared_paths": 4171,
+        "variant_groups": 893,
+        "variant_paths": 3488
+      },
+      "l3": {
+        "shared_groups": 1357,
+        "shared_paths": 5014,
+        "variant_groups": 1063,
+        "variant_paths": 4254
+      }
+    },
+    "item": {
+      "l1": {
+        "shared_groups": 887,
+        "shared_paths": 4582,
+        "variant_groups": 535,
+        "variant_paths": 3332
+      },
+      "l2": {
+        "shared_groups": 1427,
+        "shared_paths": 7731,
+        "variant_groups": 1220,
+        "variant_paths": 6950
+      },
+      "l3": {
+        "shared_groups": 1513,
+        "shared_paths": 8138,
+        "variant_groups": 1321,
+        "variant_paths": 7398
+      }
+    }
+  },
+  "checks": {
+    "check_gui_metadata": 44,
+    "check_timeline": 138,
+    "component_review": 1364,
+    "matching_timeline": 937,
+    "readable_without_profile": 67
+  },
+  "largest_holdout": 1787,
+  "machine_paths": 1030,
+  "machine_static": 399,
+  "p1_rows": 58262,
+  "split_totals": {
+    "test": {
+      "A_block": 79,
+      "A_item": 66,
+      "B_block": 462,
+      "B_item": 543
+    },
+    "train": {
+      "A_block": 636,
+      "A_item": 524,
+      "B_block": 3695,
+      "B_item": 4348
+    },
+    "validation": {
+      "A_block": 80,
+      "A_item": 66,
+      "B_block": 462,
+      "B_item": 544
+    }
+  },
+  "static": 21231,
+  "status": {
+    "duplicate": 461,
+    "p0_holdout": 4255,
+    "review": 5010,
+    "test": 1150,
+    "train": 9203,
+    "validation": 1152
+  },
+  "train_templates": 5479,
+  "usable": 11505,
+  "usable_locks": 5727
+}

@@ -1,0 +1,20 @@
+{
+  "gt": {
+    "paths": 48,
+    "shared_inputs": 16,
+    "shared_targets": 15,
+    "tiers": 16
+  },
+  "known_split_collisions": 0,
+  "matches": 105245,
+  "sample": {
+    "test": 64,
+    "train": 64,
+    "validation": 64
+  },
+  "splits": {
+    "test": 1150,
+    "train": 9203,
+    "validation": 1152
+  }
+}
