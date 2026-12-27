@@ -1,0 +1,1006 @@
+{
+  "gt5-block": {
+    "tune": {
+      "train": 161,
+      "val": 23,
+      "steps": 128,
+      "done": true,
+      "stale": 2,
+      "peak_MiB": 198.4,
+      "baseline_family_mae": 10.2373,
+      "baseline_mae": 10.4184,
+      "baseline_nearest": 12.6108,
+      "baseline_edge": 5.9245,
+      "baseline_seam": 8.688,
+      "baseline_speckle": 0.0832,
+      "baseline_alpha": 0.0,
+      "baseline_tile": null,
+      "baseline_A": null,
+      "baseline_B": {
+        "alpha": 0.0,
+        "count": 23,
+        "edge": 5.924542870210565,
+        "mae": 10.418393718159717,
+        "nearest": 12.610765918441441,
+        "seam": 8.688009685148364,
+        "speckle": 0.08319887773984153
+      },
+      "best_step": 64,
+      "best_family_mae": 11.4949,
+      "best_mae": 11.4881,
+      "best_edge": 6.5661,
+      "best_seam": 9.5391,
+      "best_speckle": 0.1322,
+      "best_alpha": 0.0,
+      "better": 4,
+      "worse": 13,
+      "best_tile": null,
+      "best_A": null,
+      "best_B": {
+        "alpha": 0.0,
+        "count": 23,
+        "edge": 6.566082837788955,
+        "mae": 11.488058486710424,
+        "nearest": 12.610765918441441,
+        "seam": 9.539062720278036,
+        "speckle": 0.13222868529998738
+      },
+      "history": [
+        {
+          "step": 32,
+          "family_mae": 11.6527,
+          "mae": 11.7211,
+          "better": 6,
+          "worse": 11
+        },
+        {
+          "step": 64,
+          "family_mae": 11.4949,
+          "mae": 11.4881,
+          "better": 4,
+          "worse": 13
+        },
+        {
+          "step": 96,
+          "family_mae": 11.5365,
+          "mae": 11.6151,
+          "better": 4,
+          "worse": 16
+        },
+        {
+          "step": 128,
+          "family_mae": 11.7587,
+          "mae": 11.7332,
+          "better": 4,
+          "worse": 14
+        }
+      ]
+    },
+    "scratch": {
+      "train": 161,
+      "val": 23,
+      "steps": 128,
+      "done": true,
+      "stale": 3,
+      "peak_MiB": 198.4,
+      "baseline_family_mae": 10.2373,
+      "baseline_mae": 10.4184,
+      "baseline_nearest": 12.6108,
+      "baseline_edge": 5.9245,
+      "baseline_seam": 8.688,
+      "baseline_speckle": 0.0832,
+      "baseline_alpha": 0.0,
+      "baseline_tile": null,
+      "baseline_A": null,
+      "baseline_B": {
+        "alpha": 0.0,
+        "count": 23,
+        "edge": 5.924542870210565,
+        "mae": 10.418393718159717,
+        "nearest": 12.610765918441441,
+        "seam": 8.688009685148364,
+        "speckle": 0.08319887773984153
+      },
+      "best_step": 32,
+      "best_family_mae": 12.3166,
+      "best_mae": 12.5225,
+      "best_edge": 6.4424,
+      "best_seam": 10.6568,
+      "best_speckle": 0.0342,
+      "best_alpha": 0.0,
+      "better": 4,
+      "worse": 19,
+      "best_tile": null,
+      "best_A": null,
+      "best_B": {
+        "alpha": 0.0,
+        "count": 23,
+        "edge": 6.442381392354551,
+        "mae": 12.522482281145843,
+        "nearest": 12.610765918441441,
+        "seam": 10.656759729851847,
+        "speckle": 0.034179688228861145
+      },
+      "history": [
+        {
+          "step": 32,
+          "family_mae": 12.3166,
+          "mae": 12.5225,
+          "better": 4,
+          "worse": 19
+        },
+        {
+          "step": 64,
+          "family_mae": 12.5379,
+          "mae": 12.8019,
+          "better": 4,
+          "worse": 19
+        },
+        {
+          "step": 96,
+          "family_mae": 12.334,
+          "mae": 12.5098,
+          "better": 3,
+          "worse": 17
+        },
+        {
+          "step": 128,
+          "family_mae": 12.339,
+          "mae": 12.5281,
+          "better": 4,
+          "worse": 18
+        }
+      ]
+    },
+    "axis": {
+      "train": 161,
+      "val": 23,
+      "steps": 128,
+      "done": true,
+      "stale": 2,
+      "peak_MiB": 198.4,
+      "baseline_family_mae": 10.2373,
+      "baseline_mae": 10.4184,
+      "baseline_nearest": 12.6108,
+      "baseline_edge": 5.9245,
+      "baseline_seam": 8.688,
+      "baseline_speckle": 0.0832,
+      "baseline_alpha": 0.0,
+      "baseline_tile": null,
+      "baseline_A": null,
+      "baseline_B": {
+        "alpha": 0.0,
+        "count": 23,
+        "edge": 5.924542870210565,
+        "mae": 10.418393718159717,
+        "nearest": 12.610765918441441,
+        "seam": 8.688009685148364,
+        "speckle": 0.08319887773984153
+      },
+      "best_step": 64,
+      "best_family_mae": 11.4995,
+      "best_mae": 11.506,
+      "best_edge": 6.5538,
+      "best_seam": 9.6252,
+      "best_speckle": 0.1336,
+      "best_alpha": 0.0,
+      "better": 4,
+      "worse": 13,
+      "best_tile": null,
+      "best_A": null,
+      "best_B": {
+        "alpha": 0.0,
+        "count": 23,
+        "edge": 6.5537723639737,
+        "mae": 11.506018838156825,
+        "nearest": 12.610765918441441,
+        "seam": 9.625170077966606,
+        "speckle": 0.1335555355509986
+      },
+      "history": [
+        {
+          "step": 32,
+          "family_mae": 11.7074,
+          "mae": 11.7622,
+          "better": 6,
+          "worse": 11
+        },
+        {
+          "step": 64,
+          "family_mae": 11.4995,
+          "mae": 11.506,
+          "better": 4,
+          "worse": 13
+        },
+        {
+          "step": 96,
+          "family_mae": 11.5569,
+          "mae": 11.661,
+          "better": 4,
+          "worse": 17
+        },
+        {
+          "step": 128,
+          "family_mae": 11.716,
+          "mae": 11.6883,
+          "better": 4,
+          "worse": 13
+        }
+      ]
+    }
+  },
+  "gt5-item": {
+    "tune": {
+      "train": 434,
+      "val": 94,
+      "steps": 128,
+      "done": true,
+      "stale": 3,
+      "peak_MiB": 198.4,
+      "baseline_family_mae": 10.5299,
+      "baseline_mae": 12.4343,
+      "baseline_nearest": 16.5699,
+      "baseline_edge": 13.2382,
+      "baseline_seam": 2.364,
+      "baseline_speckle": 0.2405,
+      "baseline_alpha": 8.0885,
+      "baseline_tile": null,
+      "baseline_A": null,
+      "baseline_B": {
+        "alpha": 8.088462017952128,
+        "count": 94,
+        "edge": 13.238176180961284,
+        "mae": 12.434260322692547,
+        "nearest": 16.56994518954703,
+        "seam": 2.3640319999465915,
+        "speckle": 0.24054084973350326
+      },
+      "best_step": 32,
+      "best_family_mae": 10.7548,
+      "best_mae": 12.7037,
+      "best_edge": 13.2526,
+      "best_seam": 2.3562,
+      "best_speckle": 0.2287,
+      "best_alpha": 7.9772,
+      "better": 26,
+      "worse": 67,
+      "best_tile": null,
+      "best_A": null,
+      "best_B": {
+        "alpha": 7.977196226728723,
+        "count": 94,
+        "edge": 13.252625485684009,
+        "mae": 12.703656324680816,
+        "nearest": 16.56994518954703,
+        "seam": 2.3561779517046313,
+        "speckle": 0.22872080525539398
+      },
+      "history": [
+        {
+          "step": 32,
+          "family_mae": 10.7548,
+          "mae": 12.7037,
+          "better": 26,
+          "worse": 67
+        },
+        {
+          "step": 64,
+          "family_mae": 10.989,
+          "mae": 13.1569,
+          "better": 18,
+          "worse": 76
+        },
+        {
+          "step": 96,
+          "family_mae": 10.9585,
+          "mae": 13.3063,
+          "better": 30,
+          "worse": 63
+        },
+        {
+          "step": 128,
+          "family_mae": 11.0252,
+          "mae": 13.0983,
+          "better": 33,
+          "worse": 60
+        }
+      ]
+    },
+    "scratch": {
+      "train": 434,
+      "val": 94,
+      "steps": 128,
+      "done": true,
+      "stale": 1,
+      "peak_MiB": 198.4,
+      "baseline_family_mae": 10.5299,
+      "baseline_mae": 12.4343,
+      "baseline_nearest": 16.5699,
+      "baseline_edge": 13.2382,
+      "baseline_seam": 2.364,
+      "baseline_speckle": 0.2405,
+      "baseline_alpha": 8.0885,
+      "baseline_tile": null,
+      "baseline_A": null,
+      "baseline_B": {
+        "alpha": 8.088462017952128,
+        "count": 94,
+        "edge": 13.238176180961284,
+        "mae": 12.434260322692547,
+        "nearest": 16.56994518954703,
+        "seam": 2.3640319999465915,
+        "speckle": 0.24054084973350326
+      },
+      "best_step": 96,
+      "best_family_mae": 12.0527,
+      "best_mae": 16.4882,
+      "best_edge": 16.477,
+      "best_seam": 2.3506,
+      "best_speckle": 0.0096,
+      "best_alpha": 8.454,
+      "better": 22,
+      "worse": 71,
+      "best_tile": null,
+      "best_A": null,
+      "best_B": {
+        "alpha": 8.45404961768617,
+        "count": 94,
+        "edge": 16.47697081337584,
+        "mae": 16.488230624097458,
+        "nearest": 16.56994518954703,
+        "seam": 2.3506095019030444,
+        "speckle": 0.009589011929532949
+      },
+      "history": [
+        {
+          "step": 32,
+          "family_mae": 12.1699,
+          "mae": 16.6118,
+          "better": 19,
+          "worse": 75
+        },
+        {
+          "step": 64,
+          "family_mae": 12.0818,
+          "mae": 16.4447,
+          "better": 23,
+          "worse": 71
+        },
+        {
+          "step": 96,
+          "family_mae": 12.0527,
+          "mae": 16.4882,
+          "better": 22,
+          "worse": 71
+        },
+        {
+          "step": 128,
+          "family_mae": 12.1125,
+          "mae": 16.3516,
+          "better": 13,
+          "worse": 81
+        }
+      ]
+    }
+  },
+  "new-block": {
+    "tune": {
+      "train": 4170,
+      "val": 519,
+      "steps": 128,
+      "done": true,
+      "stale": 2,
+      "peak_MiB": 198.4,
+      "baseline_family_mae": 7.6889,
+      "baseline_mae": 7.7914,
+      "baseline_nearest": 8.2587,
+      "baseline_edge": 7.8491,
+      "baseline_seam": 6.6866,
+      "baseline_speckle": 0.0945,
+      "baseline_alpha": 2.8332,
+      "baseline_tile": {
+        "alpha": 0.0,
+        "count": 5,
+        "edge": 2.6089467465877534,
+        "mae": 2.552343726158142,
+        "nearest": 2.605273425579071,
+        "seam": 1.6289063572883606,
+        "speckle": 0.0074218744179233905
+      },
+      "baseline_A": {
+        "alpha": 2.8326416015625,
+        "count": 80,
+        "edge": 8.560105788335203,
+        "mae": 7.149325759708882,
+        "nearest": 7.366317926347255,
+        "seam": 5.3779298771172765,
+        "speckle": 0.060415650745198946
+      },
+      "baseline_B": {
+        "alpha": 2.8332547380462723,
+        "count": 439,
+        "edge": 7.719558294786136,
+        "mae": 7.908387195098305,
+        "nearest": 8.421352252016238,
+        "seam": 6.9250634100550945,
+        "speckle": 0.10067374861460675
+      },
+      "best_step": 64,
+      "best_family_mae": 7.6762,
+      "best_mae": 7.9119,
+      "best_edge": 7.9785,
+      "best_seam": 6.6806,
+      "best_speckle": 0.0853,
+      "best_alpha": 2.8332,
+      "better": 205,
+      "worse": 250,
+      "best_tile": {
+        "alpha": 0.0,
+        "count": 5,
+        "edge": 2.5370968878269196,
+        "mae": 2.4464355230331423,
+        "nearest": 2.605273425579071,
+        "seam": 1.6390626072883605,
+        "speckle": 0.0065917961299419405
+      },
+      "best_A": {
+        "alpha": 2.8326416015625,
+        "count": 80,
+        "edge": 8.333855307474732,
+        "mae": 6.910305965691805,
+        "nearest": 7.366317926347255,
+        "seam": 5.289746305719018,
+        "speckle": 0.055041505323424646
+      },
+      "best_B": {
+        "alpha": 2.8332547380462723,
+        "count": 439,
+        "edge": 7.913751982508868,
+        "mae": 8.094422883207747,
+        "nearest": 8.421352252016238,
+        "seam": 6.934058492793622,
+        "speckle": 0.0908109453277517
+      },
+      "history": [
+        {
+          "step": 32,
+          "family_mae": 7.7368,
+          "mae": 7.9352,
+          "better": 165,
+          "worse": 276
+        },
+        {
+          "step": 64,
+          "family_mae": 7.6762,
+          "mae": 7.9119,
+          "better": 205,
+          "worse": 250
+        },
+        {
+          "step": 96,
+          "family_mae": 7.7111,
+          "mae": 7.8569,
+          "better": 216,
+          "worse": 242
+        },
+        {
+          "step": 128,
+          "family_mae": 7.7264,
+          "mae": 7.9666,
+          "better": 197,
+          "worse": 263
+        }
+      ]
+    },
+    "scratch": {
+      "train": 4170,
+      "val": 519,
+      "steps": 128,
+      "done": true,
+      "stale": 1,
+      "peak_MiB": 198.4,
+      "baseline_family_mae": 7.6889,
+      "baseline_mae": 7.7914,
+      "baseline_nearest": 8.2587,
+      "baseline_edge": 7.8491,
+      "baseline_seam": 6.6866,
+      "baseline_speckle": 0.0945,
+      "baseline_alpha": 2.8332,
+      "baseline_tile": {
+        "alpha": 0.0,
+        "count": 5,
+        "edge": 2.6089467465877534,
+        "mae": 2.552343726158142,
+        "nearest": 2.605273425579071,
+        "seam": 1.6289063572883606,
+        "speckle": 0.0074218744179233905
+      },
+      "baseline_A": {
+        "alpha": 2.8326416015625,
+        "count": 80,
+        "edge": 8.560105788335203,
+        "mae": 7.149325759708882,
+        "nearest": 7.366317926347255,
+        "seam": 5.3779298771172765,
+        "speckle": 0.060415650745198946
+      },
+      "baseline_B": {
+        "alpha": 2.8332547380462723,
+        "count": 439,
+        "edge": 7.719558294786136,
+        "mae": 7.908387195098305,
+        "nearest": 8.421352252016238,
+        "seam": 6.9250634100550945,
+        "speckle": 0.10067374861460675
+      },
+      "best_step": 96,
+      "best_family_mae": 7.9914,
+      "best_mae": 8.13,
+      "best_edge": 8.0038,
+      "best_seam": 6.7915,
+      "best_speckle": 0.0024,
+      "best_alpha": 2.8332,
+      "better": 156,
+      "worse": 302,
+      "best_tile": {
+        "alpha": 0.0,
+        "count": 5,
+        "edge": 2.604233926534653,
+        "mae": 2.497802710533142,
+        "nearest": 2.605273425579071,
+        "seam": 1.657812511920929,
+        "speckle": 0.0
+      },
+      "best_A": {
+        "alpha": 2.8326416015625,
+        "count": 80,
+        "edge": 8.682140008732677,
+        "mae": 7.263964977115393,
+        "nearest": 7.366317926347255,
+        "seam": 5.21567404307425,
+        "speckle": 0.0036071780137717723
+      },
+      "best_B": {
+        "alpha": 2.8332547380462723,
+        "count": 439,
+        "edge": 7.880138706169802,
+        "mae": 8.287843918024747,
+        "nearest": 8.421352252016238,
+        "seam": 7.078723222495015,
+        "speckle": 0.002146101698326053
+      },
+      "history": [
+        {
+          "step": 32,
+          "family_mae": 8.0707,
+          "mae": 8.2108,
+          "better": 140,
+          "worse": 332
+        },
+        {
+          "step": 64,
+          "family_mae": 8.0074,
+          "mae": 8.1801,
+          "better": 140,
+          "worse": 328
+        },
+        {
+          "step": 96,
+          "family_mae": 7.9914,
+          "mae": 8.13,
+          "better": 156,
+          "worse": 302
+        },
+        {
+          "step": 128,
+          "family_mae": 8.0012,
+          "mae": 8.1341,
+          "better": 163,
+          "worse": 293
+        }
+      ]
+    },
+    "mirror": {
+      "train": 4170,
+      "val": 519,
+      "steps": 128,
+      "done": true,
+      "stale": 2,
+      "peak_MiB": 198.4,
+      "baseline_family_mae": 7.6889,
+      "baseline_mae": 7.7914,
+      "baseline_nearest": 8.2587,
+      "baseline_edge": 7.8491,
+      "baseline_seam": 6.6866,
+      "baseline_speckle": 0.0945,
+      "baseline_alpha": 2.8332,
+      "baseline_tile": {
+        "alpha": 0.0,
+        "count": 5,
+        "edge": 2.6089467465877534,
+        "mae": 2.552343726158142,
+        "nearest": 2.605273425579071,
+        "seam": 1.6289063572883606,
+        "speckle": 0.0074218744179233905
+      },
+      "baseline_A": {
+        "alpha": 2.8326416015625,
+        "count": 80,
+        "edge": 8.560105788335203,
+        "mae": 7.149325759708882,
+        "nearest": 7.366317926347255,
+        "seam": 5.3779298771172765,
+        "speckle": 0.060415650745198946
+      },
+      "baseline_B": {
+        "alpha": 2.8332547380462723,
+        "count": 439,
+        "edge": 7.719558294786136,
+        "mae": 7.908387195098305,
+        "nearest": 8.421352252016238,
+        "seam": 6.9250634100550945,
+        "speckle": 0.10067374861460675
+      },
+      "best_step": 64,
+      "best_family_mae": 7.6747,
+      "best_mae": 7.9099,
+      "best_edge": 7.976,
+      "best_seam": 6.6796,
+      "best_speckle": 0.0849,
+      "best_alpha": 2.8332,
+      "better": 204,
+      "worse": 253,
+      "best_tile": {
+        "alpha": 0.0,
+        "count": 5,
+        "edge": 2.535937410593033,
+        "mae": 2.445312476158142,
+        "nearest": 2.605273425579071,
+        "seam": 1.6390626072883605,
+        "speckle": 0.0065917961299419405
+      },
+      "best_A": {
+        "alpha": 2.8326416015625,
+        "count": 80,
+        "edge": 8.331100359931588,
+        "mae": 6.907660064846278,
+        "nearest": 7.366317926347255,
+        "seam": 5.290381069853902,
+        "speckle": 0.05521240352227323
+      },
+      "best_B": {
+        "alpha": 2.8332547380462723,
+        "count": 439,
+        "edge": 7.911276935852198,
+        "mae": 8.092569850868882,
+        "nearest": 8.421352252016238,
+        "seam": 6.932723807937234,
+        "speckle": 0.09026266115879086
+      },
+      "history": [
+        {
+          "step": 32,
+          "family_mae": 7.7366,
+          "mae": 7.9348,
+          "better": 166,
+          "worse": 274
+        },
+        {
+          "step": 64,
+          "family_mae": 7.6747,
+          "mae": 7.9099,
+          "better": 204,
+          "worse": 253
+        },
+        {
+          "step": 96,
+          "family_mae": 7.7101,
+          "mae": 7.8559,
+          "better": 225,
+          "worse": 233
+        },
+        {
+          "step": 128,
+          "family_mae": 7.7254,
+          "mae": 7.9628,
+          "better": 196,
+          "worse": 259
+        }
+      ]
+    },
+    "wrap": {
+      "train": 4170,
+      "val": 519,
+      "steps": 128,
+      "done": true,
+      "stale": 2,
+      "peak_MiB": 931.7,
+      "baseline_family_mae": 7.6889,
+      "baseline_mae": 7.7914,
+      "baseline_nearest": 8.2587,
+      "baseline_edge": 7.8491,
+      "baseline_seam": 6.6866,
+      "baseline_speckle": 0.0945,
+      "baseline_alpha": 2.8332,
+      "baseline_tile": {
+        "alpha": 0.0,
+        "count": 5,
+        "edge": 2.6089467465877534,
+        "mae": 2.552343726158142,
+        "nearest": 2.605273425579071,
+        "seam": 1.6289063572883606,
+        "speckle": 0.0074218744179233905
+      },
+      "baseline_A": {
+        "alpha": 2.8326416015625,
+        "count": 80,
+        "edge": 8.560105788335203,
+        "mae": 7.149325759708882,
+        "nearest": 7.366317926347255,
+        "seam": 5.3779298771172765,
+        "speckle": 0.060415650745198946
+      },
+      "baseline_B": {
+        "alpha": 2.8332547380462723,
+        "count": 439,
+        "edge": 7.719558294786136,
+        "mae": 7.908387195098305,
+        "nearest": 8.421352252016238,
+        "seam": 6.9250634100550945,
+        "speckle": 0.10067374861460675
+      },
+      "best_step": 64,
+      "best_family_mae": 7.6763,
+      "best_mae": 7.9109,
+      "best_edge": 7.967,
+      "best_seam": 6.6743,
+      "best_speckle": 0.0822,
+      "best_alpha": 2.8332,
+      "better": 202,
+      "worse": 251,
+      "best_tile": {
+        "alpha": 0.0,
+        "count": 5,
+        "edge": 2.605947679281235,
+        "mae": 2.4378419637680055,
+        "nearest": 2.605273425579071,
+        "seam": 1.595312511920929,
+        "speckle": 0.027587890625
+      },
+      "best_A": {
+        "alpha": 2.8326416015625,
+        "count": 80,
+        "edge": 8.340431347116828,
+        "mae": 6.910733196884394,
+        "nearest": 7.366317926347255,
+        "seam": 5.2750490415841345,
+        "speckle": 0.05159301865769521
+      },
+      "best_B": {
+        "alpha": 2.8332547380462723,
+        "count": 439,
+        "edge": 7.898911480106634,
+        "mae": 8.093182589366592,
+        "nearest": 8.421352252016238,
+        "seam": 6.92928912789136,
+        "speckle": 0.08773255080019404
+      },
+      "history": [
+        {
+          "step": 32,
+          "family_mae": 7.7412,
+          "mae": 7.9377,
+          "better": 166,
+          "worse": 275
+        },
+        {
+          "step": 64,
+          "family_mae": 7.6763,
+          "mae": 7.9109,
+          "better": 202,
+          "worse": 251
+        },
+        {
+          "step": 96,
+          "family_mae": 7.7101,
+          "mae": 7.8582,
+          "better": 221,
+          "worse": 238
+        },
+        {
+          "step": 128,
+          "family_mae": 7.7312,
+          "mae": 7.9641,
+          "better": 186,
+          "worse": 267
+        }
+      ]
+    }
+  },
+  "new-item": {
+    "tune": {
+      "train": 4421,
+      "val": 515,
+      "steps": 128,
+      "done": true,
+      "stale": 0,
+      "peak_MiB": 198.4,
+      "baseline_family_mae": 9.7519,
+      "baseline_mae": 8.821,
+      "baseline_nearest": 8.8556,
+      "baseline_edge": 10.9162,
+      "baseline_seam": 4.527,
+      "baseline_speckle": 0.1891,
+      "baseline_alpha": 9.85,
+      "baseline_tile": null,
+      "baseline_A": {
+        "alpha": 15.096102627840908,
+        "count": 66,
+        "edge": 15.234046509771636,
+        "mae": 12.300170999584775,
+        "nearest": 12.598943717551954,
+        "seam": 9.197916760589138,
+        "speckle": 0.30399207279057894
+      },
+      "baseline_B": {
+        "alpha": 9.078842748246904,
+        "count": 449,
+        "edge": 10.281508824607577,
+        "mae": 8.309529960553736,
+        "nearest": 8.305364716026459,
+        "seam": 3.8403595562825674,
+        "speckle": 0.17216597333003897
+      },
+      "best_step": 128,
+      "best_family_mae": 9.5459,
+      "best_mae": 8.5008,
+      "best_edge": 10.6102,
+      "best_seam": 4.5248,
+      "best_speckle": 0.1248,
+      "best_alpha": 9.7209,
+      "better": 304,
+      "worse": 207,
+      "best_tile": null,
+      "best_A": {
+        "alpha": 14.94140625,
+        "count": 66,
+        "edge": 15.091661034208355,
+        "mae": 12.062159794749636,
+        "nearest": 12.598943717551954,
+        "seam": 9.194839094624374,
+        "speckle": 0.1827022721708724
+      },
+      "best_B": {
+        "alpha": 8.953573055947013,
+        "count": 449,
+        "edge": 9.951450039920934,
+        "mae": 7.97731748960066,
+        "nearest": 8.305364716026459,
+        "seam": 3.838375973345386,
+        "speckle": 0.11633286840755043
+      },
+      "history": [
+        {
+          "step": 32,
+          "family_mae": 9.6944,
+          "mae": 8.7481,
+          "better": 224,
+          "worse": 285
+        },
+        {
+          "step": 64,
+          "family_mae": 9.5685,
+          "mae": 8.5913,
+          "better": 283,
+          "worse": 222
+        },
+        {
+          "step": 96,
+          "family_mae": 9.5904,
+          "mae": 8.616,
+          "better": 274,
+          "worse": 231
+        },
+        {
+          "step": 128,
+          "family_mae": 9.5459,
+          "mae": 8.5008,
+          "better": 304,
+          "worse": 207
+        }
+      ]
+    },
+    "scratch": {
+      "train": 4421,
+      "val": 515,
+      "steps": 128,
+      "done": true,
+      "stale": 2,
+      "peak_MiB": 198.4,
+      "baseline_family_mae": 9.7519,
+      "baseline_mae": 8.821,
+      "baseline_nearest": 8.8556,
+      "baseline_edge": 10.9162,
+      "baseline_seam": 4.527,
+      "baseline_speckle": 0.1891,
+      "baseline_alpha": 9.85,
+      "baseline_tile": null,
+      "baseline_A": {
+        "alpha": 15.096102627840908,
+        "count": 66,
+        "edge": 15.234046509771636,
+        "mae": 12.300170999584775,
+        "nearest": 12.598943717551954,
+        "seam": 9.197916760589138,
+        "speckle": 0.30399207279057894
+      },
+      "baseline_B": {
+        "alpha": 9.078842748246904,
+        "count": 449,
+        "edge": 10.281508824607577,
+        "mae": 8.309529960553736,
+        "nearest": 8.305364716026459,
+        "seam": 3.8403595562825674,
+        "speckle": 0.17216597333003897
+      },
+      "best_step": 64,
+      "best_family_mae": 9.9546,
+      "best_mae": 8.8812,
+      "best_edge": 10.9537,
+      "best_seam": 4.5211,
+      "best_speckle": 0.0057,
+      "best_alpha": 9.9287,
+      "better": 201,
+      "worse": 310,
+      "best_tile": null,
+      "best_A": {
+        "alpha": 16.043146306818183,
+        "count": 66,
+        "edge": 15.865081375295466,
+        "mae": 12.655543753595063,
+        "nearest": 12.598943717551954,
+        "seam": 9.148970257152211,
+        "speckle": 0.0075609610895767355
+      },
+      "best_B": {
+        "alpha": 9.029914572403532,
+        "count": 449,
+        "edge": 10.231779954746731,
+        "mae": 8.326436347313606,
+        "nearest": 8.305364716026459,
+        "seam": 3.8408554466578693,
+        "speckle": 0.0054075243677487615
+      },
+      "history": [
+        {
+          "step": 32,
+          "family_mae": 10.3292,
+          "mae": 9.2808,
+          "better": 125,
+          "worse": 389
+        },
+        {
+          "step": 64,
+          "family_mae": 9.9546,
+          "mae": 8.8812,
+          "better": 201,
+          "worse": 310
+        },
+        {
+          "step": 96,
+          "family_mae": 9.9762,
+          "mae": 8.9365,
+          "better": 178,
+          "worse": 332
+        },
+        {
+          "step": 128,
+          "family_mae": 10.2198,
+          "mae": 9.1929,
+          "better": 145,
+          "worse": 368
+        }
+      ]
+    }
+  }
+}

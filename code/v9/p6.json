@@ -1,0 +1,92 @@
+{
+  "seed": 41093,
+  "batch": 16,
+  "weight_decay": 0.0001,
+  "clip": 1.0,
+  "loss_weights": {
+    "colour": 0.12,
+    "shape": 0.10,
+    "err": 0.18,
+    "place": 0.18,
+    "edge": 0.16,
+    "detail": 0.11,
+    "anti_dot": 0.05,
+    "anti_dot_tol": 0.025,
+    "cycle": 0.12,
+    "anchor": 0.04
+  },
+  "runs": [
+    {
+      "name": "new-item_strict",
+      "route": "new-item",
+      "init": "v8.1",
+      "steps": 1024,
+      "interval": 64,
+      "patience": 5,
+      "lr": 0.00003,
+      "blend": 0.0,
+      "wrap": false,
+      "mirror": false
+    },
+    {
+      "name": "new-item_blend",
+      "route": "new-item",
+      "init": "v8.1",
+      "steps": 1024,
+      "interval": 64,
+      "patience": 5,
+      "lr": 0.00003,
+      "blend": 0.35,
+      "wrap": false,
+      "mirror": false
+    },
+    {
+      "name": "new-block_wrap",
+      "route": "new-block",
+      "init": "v8.1",
+      "steps": 512,
+      "interval": 64,
+      "patience": 4,
+      "lr": 0.00002,
+      "blend": 0.0,
+      "wrap": true,
+      "mirror": true
+    },
+    {
+      "name": "new-block_wrap_blend",
+      "route": "new-block",
+      "init": "v8.1",
+      "steps": 512,
+      "interval": 64,
+      "patience": 4,
+      "lr": 0.00002,
+      "blend": 0.25,
+      "wrap": true,
+      "mirror": true
+    },
+    {
+      "name": "gt5-item_adapt",
+      "route": "gt5-item",
+      "init": "from:new-item_blend",
+      "steps": 128,
+      "interval": 32,
+      "patience": 3,
+      "lr": 0.00001,
+      "blend": 0.30,
+      "wrap": false,
+      "mirror": false
+    },
+    {
+      "name": "gt5-block_adapt",
+      "route": "gt5-block",
+      "init": "from:new-block_wrap",
+      "steps": 128,
+      "interval": 32,
+      "patience": 3,
+      "lr": 0.00001,
+      "blend": 0.0,
+      "wrap": true,
+      "mirror": false
+    }
+  ]
+}
