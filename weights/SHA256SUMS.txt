@@ -10,3 +10,4 @@ b1f4400d2a51a0a42e6cfec2f1a47c267de7011fda9fb3292538abca067fb6c5     11.49 MB  w
 e753c043c2ccdd0d361c96caea9300df2a0947eae3fa28611ecd6522f2cb5fff     11.49 MB  weights/v8.1/new-block.pt
 e6f78ac26a7dfc33c7c7dd209b2750ab04c83ac72f19cd502e270ee5d9691b78     11.49 MB  weights/v8.1/new-item.pt
 36511b47f98a726a361e68d86c5d224efa408c02c03d1e2084b5e57f61613e0f  weights/v9/new-item-p63-ema768.pt
+575d75f538150ca95a52ca7432086e3f45ef84a5046548ff7295a49f2aa3db9f  weights/v9/new-item-p66-ridge64.pt
