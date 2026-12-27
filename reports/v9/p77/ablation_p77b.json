@@ -1,0 +1,350 @@
+{
+  "dropped_features": [
+    "series_is_multi",
+    "series_log_size",
+    "series_num_roles_norm"
+  ],
+  "kept_features_count": 41,
+  "selector_oof_cv_and_val": {
+    "log_full": {
+      "cv_margin": 0.675,
+      "cv_mae": 8.1013,
+      "cv_delta": -0.007,
+      "cv_nn_sel": 71,
+      "cv_wins": 46,
+      "cv_losses": 23,
+      "val_all_mae": 8.5538,
+      "val_no_rad_mae": 8.5544,
+      "val_no_rad_wins": 4,
+      "val_no_rad_losses": 3,
+      "val_no_rad_nn_sel": 8,
+      "val_radar_hits": 0,
+      "val_radar_mae": 8.5331,
+      "val_worst": [
+        {
+          "path": "assets/thaumcraft/textures/items/clothlegsover.png",
+          "mae_neural": 7.8008,
+          "mae_nn": 7.9397,
+          "regression": 0.1389
+        },
+        {
+          "path": "assets/magicbees/textures/items/frameTemporal.png",
+          "mae_neural": 11.0092,
+          "mae_nn": 11.0859,
+          "regression": 0.0767
+        },
+        {
+          "path": "assets/botania/textures/items/manaTablet1.png",
+          "mae_neural": 1.8018,
+          "mae_nn": 1.8032,
+          "regression": 0.0015
+        }
+      ]
+    },
+    "log_sprite": {
+      "cv_margin": 0.675,
+      "cv_mae": 8.1026,
+      "cv_delta": -0.0057,
+      "cv_nn_sel": 62,
+      "cv_wins": 41,
+      "cv_losses": 19,
+      "val_all_mae": 8.5541,
+      "val_no_rad_mae": 8.5547,
+      "val_no_rad_wins": 4,
+      "val_no_rad_losses": 4,
+      "val_no_rad_nn_sel": 9,
+      "val_radar_hits": 0,
+      "val_radar_mae": 8.5331,
+      "val_worst": [
+        {
+          "path": "assets/ttinkerer/textures/items/placementMirror1.png",
+          "mae_neural": 6.3936,
+          "mae_nn": 6.564,
+          "regression": 0.1704
+        },
+        {
+          "path": "assets/thaumcraft/textures/items/clothlegsover.png",
+          "mae_neural": 7.8008,
+          "mae_nn": 7.9397,
+          "regression": 0.1389
+        },
+        {
+          "path": "assets/magicbees/textures/items/frameTemporal.png",
+          "mae_neural": 11.0092,
+          "mae_nn": 11.0859,
+          "regression": 0.0767
+        },
+        {
+          "path": "assets/botania/textures/items/manaTablet1.png",
+          "mae_neural": 1.8018,
+          "mae_nn": 1.8032,
+          "regression": 0.0015
+        }
+      ]
+    },
+    "log_sprite_l210": {
+      "cv_margin": 0.65,
+      "cv_mae": 8.1023,
+      "cv_delta": -0.0059,
+      "cv_nn_sel": 85,
+      "cv_wins": 52,
+      "cv_losses": 31,
+      "val_all_mae": 8.5532,
+      "val_no_rad_mae": 8.5538,
+      "val_no_rad_wins": 6,
+      "val_no_rad_losses": 5,
+      "val_no_rad_nn_sel": 12,
+      "val_radar_hits": 0,
+      "val_radar_mae": 8.5331,
+      "val_worst": [
+        {
+          "path": "assets/thaumcraft/textures/items/focus_hellbat_orn.png",
+          "mae_neural": 2.6316,
+          "mae_nn": 2.9404,
+          "regression": 0.3088
+        },
+        {
+          "path": "assets/ttinkerer/textures/items/placementMirror1.png",
+          "mae_neural": 6.3936,
+          "mae_nn": 6.564,
+          "regression": 0.1704
+        },
+        {
+          "path": "assets/thaumcraft/textures/items/clothlegsover.png",
+          "mae_neural": 7.8008,
+          "mae_nn": 7.9397,
+          "regression": 0.1389
+        },
+        {
+          "path": "assets/magicbees/textures/items/frameTemporal.png",
+          "mae_neural": 11.0092,
+          "mae_nn": 11.0859,
+          "regression": 0.0767
+        },
+        {
+          "path": "assets/botania/textures/items/manaTablet1.png",
+          "mae_neural": 1.8018,
+          "mae_nn": 1.8032,
+          "regression": 0.0015
+        }
+      ]
+    },
+    "ridge_clip_sp": {
+      "cv_margin": 0.4,
+      "cv_mae": 8.1058,
+      "cv_delta": -0.0024,
+      "cv_nn_sel": 141,
+      "cv_wins": 70,
+      "cv_losses": 54,
+      "val_all_mae": 8.557,
+      "val_no_rad_mae": 8.5577,
+      "val_no_rad_wins": 7,
+      "val_no_rad_losses": 12,
+      "val_no_rad_nn_sel": 21,
+      "val_radar_hits": 0,
+      "val_radar_mae": 8.5331,
+      "val_worst": [
+        {
+          "path": "assets/openblocks/textures/items/sound_generic.png",
+          "mae_neural": 2.7393,
+          "mae_nn": 3.9844,
+          "regression": 1.2451
+        },
+        {
+          "path": "assets/thaumcraft/textures/items/keyiron.png",
+          "mae_neural": 6.2598,
+          "mae_nn": 6.916,
+          "regression": 0.6563
+        },
+        {
+          "path": "assets/thaumcraft/textures/items/focus_hellbat_orn.png",
+          "mae_neural": 2.6316,
+          "mae_nn": 2.9404,
+          "regression": 0.3088
+        },
+        {
+          "path": "assets/buildcraftcore/textures/items/triggers/action_redstoneoutput.png",
+          "mae_neural": 3.2476,
+          "mae_nn": 3.5186,
+          "regression": 0.271
+        },
+        {
+          "path": "assets/thaumcraft/textures/items/filter.png",
+          "mae_neural": 10.2803,
+          "mae_nn": 10.5461,
+          "regression": 0.2659
+        }
+      ]
+    },
+    "stump_clip_sp": {
+      "cv_margin": 0.3,
+      "cv_mae": 8.1078,
+      "cv_delta": -0.0004,
+      "cv_nn_sel": 6,
+      "cv_wins": 4,
+      "cv_losses": 1,
+      "val_all_mae": 8.5556,
+      "val_no_rad_mae": 8.5562,
+      "val_no_rad_wins": 0,
+      "val_no_rad_losses": 0,
+      "val_no_rad_nn_sel": 0,
+      "val_radar_hits": 0,
+      "val_radar_mae": 8.5331,
+      "val_worst": []
+    },
+    "stump_tanh_sp": {
+      "cv_margin": 0.1,
+      "cv_mae": 8.1077,
+      "cv_delta": -0.0006,
+      "cv_nn_sel": 8,
+      "cv_wins": 4,
+      "cv_losses": 3,
+      "val_all_mae": 8.5529,
+      "val_no_rad_mae": 8.5535,
+      "val_no_rad_wins": 3,
+      "val_no_rad_losses": 0,
+      "val_no_rad_nn_sel": 3,
+      "val_radar_hits": 0,
+      "val_radar_mae": 8.5331,
+      "val_worst": []
+    }
+  },
+  "best_selector_name": "log_full",
+  "full_pipeline_ablations": [
+    {
+      "name": "p72_neural_only",
+      "all_mae": 8.5556,
+      "edge_mae": 10.6089,
+      "no_rad_mae": 8.5562,
+      "radar_mae": 8.5331,
+      "radar_hits": 0,
+      "non_radar_hits": 0,
+      "series_reused": 0,
+      "heavy6_mae": 11.3381,
+      "semi_mae": 9.8679,
+      "family_mae": 9.5098,
+      "wins_vs_p72": 0,
+      "losses_vs_p72": 0
+    },
+    {
+      "name": "p72+series",
+      "all_mae": 8.5459,
+      "edge_mae": 10.6007,
+      "no_rad_mae": 8.5463,
+      "radar_mae": 8.5331,
+      "radar_hits": 0,
+      "non_radar_hits": 0,
+      "series_reused": 28,
+      "heavy6_mae": 10.8022,
+      "semi_mae": 9.8679,
+      "family_mae": 9.513,
+      "wins_vs_p72": 15,
+      "losses_vs_p72": 12
+    },
+    {
+      "name": "p72+series+semi",
+      "all_mae": 8.5439,
+      "edge_mae": 10.5957,
+      "no_rad_mae": 8.5443,
+      "radar_mae": 8.5331,
+      "radar_hits": 0,
+      "non_radar_hits": 0,
+      "series_reused": 28,
+      "heavy6_mae": 10.8022,
+      "semi_mae": 9.8321,
+      "family_mae": 9.5086,
+      "wins_vs_p72": 32,
+      "losses_vs_p72": 24
+    },
+    {
+      "name": "p76_p72anc (loose sym)",
+      "all_mae": 8.3962,
+      "edge_mae": 10.4256,
+      "no_rad_mae": 8.5749,
+      "radar_mae": 2.4394,
+      "radar_hits": 15,
+      "non_radar_hits": 56,
+      "series_reused": 28,
+      "heavy6_mae": 10.8022,
+      "semi_mae": 9.8441,
+      "family_mae": 9.5438,
+      "wins_vs_p72": 69,
+      "losses_vs_p72": 45
+    },
+    {
+      "name": "p77b: series+semi+chk_sym_noloose",
+      "all_mae": 8.3962,
+      "edge_mae": 10.4256,
+      "no_rad_mae": 8.5749,
+      "radar_mae": 2.4394,
+      "radar_hits": 15,
+      "non_radar_hits": 55,
+      "series_reused": 28,
+      "heavy6_mae": 10.8022,
+      "semi_mae": 9.8443,
+      "family_mae": 9.5438,
+      "wins_vs_p72": 69,
+      "losses_vs_p72": 45
+    },
+    {
+      "name": "p77b: series+semi+chk_only_022",
+      "all_mae": 8.3933,
+      "edge_mae": 10.4222,
+      "no_rad_mae": 8.5719,
+      "radar_mae": 2.4394,
+      "radar_hits": 15,
+      "non_radar_hits": 54,
+      "series_reused": 28,
+      "heavy6_mae": 10.8022,
+      "semi_mae": 9.8443,
+      "family_mae": 9.5382,
+      "wins_vs_p72": 69,
+      "losses_vs_p72": 44
+    },
+    {
+      "name": "p77b: series+semi+log_full",
+      "all_mae": 8.5422,
+      "edge_mae": 10.5944,
+      "no_rad_mae": 8.5424,
+      "radar_mae": 8.5331,
+      "radar_hits": 0,
+      "non_radar_hits": 8,
+      "series_reused": 28,
+      "heavy6_mae": 10.8022,
+      "semi_mae": 9.7961,
+      "family_mae": 9.5068,
+      "wins_vs_p72": 33,
+      "losses_vs_p72": 25
+    },
+    {
+      "name": "p77b: series+semi+chk022+log_sp",
+      "all_mae": 8.3919,
+      "edge_mae": 10.4214,
+      "no_rad_mae": 8.5704,
+      "radar_mae": 2.4394,
+      "radar_hits": 15,
+      "non_radar_hits": 63,
+      "series_reused": 28,
+      "heavy6_mae": 10.8022,
+      "semi_mae": 9.8083,
+      "family_mae": 9.5371,
+      "wins_vs_p72": 70,
+      "losses_vs_p72": 46
+    },
+    {
+      "name": "p77b: series+semi+chk022+best",
+      "all_mae": 8.3915,
+      "edge_mae": 10.4209,
+      "no_rad_mae": 8.5701,
+      "radar_mae": 2.4394,
+      "radar_hits": 15,
+      "non_radar_hits": 62,
+      "series_reused": 28,
+      "heavy6_mae": 10.8022,
+      "semi_mae": 9.8083,
+      "family_mae": 9.5365,
+      "wins_vs_p72": 70,
+      "losses_vs_p72": 45
+    }
+  ]
+}
