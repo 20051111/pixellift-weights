@@ -1,0 +1,115 @@
+{
+  "torch": "2.16.0+cpu",
+  "steps": 768,
+  "batch": 16,
+  "seed": 41093,
+  "crisp": 1076,
+  "pair_groups": 488,
+  "extra": {
+    "count": 568,
+    "p2": {
+      "review": 23,
+      "p0_holdout": 459,
+      "test": 7,
+      "excluded": 39,
+      "separate": 36,
+      "duplicate": 4
+    },
+    "route": {
+      "new-item": 43,
+      "gt5-item": 525
+    },
+    "train_pool": {
+      "extra": 568
+    },
+    "main_drawn": 561,
+    "any_drawn": 561
+  },
+  "p0_match": 0,
+  "near_p0": 52,
+  "extra_draws_by_split": {
+    "duplicate": {
+      "n": 4,
+      "main_unique": 4,
+      "main_draws": 20,
+      "any_unique": 4
+    },
+    "excluded": {
+      "n": 39,
+      "main_unique": 39,
+      "main_draws": 158,
+      "any_unique": 39
+    },
+    "p0_holdout": {
+      "n": 459,
+      "main_unique": 453,
+      "main_draws": 2282,
+      "any_unique": 453
+    },
+    "review": {
+      "n": 23,
+      "main_unique": 23,
+      "main_draws": 101,
+      "any_unique": 23
+    },
+    "separate": {
+      "n": 36,
+      "main_unique": 35,
+      "main_draws": 157,
+      "any_unique": 35
+    },
+    "test": {
+      "n": 7,
+      "main_unique": 7,
+      "main_draws": 22,
+      "any_unique": 7
+    }
+  },
+  "shared_val": {
+    "path": 0,
+    "lock": 0,
+    "l3": 0
+  },
+  "ingots": {
+    "count": 118,
+    "p2": {
+      "p0_holdout": 100,
+      "test": 1,
+      "validation": 7,
+      "train": 4,
+      "review": 2,
+      "excluded": 2,
+      "separate": 2
+    },
+    "route": {
+      "new-item": 90,
+      "gt5-item": 28
+    },
+    "train_pool": {
+      "extra": 37,
+      "outside": 78,
+      "base": 3
+    },
+    "main_drawn": 39,
+    "any_drawn": 39
+  },
+  "bronze": {
+    "count": 12,
+    "p2": {
+      "p0_holdout": 9,
+      "train": 2,
+      "test": 1
+    },
+    "route": {
+      "new-item": 10,
+      "new-block": 1,
+      "gt5-block": 1
+    },
+    "train_pool": {
+      "outside": 10,
+      "base": 2
+    },
+    "main_drawn": 2,
+    "any_drawn": 2
+  }
+}
