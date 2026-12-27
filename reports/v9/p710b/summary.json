@@ -1,0 +1,262 @@
+{
+  "meta": {
+    "device": "cpu",
+    "elapsed_s": 67.1
+  },
+  "radar_radial_mean": {
+    "lr_sym": 0.7977,
+    "tb_sym": 0.4688,
+    "bezel_dark": 0.375,
+    "ring_corr": 0.2649,
+    "axis_cross": 0.1257,
+    "vis_frac": 0.7188,
+    "checker": 0.2743,
+    "radial_scope_score": 0.1367
+  },
+  "non_radar_radial_top15": [
+    [
+      0.9345,
+      0.9727,
+      0.1032,
+      0.9438,
+      "assets/draconicevolution/textures/items/teleporterMKI.png"
+    ],
+    [
+      0.559,
+      0.454,
+      0.0933,
+      0.8431,
+      "assets/extrautils/textures/items/nodeUpgradeBreadth.png"
+    ],
+    [
+      0.4753,
+      0.562,
+      0.0176,
+      0.4631,
+      "assets/forestry/textures/items/errors/notNight.png"
+    ],
+    [
+      0.4018,
+      0.8724,
+      0.0,
+      0.0,
+      "assets/ic2/textures/items/itemSteamTurbineBlade.png"
+    ],
+    [
+      0.2997,
+      0.5832,
+      0.0602,
+      0.3105,
+      "assets/thaumcraft/textures/items/golemdecobowtie.png"
+    ],
+    [
+      0.2871,
+      0.7064,
+      0.2257,
+      0.0,
+      "assets/ic2/textures/items/reactorCondensatorLap.png"
+    ],
+    [
+      0.2777,
+      0.7359,
+      0.2326,
+      0.0,
+      "assets/ic2/textures/items/reactorCondensator.png"
+    ],
+    [
+      0.2668,
+      0.4086,
+      0.0625,
+      0.0,
+      "assets/jabba/textures/items/coreupg_10.png"
+    ],
+    [
+      0.2503,
+      0.5712,
+      0.0833,
+      0.7424,
+      "assets/minecraft/textures/item/donkey_spawn_egg.png"
+    ]
+  ],
+  "results": [
+    {
+      "label": "dual_AB_prob (K=6)",
+      "all_mae": 8.5282,
+      "no_rad_mae": 8.5176,
+      "radar_mae": 8.8789,
+      "heavy6_mae": 10.1984,
+      "semi_mae": 9.8679,
+      "kit_shovel": 10.1064,
+      "family_mae": 9.4961,
+      "wins": 36,
+      "losses": 15,
+      "hcons": {
+        "alpha_shapes": 2,
+        "alpha_mismatches": 94,
+        "varying_positions": 261,
+        "varying_outside_band": 70,
+        "ref_varying_positions": 220
+      }
+    },
+    {
+      "label": "dual_AB_prob + semi_blend",
+      "all_mae": 8.5261,
+      "no_rad_mae": 8.5156,
+      "radar_mae": 8.8789,
+      "heavy6_mae": 10.1984,
+      "semi_mae": 9.8321,
+      "kit_shovel": 10.1064,
+      "family_mae": 9.4917,
+      "wins": 53,
+      "losses": 27,
+      "hcons": {
+        "alpha_shapes": 2,
+        "alpha_mismatches": 94,
+        "varying_positions": 261,
+        "varying_outside_band": 70,
+        "ref_varying_positions": 220
+      }
+    },
+    {
+      "label": "dual_AB + semi + ortho",
+      "all_mae": 8.5242,
+      "no_rad_mae": 8.5136,
+      "radar_mae": 8.8789,
+      "heavy6_mae": 10.1984,
+      "semi_mae": 9.8321,
+      "kit_shovel": 10.1064,
+      "family_mae": 9.4899,
+      "wins": 54,
+      "losses": 27,
+      "hcons": {
+        "alpha_shapes": 2,
+        "alpha_mismatches": 94,
+        "varying_positions": 261,
+        "varying_outside_band": 70,
+        "ref_varying_positions": 220
+      },
+      "rad_hits": 0,
+      "nr_hits": 1
+    },
+    {
+      "label": "comb (s0.28,sym0.75,r0.35,c0.18)",
+      "all_mae": 8.5242,
+      "no_rad_mae": 8.5136,
+      "radar_mae": 8.8789,
+      "heavy6_mae": 10.1984,
+      "semi_mae": 9.8321,
+      "kit_shovel": 10.1064,
+      "family_mae": 9.4899,
+      "wins": 54,
+      "losses": 27,
+      "hcons": {
+        "alpha_shapes": 2,
+        "alpha_mismatches": 94,
+        "varying_positions": 261,
+        "varying_outside_band": 70,
+        "ref_varying_positions": 220
+      },
+      "rad_hits": 0,
+      "nr_hits": 1,
+      "nr_paths": [
+        "assets/dreamcraft/textures/items/itemAdsorptionFilterDirty.png"
+      ]
+    },
+    {
+      "label": "comb (s0.35,sym0.80,r0.40,c0.20)",
+      "all_mae": 8.5242,
+      "no_rad_mae": 8.5136,
+      "radar_mae": 8.8789,
+      "heavy6_mae": 10.1984,
+      "semi_mae": 9.8321,
+      "kit_shovel": 10.1064,
+      "family_mae": 9.4899,
+      "wins": 54,
+      "losses": 27,
+      "hcons": {
+        "alpha_shapes": 2,
+        "alpha_mismatches": 94,
+        "varying_positions": 261,
+        "varying_outside_band": 70,
+        "ref_varying_positions": 220
+      },
+      "rad_hits": 0,
+      "nr_hits": 1,
+      "nr_paths": [
+        "assets/dreamcraft/textures/items/itemAdsorptionFilterDirty.png"
+      ]
+    },
+    {
+      "label": "comb (s0.40,sym0.82,r0.45,c0.20)",
+      "all_mae": 8.5242,
+      "no_rad_mae": 8.5136,
+      "radar_mae": 8.8789,
+      "heavy6_mae": 10.1984,
+      "semi_mae": 9.8321,
+      "kit_shovel": 10.1064,
+      "family_mae": 9.4899,
+      "wins": 54,
+      "losses": 27,
+      "hcons": {
+        "alpha_shapes": 2,
+        "alpha_mismatches": 94,
+        "varying_positions": 261,
+        "varying_outside_band": 70,
+        "ref_varying_positions": 220
+      },
+      "rad_hits": 0,
+      "nr_hits": 1,
+      "nr_paths": [
+        "assets/dreamcraft/textures/items/itemAdsorptionFilterDirty.png"
+      ]
+    },
+    {
+      "label": "comb (s0.45,sym0.85,r0.45,c0.22)",
+      "all_mae": 8.5242,
+      "no_rad_mae": 8.5136,
+      "radar_mae": 8.8789,
+      "heavy6_mae": 10.1984,
+      "semi_mae": 9.8321,
+      "kit_shovel": 10.1064,
+      "family_mae": 9.4899,
+      "wins": 54,
+      "losses": 27,
+      "hcons": {
+        "alpha_shapes": 2,
+        "alpha_mismatches": 94,
+        "varying_positions": 261,
+        "varying_outside_band": 70,
+        "ref_varying_positions": 220
+      },
+      "rad_hits": 0,
+      "nr_hits": 1,
+      "nr_paths": [
+        "assets/dreamcraft/textures/items/itemAdsorptionFilterDirty.png"
+      ]
+    },
+    {
+      "label": "comb (s0.50,sym0.85,r0.50,c0.22)",
+      "all_mae": 8.5242,
+      "no_rad_mae": 8.5136,
+      "radar_mae": 8.8789,
+      "heavy6_mae": 10.1984,
+      "semi_mae": 9.8321,
+      "kit_shovel": 10.1064,
+      "family_mae": 9.4899,
+      "wins": 54,
+      "losses": 27,
+      "hcons": {
+        "alpha_shapes": 2,
+        "alpha_mismatches": 94,
+        "varying_positions": 261,
+        "varying_outside_band": 70,
+        "ref_varying_positions": 220
+      },
+      "rad_hits": 0,
+      "nr_hits": 1,
+      "nr_paths": [
+        "assets/dreamcraft/textures/items/itemAdsorptionFilterDirty.png"
+      ]
+    }
+  ]
+}
