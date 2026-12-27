@@ -1,0 +1,40 @@
+{
+  "parent": "9c46362e016aa92f",
+  "epochs": {
+    "A_geo": 24,
+    "A_palette": 24,
+    "A": 24,
+    "B_pre": 24,
+    "B": 72,
+    "C": 24
+  },
+  "images": 1536,
+  "batch": 96,
+  "geo": 3072,
+  "smoke": false,
+  "weights": {
+    "gt5-block": "9e5f8bbe6447352b5d677ce397f78e64bf9fd5c2f419a40d2abba7d5b5678e4a",
+    "gt5-item": "884eb80409cc550aa283d8a2459ceb8740754bde650ce8c9e8367abd7a5c0125",
+    "new-block": "a67cf9a7e9aac372d7cc057b931dbaccde5f0a86187153555e24901588dd5f23",
+    "new-item": "eb2da7c2147b8f493cd7cebf23ab3783b0c1bb8c9ec2d1f9bcc361149ac24be7"
+  },
+  "v5": "41f6f78b92ae88617c073da15bcac6e072289c9efedb5ccca855b4fbb54b7097",
+  "manifest": "3827b2cb3684db3ab5a99a3d45810e10cca98a84e674140fe9bbc25885bea669",
+  "implementation": "9ba84ae781829f9160271cbcfa4ef8d9d25c706436f2468a32646d08cf8874b7",
+  "scripts": {
+    "mods.json": "e5725f240b551cff689ed4dbfc752fb5ddb4e90c00f6152a1af8b2aef09417fb",
+    "losses_v4.py": "364e8e533cb2ce75e0c23f8958eaee1299ee78629e7affeea236fe806814d0a7",
+    "runtime5.py": "0b2dda54f6a8260a002e4f97458f18b54c66759265cb2e9d5c947ca729227df1",
+    "model_v4.py": "90a0c898dbdd08d3529cbd3f27fd12a5cf9b7e311055339669640c9b60fb97b8",
+    "tint_v4.py": "0ec6f14675cf81180e864dc571024e16a5bea775a471fe77ff907cdda270ca02",
+    "sr_v2.py": "f54b12c780ea0f1d6296447cc83f47315d3ace4b9f4e98fe3236068e95ce23b1",
+    "pairs5.py": "5583eafba854574ccae61c2b21edd2cb121d4b31fc76c65f2962fe24d6548739",
+    "train5.py": "83abba4045304cee28194801f421419a6ba588705d9fad1d308472c928c3dde5",
+    "run5.py": "41cefb1a4f955c4e606ee37a092f74cfb11970bd42751c9cf4d7390011570279",
+    "pixel_edges.py": "9caa4385ecf26d569ebf7ad1815398d83c8f386ccce2ccacdbc016b76f342ec2",
+    "family.py": "2a839117901fe40b3904dfcae7bb382ea4c5276fcfe572a93ef1000c3998d744",
+    "sources5.py": "299abd594963bad7eb2c09bf2af2a4c4c232bd3ca0abf7a257b1af16acd1cb15",
+    "train6.py": "9ba84ae781829f9160271cbcfa4ef8d9d25c706436f2468a32646d08cf8874b7"
+  },
+  "torch": "2.14.1+cu130"
+}

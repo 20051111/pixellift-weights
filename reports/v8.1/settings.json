@@ -1,0 +1,60 @@
+{
+  "settings": {
+    "batch": 64,
+    "interval": 512,
+    "screen": 3072,
+    "max_steps": 12288,
+    "patience": 6,
+    "min_long": 5120,
+    "geometry": 4096,
+    "probe": 128,
+    "seed": 84711,
+    "rates": [
+      9e-05,
+      2.5e-05
+    ],
+    "ema": 0.993,
+    "clean": {
+      "enable": true,
+      "v7_top_pct": 5.0,
+      "struct_bottom_pct": 5.0,
+      "min_ssim": 0.25,
+      "min_hist": 0.35,
+      "combine": "union",
+      "max_drop_pct": 15.0,
+      "drop_extra": [],
+      "keep_extra": []
+    }
+  },
+  "init": [
+    "transfer",
+    "scratch"
+  ],
+  "parent": "3bb7a90925197c86",
+  "files": {
+    "clean8.py": "2bab64c41d58ab26a8e8650f18f7b52c3dd560b20fdb51c1b288c7f113d36f55",
+    "config.json": "d61fd93291d293fd9d92122d44a3fc830db1bd6753c180b4fffc75303cd634bd",
+    "counts.json": "9a839b26a2d3258c0073f52c8d8f006184b89cf438230f7f69796e19cef15d51",
+    "data8.py": "226e0f13685f622b9babe6c50379da83dc43177fed51cc0c5d4bd5efd15046d2",
+    "eval8.py": "fa74b3d7adec8afb0a86448f31548beb9dc6d9cc7dcafbd806de394fcb15e720",
+    "export8.py": "858ed3f58128ee26edff5a56319cf710c7b6b8468f1fbaf8c592c1bd4cd3eda6",
+    "geo.py": "f846516346ff16152cd74c0664246481b33193bd22bf159399d8185d703e1136",
+    "mix.py": "f65b01399122f3fb2ea2fcd5bf3448054892f849199aa7771e1fba833969d774",
+    "model.json": "1940f8f3e503da668c2cfa655f02d175aa3e6cd69e87b6cdff9ef25833886b92",
+    "model_v4.py": "90a0c898dbdd08d3529cbd3f27fd12a5cf9b7e311055339669640c9b60fb97b8",
+    "net7.py": "a3ee5a9505d53c15c5f38277ea146ea5ce3da15d897e94d27d2e89eae34f24c5",
+    "net8.py": "04a8144a67d6fe947ce5b6148380c666e162b28401502fe478fac02a41345e3c",
+    "pairs.csv": "3827b2cb3684db3ab5a99a3d45810e10cca98a84e674140fe9bbc25885bea669",
+    "pixel_edges.py": "9caa4385ecf26d569ebf7ad1815398d83c8f386ccce2ccacdbc016b76f342ec2",
+    "score7.py": "70e0a5080f980c11256a795f4764cb7224a696b1c6b1ccafd06ecd296fa8d879",
+    "sources.json": "2ae897c671cdbc67f90bbbf36ce70ec8a76659b6db8b4433fd0405ee6f342f61",
+    "sr_v2.py": "f54b12c780ea0f1d6296447cc83f47315d3ace4b9f4e98fe3236068e95ce23b1",
+    "stage.py": "ef33e002f8bc1693d4c9ef07592b3168e8fb75c7c51f1f07c0cc90585002d64d",
+    "start8.py": "f9beedd03a5bfecf0d10cf2aab9cb6a30ba7dcd99b9f922ae3477169ca473785",
+    "tint_v4.py": "0ec6f14675cf81180e864dc571024e16a5bea775a471fe77ff907cdda270ca02",
+    "train8.py": "6169414b6064e442c9020b9740728e0a7197062e08715f1bc0c326e08e2d36a3",
+    "validation.json": "b3b6a2c80dee70a4801a4fabc1f7d64ca31621c2d715f67c309daf8c8aa3716e"
+  },
+  "torch": "2.14.1+cu130",
+  "device": "cuda"
+}

@@ -1,0 +1,22 @@
+{
+  "java": {
+    "block": {
+      "baseline": "legacy/v2crisp",
+      "selected": "legacy/v2crisp"
+    },
+    "item": {
+      "baseline": "legacy/v2crisp",
+      "selected": "legacy/v2crisp"
+    }
+  },
+  "gtnh": {
+    "block": {
+      "baseline": "seed/v3half",
+      "selected": "seed/v3half"
+    },
+    "item": {
+      "baseline": "seed/v3crisp",
+      "selected": "tint/snap"
+    }
+  }
+}

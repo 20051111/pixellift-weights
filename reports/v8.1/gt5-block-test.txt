@@ -1,0 +1,10 @@
+assets/tectech/textures/block/iconsets/HINT_ERROR.png
+assets/gregtech/textures/block/iconsets/BLOCK_YELLOWGARNET.png
+assets/gregtech/textures/block/iconsets/DRONE_CENTRE_INACTIVE.png
+assets/gregtech/textures/block/iconsets/INSULATION_TINY.png
+assets/gregtech/textures/block/iconsets/INSULATION_MEDIUM_PLUS.png
+assets/gregtech/textures/block/iconsets/MACHINE_CASING_GEARBOX_BRONZE.png
+assets/gregtech/textures/block/iconsets/BEC_CASING.png
+assets/gregtech/textures/block/iconsets/BLOCK_BLAZE.png
+assets/gregtech/textures/block/iconsets/EXOFOUNDRY_GLASS.png
+assets/gregtech/textures/block/iconsets/BLOCK_SOLDERINGALLOY.png

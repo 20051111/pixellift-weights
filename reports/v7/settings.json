@@ -1,0 +1,55 @@
+{
+  "cfg": {
+    "batch": 64,
+    "check": 4,
+    "transfer": 72,
+    "foundation": 64,
+    "scratch": 112,
+    "patience": 28,
+    "pre_steps": 48,
+    "min_steps": 24,
+    "pre_geo": 8192,
+    "geo": 3072,
+    "probe": 192,
+    "width": 96,
+    "depth": 20
+  },
+  "parent": {
+    "format": "PixelLift-V6-1",
+    "parent": "9c46362e016aa92f",
+    "key": "d17f7a96764b",
+    "selected": {
+      "gt5-block": "V5",
+      "gt5-item": "A",
+      "new-block": "C",
+      "new-item": "C"
+    },
+    "modes": {
+      "java-block": "v2crisp",
+      "gt5-block": "half",
+      "new-block": "ink",
+      "java-item": "v2crisp",
+      "gt5-item": "snap",
+      "new-item": "snap"
+    },
+    "weights_sha256": "e568ec41b8d95a199702081681c25bd8b59ed5ec4de84058649ba57b5f698d1d"
+  },
+  "files": {
+    "parent.json": "42ded8933695ba02d17e933feb07bb5bd54179472984f2bb45bdadd414881c96",
+    "geo.py": "a3a0a6cc1b8f30807aea4c30f905e2144a1ceb8e317c670d075223730cfbd3b6",
+    "net7.py": "a3ee5a9505d53c15c5f38277ea146ea5ce3da15d897e94d27d2e89eae34f24c5",
+    "model_v4.py": "90a0c898dbdd08d3529cbd3f27fd12a5cf9b7e311055339669640c9b60fb97b8",
+    "pairs.csv": "3827b2cb3684db3ab5a99a3d45810e10cca98a84e674140fe9bbc25885bea669",
+    "config.json": "b90520eb52918bd57506d036b5e96e820c8c038ff0a0e681ea3203ceadc3005f",
+    "train7.py": "0e8279a670574e0caef73cbe3c5784e7ed4ddf8c5ee700794575bdc62505fd87",
+    "tint_v4.py": "0ec6f14675cf81180e864dc571024e16a5bea775a471fe77ff907cdda270ca02",
+    "sources.json": "2ae897c671cdbc67f90bbbf36ce70ec8a76659b6db8b4433fd0405ee6f342f61",
+    "export7.py": "212c05be748e2ac0c9a45de20009f846413eabd185380497b4745e29c0b67492",
+    "sr_v2.py": "f54b12c780ea0f1d6296447cc83f47315d3ace4b9f4e98fe3236068e95ce23b1",
+    "score7.py": "70e0a5080f980c11256a795f4764cb7224a696b1c6b1ccafd06ecd296fa8d879",
+    "pixel_edges.py": "9caa4385ecf26d569ebf7ad1815398d83c8f386ccce2ccacdbc016b76f342ec2",
+    "data7.py": "294cd12b0de6ff7c47af3192dfaba10eefceb89cf313fb2dd9123efffeeae40e",
+    "start.py": "b0c9147658f8eba79470837ed3d2b73bee3224be76197a0fca0e476898cfb28c"
+  },
+  "torch": "2.14.1+cu130"
+}

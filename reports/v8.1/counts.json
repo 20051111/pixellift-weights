@@ -1,0 +1,22 @@
+{
+  "gt5-block": {
+    "train": 335,
+    "val": 50,
+    "test": 38
+  },
+  "gt5-item": {
+    "train": 824,
+    "val": 109,
+    "test": 105
+  },
+  "new-block": {
+    "train": 2500,
+    "val": 690,
+    "test": 608
+  },
+  "new-item": {
+    "train": 2639,
+    "val": 692,
+    "test": 623
+  }
+}

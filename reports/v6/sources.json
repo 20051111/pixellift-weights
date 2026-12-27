@@ -1,0 +1,158 @@
+{
+  "gtft": {
+    "repo": "Ethryan/GTNH-Faithful-Textures",
+    "commit": "a87375f3a4215d8a7910e25f7d5a67e1a3bde599",
+    "url": "https://codeload.github.com/Ethryan/GTNH-Faithful-Textures/zip/HEAD",
+    "sha256": "c089c587ea84e2f6155f79b4109c83230fb53ff0f59625c72499129fcc920017"
+  },
+  "GT5-Unofficial": {
+    "repo": "GTNewHorizons/GT5-Unofficial",
+    "commit": "88ddb32198d20ed8d127e12c58891aacf37b7343",
+    "url": "https://codeload.github.com/GTNewHorizons/GT5-Unofficial/zip/HEAD",
+    "sha256": "0be9a8332fb2fd7cf0be3eb6fa02db48d2c34df7f653c15a357bb8526552d2da"
+  },
+  "TinkersConstruct": {
+    "repo": "GTNewHorizons/TinkersConstruct",
+    "commit": "9ab973bb0849f6a7860f8c14e8e8a65e69719615",
+    "url": "https://codeload.github.com/GTNewHorizons/TinkersConstruct/zip/HEAD",
+    "sha256": "38a23810ca3450b71d4ba71c5831fc39bdbb1bc3a622b5c808d56d94ff5ace2c"
+  },
+  "Applied-Energistics-2-Unofficial": {
+    "repo": "GTNewHorizons/Applied-Energistics-2-Unofficial",
+    "commit": "9bd4117bf3a219d3a839bcbc7d93c416837e9f91",
+    "url": "https://codeload.github.com/GTNewHorizons/Applied-Energistics-2-Unofficial/zip/HEAD",
+    "sha256": "bd9f07c4aecd37e4a90512a2314746490b75e293d72ab0274f29d8c5a024965a"
+  },
+  "Botania": {
+    "repo": "GTNewHorizons/Botania",
+    "commit": "90007b65c28003959e9dea06fd772979d6baefb9",
+    "url": "https://codeload.github.com/GTNewHorizons/Botania/zip/HEAD",
+    "sha256": "a1be50862199b58f664fa8c2b92eb665211f7b6873db7b32933269ea214542ab"
+  },
+  "ForestryMC": {
+    "repo": "GTNewHorizons/ForestryMC",
+    "commit": "295be99559a733211caf805ae28069f51ab22361",
+    "url": "https://codeload.github.com/GTNewHorizons/ForestryMC/zip/HEAD",
+    "sha256": "2d6e74cc8ebd3508ca9d9ea4c4363111e2645166157ca84b418851b80478def1"
+  },
+  "Binnie": {
+    "repo": "GTNewHorizons/Binnie",
+    "commit": "aa3e32bdd75826dc75d9028da179238d56fa41fb",
+    "url": "https://codeload.github.com/GTNewHorizons/Binnie/zip/HEAD",
+    "sha256": "e300f0e4e63a883763728461a97b2eeaa27378a224cce6624ec1920e0348089c"
+  },
+  "NewHorizonsCoreMod": {
+    "repo": "GTNewHorizons/NewHorizonsCoreMod",
+    "commit": "b3e6899c750ae70c72edd16fe6a65e78526e2d4e",
+    "url": "https://codeload.github.com/GTNewHorizons/NewHorizonsCoreMod/zip/HEAD",
+    "sha256": "1c394a4eac530f2ad6a509e0cc7b4c9ac8ca478d935dea1c578adeffbae27979"
+  },
+  "EnderIO": {
+    "repo": "GTNewHorizons/EnderIO",
+    "commit": "f75741c379a13c2077e90619cfdc71de023809b5",
+    "url": "https://codeload.github.com/GTNewHorizons/EnderIO/zip/HEAD",
+    "sha256": "1edf4cca10cbf51b3e6201f82be15a8644d6f7a9a6913352613522d34c7b1980"
+  },
+  "Natura": {
+    "repo": "GTNewHorizons/Natura",
+    "commit": "da2b251237679921f327c3c6ba4cb1ab055f6a5f",
+    "url": "https://codeload.github.com/GTNewHorizons/Natura/zip/HEAD",
+    "sha256": "89fbe7a847ffbb7a74667c3885e79a841bd5dce3c44056a471d6e90c5f207af3"
+  },
+  "Chisel": {
+    "repo": "GTNewHorizons/Chisel",
+    "commit": "258dc3fd9b980ecf0f97a3c3a1856420fb42d750",
+    "url": "https://codeload.github.com/GTNewHorizons/Chisel/zip/HEAD",
+    "sha256": "b74696c788822ad8b3da70f504f495e175f672184a8b4887e5e348efad132ca5"
+  },
+  "Nuclear-Control": {
+    "repo": "GTNewHorizons/Nuclear-Control",
+    "commit": "9ad4ae7aa56436239f57f01fe138c08218969db5",
+    "url": "https://codeload.github.com/GTNewHorizons/Nuclear-Control/zip/HEAD",
+    "sha256": "aa26aa0fa05160c15aa207e468eab2471e0724c9fa5d48e39b1ecd3f21c4f451"
+  },
+  "LogisticsPipes": {
+    "repo": "GTNewHorizons/LogisticsPipes",
+    "commit": "74362b0b7ddef0c4ac7b7646df0ab49f9330eed2",
+    "url": "https://codeload.github.com/GTNewHorizons/LogisticsPipes/zip/HEAD",
+    "sha256": "a0836acd59b25cae87ab71e9e3c53c8aaf9e18aa5da8b03f76672613e0f96f53"
+  },
+  "BuildCraft": {
+    "repo": "GTNewHorizons/BuildCraft",
+    "commit": "d23d18adf2bb2c431bdd78abff3c8501876278be",
+    "url": "https://codeload.github.com/GTNewHorizons/BuildCraft/zip/HEAD",
+    "sha256": "d4f3fb2999978166bb89be8b727a26b9e3aec891b5182e8ea3028bfa89602d95"
+  },
+  "Railcraft": {
+    "repo": "GTNewHorizons/Railcraft",
+    "commit": "7fc5832c72d67436b843d28a89df47a6cac0f2e6",
+    "url": "https://codeload.github.com/GTNewHorizons/Railcraft/zip/HEAD",
+    "sha256": "8dfe7985cfc931842cbc370a2fabe7c87326e9ceb30e6167517fa1e66029b9fe"
+  },
+  "CropsNH": {
+    "repo": "GTNewHorizons/CropsNH",
+    "commit": "e926db13d8dce981665df281fbca49e09bf0a85b",
+    "url": "https://codeload.github.com/GTNewHorizons/CropsNH/zip/HEAD",
+    "sha256": "a327cb7ab94d53ff6defb189a2b9218fed37ab48fb63d6e85458aa2d91ad788e"
+  },
+  "Galacticraft": {
+    "repo": "GTNewHorizons/Galacticraft",
+    "commit": "ba1d9c46738da12242060f7e222c60cd904b0150",
+    "url": "https://codeload.github.com/GTNewHorizons/Galacticraft/zip/HEAD",
+    "sha256": "5beca8f313d3aa17cfa60852271e931c9b9d6a0d3abbebee9dc9371124577145"
+  },
+  "twilightforest": {
+    "repo": "GTNewHorizons/twilightforest",
+    "commit": "5cefd747c67c21cda685b8628396f6d326d1f0ad",
+    "url": "https://codeload.github.com/GTNewHorizons/twilightforest/zip/HEAD",
+    "sha256": "ec5e2d8d677de7506570750ef1c95552250ab62e1c65aa82580f2d9602e8f369"
+  },
+  "BloodMagic": {
+    "repo": "GTNewHorizons/BloodMagic",
+    "commit": "8bc18ede74ec0dc6efd783e4689147f6a8a9308d",
+    "url": "https://codeload.github.com/GTNewHorizons/BloodMagic/zip/HEAD",
+    "sha256": "18040e65b5ca5d38e5587c154fad676d8a8600e19188570757ac54c0c78eab91"
+  },
+  "ProjectRed": {
+    "repo": "GTNewHorizons/ProjectRed",
+    "commit": "d7c5dfcea08d0b650e4064769aa65baad5d18b95",
+    "url": "https://codeload.github.com/GTNewHorizons/ProjectRed/zip/HEAD",
+    "sha256": "5700a696d4e804edb47341cf5b496e86560a4b3b51a24fc5ca92fd9e7447cd96"
+  },
+  "StorageDrawers": {
+    "repo": "GTNewHorizons/StorageDrawers",
+    "commit": "4aed50c5522e63104aa60f8b28e7b23f196f62fc",
+    "url": "https://codeload.github.com/GTNewHorizons/StorageDrawers/zip/HEAD",
+    "sha256": "946fedfa13040fc7ff552cb07323aeb860da05a8a5f8d23db904fb6de70c1b4a"
+  },
+  "OpenBlocks": {
+    "repo": "GTNewHorizons/OpenBlocks",
+    "commit": "f450cdb784c76b9eca5e70a1ec77f2126c1d9ea4",
+    "url": "https://codeload.github.com/GTNewHorizons/OpenBlocks/zip/HEAD",
+    "sha256": "e6b40550c146a5734b45686f43372b8914e2fd607a31a8b73e822e1725bc067b"
+  },
+  "Avaritia": {
+    "repo": "GTNewHorizons/Avaritia",
+    "commit": "b9a03a71c607b9e9b88e8a377e619c3a09d0f686",
+    "url": "https://codeload.github.com/GTNewHorizons/Avaritia/zip/HEAD",
+    "sha256": "962d49ff71cdda761a70673b45b5d7b415691bb807da404aeca5b946860e6ca4"
+  },
+  "Draconic-Evolution": {
+    "repo": "GTNewHorizons/Draconic-Evolution",
+    "commit": "86ab5cffbd31fc55135e7c4d2a2b730c52699505",
+    "url": "https://codeload.github.com/GTNewHorizons/Draconic-Evolution/zip/HEAD",
+    "sha256": "7f05433fbe21ae7de2602ae59f9cd341be976bada1dfdab2cddc9145c97d6a78"
+  },
+  "MagicBees": {
+    "repo": "GTNewHorizons/MagicBees",
+    "commit": "2f2baa58b7578cf5a10831c52c3e49552aafb122",
+    "url": "https://codeload.github.com/GTNewHorizons/MagicBees/zip/HEAD",
+    "sha256": "0d9ea8abe4d7f4bd2682f1e7fd49bbce8311f14ef30dd831cff3d19b8b8152b6"
+  },
+  "ThaumicTinkerer": {
+    "repo": "GTNewHorizons/ThaumicTinkerer",
+    "commit": "e2ba4359da410740be312c02a10b011c3c62f1cc",
+    "url": "https://codeload.github.com/GTNewHorizons/ThaumicTinkerer/zip/HEAD",
+    "sha256": "52b421730bc47827b7e3fe5dec8e5dd2504a32d5edd8d54127d12468a24d9f4c"
+  }
+}

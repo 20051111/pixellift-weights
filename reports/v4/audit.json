@@ -1,0 +1,44 @@
+{
+  "java_id": "d1b419a8df39c2fae27bd653707c8c8f06a17b34f9f96f31dac3837959edc832",
+  "gt_filter": {
+    "size_or_blank": 250,
+    "accepted": 2299,
+    "metadata": 947,
+    "duplicate": 1571,
+    "unreadable": 56
+  },
+  "java": {
+    "train": {
+      "total": 1136,
+      "block": 684,
+      "item": 452
+    },
+    "val": {
+      "total": 236,
+      "block": 176,
+      "item": 60
+    },
+    "test": {
+      "total": 236,
+      "block": 115,
+      "item": 121
+    }
+  },
+  "gtnh": {
+    "train": {
+      "total": 1609,
+      "block": 463,
+      "item": 1146
+    },
+    "val": {
+      "total": 345,
+      "block": 99,
+      "item": 246
+    },
+    "test": {
+      "total": 345,
+      "block": 99,
+      "item": 246
+    }
+  }
+}

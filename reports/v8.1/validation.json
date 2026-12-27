@@ -1,0 +1,291 @@
+{
+  "gt5-block": {
+    "transfer": {
+      "mode": "locked",
+      "values": {
+        "mae": 12.97089672088623,
+        "alpha": 4.096484184265137,
+        "edge": 9.775861740112305,
+        "texture": 6.016333103179932,
+        "score": 17.02777862548828,
+        "placement": 10.315735816955566,
+        "dots": 0.7599999904632568,
+        "gaps": 31.420000076293945,
+        "extra_colours": 6.259999752044678,
+        "split": 0.09664062410593033,
+        "alpha_changes": 0.0,
+        "input_error": 2.9753222465515137,
+        "synthetic_drift": 0.9980207085609436,
+        "synthetic_temporal": 1.4842969179153442,
+        "animation_drift": 0.6078518629074097,
+        "animation_temporal": 1.7338294982910156
+      },
+      "reject": [
+        "V6/overall",
+        "V6/placement",
+        "V6/mae",
+        "V6/edge",
+        "V6/gaps",
+        "V71/overall",
+        "V71/placement",
+        "V71/mae",
+        "V71/edge",
+        "V71/dots",
+        "V71/gaps"
+      ],
+      "rank": 1.0575625747232509,
+      "ratios": {
+        "V6": 1.0377301581618135,
+        "V71": 1.0575625747232509
+      },
+      "step": 512,
+      "tag": "transfer"
+    },
+    "scratch": {
+      "mode": "contour",
+      "values": {
+        "mae": 12.886799812316895,
+        "alpha": 4.056640625,
+        "edge": 9.935232162475586,
+        "texture": 5.777013301849365,
+        "score": 16.93167495727539,
+        "placement": 10.312722206115723,
+        "dots": 2.200000047683716,
+        "gaps": 34.939998626708984,
+        "extra_colours": 6.239999771118164,
+        "split": 0.24609375,
+        "alpha_changes": 1.1999999284744263,
+        "input_error": 3.8201143741607666,
+        "synthetic_drift": 0.36861827969551086,
+        "synthetic_temporal": 0.4622669517993927,
+        "animation_drift": 0.8180709481239319,
+        "animation_temporal": 2.0927939414978027
+      },
+      "reject": [
+        "V6/overall",
+        "V6/placement",
+        "V6/mae",
+        "V6/edge",
+        "V6/dots",
+        "V6/gaps",
+        "V71/overall",
+        "V71/placement",
+        "V71/edge",
+        "V71/dots",
+        "V71/gaps",
+        "animation_drift",
+        "animation_temporal"
+      ],
+      "rank": 1.1099150440947239,
+      "ratios": {
+        "V6": 1.086389069648211,
+        "V71": 1.1099150440947239
+      },
+      "step": 512,
+      "tag": "scratch"
+    }
+  },
+  "gt5-item": {
+    "transfer": {
+      "mode": "contour",
+      "values": {
+        "mae": 10.209768295288086,
+        "alpha": 9.056936264038086,
+        "edge": 12.081777572631836,
+        "texture": 6.624863147735596,
+        "score": 15.460877418518066,
+        "placement": 14.30894947052002,
+        "dots": 1.247706413269043,
+        "gaps": 37.95412826538086,
+        "extra_colours": 2.0458714962005615,
+        "split": 0.14983513951301575,
+        "alpha_changes": 6.669724464416504,
+        "input_error": 3.1101009845733643,
+        "synthetic_drift": 1.332184076309204,
+        "synthetic_temporal": 2.3130054473876953,
+        "animation_drift": 1.2532230615615845,
+        "animation_temporal": 5.1145806312561035
+      },
+      "reject": [
+        "animation_drift"
+      ],
+      "rank": 0.9550395115565798,
+      "ratios": {
+        "V6": 0.9168605187855572,
+        "V71": 0.9550395115565798
+      },
+      "step": 512,
+      "tag": "transfer"
+    },
+    "scratch": {
+      "mode": "contour",
+      "values": {
+        "mae": 10.818450927734375,
+        "alpha": 9.395059585571289,
+        "edge": 13.11167049407959,
+        "texture": 6.946323394775391,
+        "score": 16.425140380859375,
+        "placement": 15.035122871398926,
+        "dots": 1.5504586696624756,
+        "gaps": 43.88990783691406,
+        "extra_colours": 2.082568645477295,
+        "split": 0.1904744803905487,
+        "alpha_changes": 5.6422014236450195,
+        "input_error": 2.7838122844696045,
+        "synthetic_drift": 0.6558461785316467,
+        "synthetic_temporal": 1.5937386751174927,
+        "animation_drift": 1.3037017583847046,
+        "animation_temporal": 4.998647689819336
+      },
+      "reject": [
+        "V6/placement",
+        "V6/mae",
+        "V6/edge",
+        "V71/overall",
+        "V71/edge",
+        "animation_drift"
+      ],
+      "rank": 1.005038530426644,
+      "ratios": {
+        "V6": 0.9670993348370176,
+        "V71": 1.005038530426644
+      },
+      "step": 1024,
+      "tag": "scratch"
+    }
+  },
+  "new-block": {
+    "transfer": {
+      "mode": "contour",
+      "values": {
+        "mae": 8.822077751159668,
+        "alpha": 2.198331356048584,
+        "edge": 7.246735095977783,
+        "texture": 3.973722219467163,
+        "score": 11.64833927154541,
+        "placement": 7.018211841583252,
+        "dots": 0.6768116354942322,
+        "gaps": 18.57391357421875,
+        "extra_colours": 5.2855072021484375,
+        "split": 0.14249886572360992,
+        "alpha_changes": 2.275362491607666,
+        "input_error": 2.2659060955047607,
+        "synthetic_drift": 0.9012228846549988,
+        "synthetic_temporal": 1.3455830812454224,
+        "animation_drift": 0.7289328575134277,
+        "animation_temporal": 1.3553415536880493
+      },
+      "reject": [
+        "V6/mae",
+        "V6/gaps",
+        "V71/dots"
+      ],
+      "rank": 0.9776971945572486,
+      "ratios": {
+        "V6": 0.951558367539728,
+        "V71": 0.9776971945572486
+      },
+      "step": 1024,
+      "tag": "transfer"
+    },
+    "scratch": {
+      "mode": "contour",
+      "values": {
+        "mae": 9.020522117614746,
+        "alpha": 2.2931840419769287,
+        "edge": 7.425687313079834,
+        "texture": 4.010006904602051,
+        "score": 11.908263206481934,
+        "placement": 7.107402324676514,
+        "dots": 0.7144927978515625,
+        "gaps": 19.271015167236328,
+        "extra_colours": 5.404347896575928,
+        "split": 0.17395834624767303,
+        "alpha_changes": 2.0014493465423584,
+        "input_error": 1.979383945465088,
+        "synthetic_drift": 0.3181493878364563,
+        "synthetic_temporal": 0.41274455189704895,
+        "animation_drift": 1.1901228427886963,
+        "animation_temporal": 1.505208969116211
+      },
+      "reject": [
+        "V6/mae",
+        "V6/gaps",
+        "V71/dots",
+        "animation_drift",
+        "animation_temporal"
+      ],
+      "rank": 0.9897208817571187,
+      "ratios": {
+        "V6": 0.9651173747406182,
+        "V71": 0.9897208817571187
+      },
+      "step": 512,
+      "tag": "scratch"
+    }
+  },
+  "new-item": {
+    "transfer": {
+      "mode": "contour",
+      "values": {
+        "mae": 7.032042026519775,
+        "alpha": 8.936437606811523,
+        "edge": 8.577958106994629,
+        "texture": 4.689453601837158,
+        "score": 11.008066177368164,
+        "placement": 10.40964412689209,
+        "dots": 0.8800578117370605,
+        "gaps": 32.85837936401367,
+        "extra_colours": 1.2167630195617676,
+        "split": 0.11680364608764648,
+        "alpha_changes": 5.241329193115234,
+        "input_error": 2.532160758972168,
+        "synthetic_drift": 1.192578911781311,
+        "synthetic_temporal": 2.089153289794922,
+        "animation_drift": 4.5485148429870605,
+        "animation_temporal": 3.417506694793701
+      },
+      "reject": [
+        "animation_drift"
+      ],
+      "rank": 0.9485120764943638,
+      "ratios": {
+        "V6": 0.9138349687952498,
+        "V71": 0.9485120764943638
+      },
+      "step": 1024,
+      "tag": "transfer"
+    },
+    "scratch": {
+      "mode": "contour",
+      "values": {
+        "mae": 7.443790912628174,
+        "alpha": 9.22470474243164,
+        "edge": 9.059969902038574,
+        "texture": 4.986756324768066,
+        "score": 11.628605842590332,
+        "placement": 10.940524101257324,
+        "dots": 0.5924855470657349,
+        "gaps": 32.13583755493164,
+        "extra_colours": 1.2355490922927856,
+        "split": 0.10378657281398773,
+        "alpha_changes": 5.306358337402344,
+        "input_error": 1.9835362434387207,
+        "synthetic_drift": 0.6701180338859558,
+        "synthetic_temporal": 1.590463638305664,
+        "animation_drift": 4.4799933433532715,
+        "animation_temporal": 3.4021260738372803
+      },
+      "reject": [
+        "animation_drift"
+      ],
+      "rank": 0.9698909864872767,
+      "ratios": {
+        "V6": 0.9395530956841215,
+        "V71": 0.9698909864872767
+      },
+      "step": 1024,
+      "tag": "scratch"
+    }
+  }
+}

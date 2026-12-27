@@ -1,0 +1,51 @@
+{
+  "fingerprint": "d1b419a8df39c2fae27bd653707c8c8f06a17b34f9f96f31dac3837959edc832",
+  "smoke": false,
+  "views": 4,
+  "goals": [
+    40,
+    160,
+    500
+  ],
+  "patience": 45,
+  "requested_batch": 0,
+  "amp": true,
+  "device": "Tesla T4",
+  "torch": "2.14.1+cu130",
+  "source": "paired_zip",
+  "split_counts": {
+    "train": 1136,
+    "val": 236,
+    "test": 236
+  },
+  "files": {
+    "train_sr_v2.py": "f53aadc33c460424d06e17e0010ee8f71f55705c5f8547d5321b2d45f84cf8e0",
+    "sr_v2.py": "28c7fcd8c92b964e1e9b700e812268616ebac7bc38e2a3559429d447f7a33f13",
+    "train_sr.py": "1d98387a4a7bc050c356e7d010af1b4be599e2166274194690d2aa3677e9ca2c",
+    "mc_upscale.py": "234bef27c130a319b1a089ac03ce145fdf3ae0d1e0424a1565bd89a68d66759e"
+  },
+  "run": "2b63ba878a992245",
+  "batch": 64,
+  "calibration": [
+    {
+      "batch": 32,
+      "samples_sec": 939.9903741460478,
+      "peak_mib": 185.865234375
+    },
+    {
+      "batch": 64,
+      "samples_sec": 2790.3318489347866,
+      "peak_mib": 269.052734375
+    },
+    {
+      "batch": 128,
+      "samples_sec": 2805.251293665929,
+      "peak_mib": 436.92822265625
+    },
+    {
+      "batch": 256,
+      "samples_sec": 2899.42443231121,
+      "peak_mib": 770.93017578125
+    }
+  ]
+}

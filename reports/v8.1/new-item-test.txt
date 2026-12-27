@@ -1,0 +1,10 @@
+assets/dreamcraft/textures/item/coins/background/big2.png
+assets/tinker/textures/item/longsword/cactus_longsword_accessory.png
+assets/tinker/textures/item/parts/ardite_hammer_head.png
+assets/forestry/textures/item/apiaristChest.png
+assets/forestry/textures/item/triggers/lowSoil.png
+assets/dreamcraft/textures/item/itemIrradiantReinforcedAluminiumPlate.png
+assets/tinker/textures/item/broadsword/wood_sword_accessory.png
+assets/tinker/textures/item/dagger/thaumium_dagger_blade_broken.png
+assets/tinker/textures/item/parts/obsidian_medium_guard.png
+assets/tinker/textures/item/excavator/thaumium_excavator_head.png

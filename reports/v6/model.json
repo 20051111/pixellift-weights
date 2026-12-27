@@ -1,0 +1,20 @@
+{
+  "format": "PixelLift-V6-1",
+  "parent": "9c46362e016aa92f",
+  "key": "d17f7a96764b",
+  "selected": {
+    "gt5-block": "V5",
+    "gt5-item": "A",
+    "new-block": "C",
+    "new-item": "C"
+  },
+  "modes": {
+    "java-block": "v2crisp",
+    "gt5-block": "half",
+    "new-block": "ink",
+    "java-item": "v2crisp",
+    "gt5-item": "snap",
+    "new-item": "snap"
+  },
+  "weights_sha256": "e568ec41b8d95a199702081681c25bd8b59ed5ec4de84058649ba57b5f698d1d"
+}

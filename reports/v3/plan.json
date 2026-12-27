@@ -1,0 +1,116 @@
+{
+  "v2_sha": "536d95812340ab9cde2504295051cbeb4fff21adcf6878b0dde4c665d70d23a7",
+  "smoke": false,
+  "goals": [
+    60,
+    200,
+    400
+  ],
+  "images": 4096,
+  "patience": 50,
+  "configs": {
+    "java_control": {
+      "width": 80,
+      "depth": 20,
+      "style": false,
+      "source": "java",
+      "warm": null
+    },
+    "java_large": {
+      "width": 128,
+      "depth": 24,
+      "style": false,
+      "source": "java",
+      "warm": null
+    },
+    "java_pixel": {
+      "width": 128,
+      "depth": 24,
+      "style": true,
+      "source": "java",
+      "warm": null
+    },
+    "gt_only": {
+      "width": 128,
+      "depth": 24,
+      "style": true,
+      "source": "gtnh",
+      "warm": null
+    },
+    "mixed": {
+      "width": 128,
+      "depth": 24,
+      "style": true,
+      "source": "mixed",
+      "warm": null
+    },
+    "gt_transfer": {
+      "width": 128,
+      "depth": 24,
+      "style": true,
+      "source": "gtnh",
+      "warm": "java_pixel"
+    },
+    "gt_small": {
+      "width": 80,
+      "depth": 20,
+      "style": true,
+      "source": "gtnh",
+      "warm": null
+    },
+    "v2_finetune": {
+      "width": 80,
+      "depth": 20,
+      "style": true,
+      "source": "gtnh",
+      "warm": "replica"
+    },
+    "mixed_kd": {
+      "width": 128,
+      "depth": 24,
+      "style": true,
+      "source": "mixed",
+      "warm": null
+    }
+  },
+  "data_id": "2078ab625210aacdc00a92070c92a17f3a89654fbe1fae1dec2a7bc39ec48613",
+  "requested_batch": 0,
+  "device": "NVIDIA A100-SXM4-40GB",
+  "torch": "2.14.1+cu130",
+  "precision": "bf16",
+  "code": {
+    "train_sr_v3.py": "670c6592118d65d3a71473b0869ec8bf59ee691df90af91eec91b848078aafa5",
+    "pairs_v3.py": "32ee23d01f942418792039616cf3a347a307eb30ab71c9944da514dfcee3b946",
+    "predict_sr_v3.py": "ca6a0f9497f545165d4701ee10c89ba46df689d88a5a7b31113eb16a58636307",
+    "sr_v2.py": "28c7fcd8c92b964e1e9b700e812268616ebac7bc38e2a3559429d447f7a33f13",
+    "train_sr.py": "1d98387a4a7bc050c356e7d010af1b4be599e2166274194690d2aa3677e9ca2c",
+    "mc_upscale.py": "234bef27c130a319b1a089ac03ce145fdf3ae0d1e0424a1565bd89a68d66759e",
+    "v2_transfer.py": "700f35d228ac2220d6150b44b22e04780180e5fcfb93d7be7381377a448d3115",
+    "pixel_edges.py": "9caa4385ecf26d569ebf7ad1815398d83c8f386ccce2ccacdbc016b76f342ec2",
+    "predict_v2_crisp.py": "2380d8884cb3e35b89129c9574c621af90c2b1c58cc438010eec3888d02ae928"
+  },
+  "key": "e66ffd84b90698a4",
+  "batch": 256,
+  "benchmark": [
+    {
+      "batch": 32,
+      "images_s": 1385.458448070475,
+      "peak_mib": 586.63720703125
+    },
+    {
+      "batch": 64,
+      "images_s": 2787.111019028055,
+      "peak_mib": 745.09423828125
+    },
+    {
+      "batch": 128,
+      "images_s": 5427.277148962113,
+      "peak_mib": 1066.8798828125
+    },
+    {
+      "batch": 256,
+      "images_s": 9078.958524863774,
+      "peak_mib": 1705.095703125
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+assets/gregtech/textures/item/materialicons/CUSTOM/electrotine/dustImpure_OVERLAY.png
+assets/gregtech/textures/item/gt.metaitem.01/100.png
+assets/gregtech/textures/item/gt.metaitem.01/620.png
+assets/gregtech/textures/item/materialicons/CUSTOM/awakeneddraconium/toolWrench_OVERLAY.png
+assets/gregtech/textures/item/materialicons/CUSTOM/bedrockium/toolHeadAngleGrinder.png
+assets/gregtech/textures/item/materialicons/CUSTOM/ichorium/toolHeadAngleGrinder_OVERLAY.png
+assets/goodgenerator/textures/item/microHeater.png
+assets/gregtech/textures/item/gt.360k_Space_Coolantcell.png
+assets/gregtech/textures/item/gt.metaitem.02/124.png
+assets/gregtech/textures/item/gt.depletedRodHighDensityPlutonium.png

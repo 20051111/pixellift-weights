@@ -1,0 +1,57 @@
+{
+  "smoke": false,
+  "v2_sha": "536d95812340ab9cde2504295051cbeb4fff21adcf6878b0dde4c665d70d23a7",
+  "parent": "e66ffd84b90698a4",
+  "v3_sha": "7fe035ca4e74c1fd617f62fa809352ce0b2aa2994d36b2d00d244a90edb28445",
+  "goals": [
+    60,
+    180,
+    360
+  ],
+  "patience": 60,
+  "wide": [
+    192,
+    28
+  ],
+  "device": "NVIDIA L4",
+  "torch": "2.14.1+cu130",
+  "code": {
+    "model_v4.py": "90a0c898dbdd08d3529cbd3f27fd12a5cf9b7e311055339669640c9b60fb97b8",
+    "pixel_edges.py": "9caa4385ecf26d569ebf7ad1815398d83c8f386ccce2ccacdbc016b76f342ec2",
+    "predict_v4.py": "b6df7bf43c5a3cf69cd84dd408a6d7bac05a2431d4c446cfc3f85057b811d99a",
+    "train_v4.py": "05c9737cbcf0e4aee93b6fde6244a6a7455517c02f23129efecb831613b8f167",
+    "losses_v4.py": "364e8e533cb2ce75e0c23f8958eaee1299ee78629e7affeea236fe806814d0a7",
+    "sr_v2.py": "28c7fcd8c92b964e1e9b700e812268616ebac7bc38e2a3559429d447f7a33f13",
+    "pairs_v3.py": "32ee23d01f942418792039616cf3a347a307eb30ab71c9944da514dfcee3b946",
+    "train_sr.py": "1d98387a4a7bc050c356e7d010af1b4be599e2166274194690d2aa3677e9ca2c",
+    "mc_upscale.py": "234bef27c130a319b1a089ac03ce145fdf3ae0d1e0424a1565bd89a68d66759e",
+    "v2_transfer.py": "700f35d228ac2220d6150b44b22e04780180e5fcfb93d7be7381377a448d3115",
+    "tint_v4.py": "0ec6f14675cf81180e864dc571024e16a5bea775a471fe77ff907cdda270ca02"
+  },
+  "requested_batch": 0,
+  "batch": 128,
+  "images": 4096,
+  "benchmarks": [
+    {
+      "batch": 64,
+      "images_s": 1248.2082896406941,
+      "peak_mib": 868.091796875
+    },
+    {
+      "batch": 128,
+      "images_s": 1410.8956056009752,
+      "peak_mib": 1427.626953125
+    },
+    {
+      "batch": 256,
+      "images_s": 1345.5474152516995,
+      "peak_mib": 2529.98828125
+    },
+    {
+      "batch": 512,
+      "images_s": 1243.206388815091,
+      "peak_mib": 4733.9765625
+    }
+  ],
+  "key": "a86e97a70288dfb5"
+}
