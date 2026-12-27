@@ -1,0 +1,14 @@
+{
+  "default_machine_zip": {
+    "inference_inputs": 122,
+    "matched": 173
+  },
+  "extended_exact_replay": {
+    "inference_inputs": 0,
+    "matched": 206
+  },
+  "strict_exact_replay": {
+    "inference_inputs": 0,
+    "matched": 191
+  }
+}

@@ -1,0 +1,395 @@
+{
+  "scopes": {
+    "machine_check_extended": {
+      "by_method": {
+        "anchor": {
+          "method": {
+            "anchor": 27
+          },
+          "paths": 27,
+          "saved": 0
+        },
+        "identity": {
+          "method": {
+            "identity": 51
+          },
+          "paths": 51,
+          "saved": 51
+        },
+        "single": {
+          "method": {
+            "single": 95
+          },
+          "paths": 95,
+          "saved": 0
+        }
+      },
+      "changed_paths": 0,
+      "exceptions": {},
+      "inference_inputs": 122,
+      "method": {
+        "anchor": 27,
+        "identity": 51,
+        "single": 95
+      },
+      "overlays": {
+        "method": {
+          "anchor": 11,
+          "identity": 19,
+          "single": 95
+        },
+        "paths": 125,
+        "saved": 19
+      },
+      "paths": 173,
+      "saved": 51,
+      "selectors": 0,
+      "tier": {
+        "method": {
+          "anchor": 16,
+          "identity": 32
+        },
+        "paths": 48,
+        "saved": 32
+      }
+    },
+    "machine_check_strict": {
+      "by_method": {
+        "anchor": {
+          "method": {
+            "anchor": 27
+          },
+          "paths": 27,
+          "saved": 0
+        },
+        "identity": {
+          "method": {
+            "identity": 51
+          },
+          "paths": 51,
+          "saved": 51
+        },
+        "single": {
+          "method": {
+            "single": 95
+          },
+          "paths": 95,
+          "saved": 0
+        }
+      },
+      "changed_paths": 0,
+      "exceptions": {},
+      "inference_inputs": 122,
+      "method": {
+        "anchor": 27,
+        "identity": 51,
+        "single": 95
+      },
+      "overlays": {
+        "method": {
+          "anchor": 11,
+          "identity": 19,
+          "single": 95
+        },
+        "paths": 125,
+        "saved": 19
+      },
+      "paths": 173,
+      "saved": 51,
+      "selectors": 0,
+      "tier": {
+        "method": {
+          "anchor": 16,
+          "identity": 32
+        },
+        "paths": 48,
+        "saved": 32
+      }
+    },
+    "train_extended": {
+      "by_method": {
+        "anchor": {
+          "method": {
+            "anchor": 44
+          },
+          "paths": 44,
+          "saved": 0
+        },
+        "individual": {
+          "method": {
+            "individual": 1
+          },
+          "paths": 1,
+          "saved": 0
+        },
+        "local": {
+          "method": {
+            "local": 39
+          },
+          "paths": 39,
+          "saved": 39
+        },
+        "palette": {
+          "method": {
+            "palette": 162
+          },
+          "paths": 162,
+          "saved": 162
+        },
+        "single": {
+          "method": {
+            "single": 192
+          },
+          "paths": 192,
+          "saved": 0
+        }
+      },
+      "changed_paths": 195,
+      "exceptions": {
+        "layout_drift": 1
+      },
+      "inference_inputs": 237,
+      "method": {
+        "anchor": 44,
+        "individual": 1,
+        "local": 39,
+        "palette": 162,
+        "single": 192
+      },
+      "paths": 438,
+      "saved": 201,
+      "selectors": 44
+    },
+    "train_strict": {
+      "by_method": {
+        "anchor": {
+          "method": {
+            "anchor": 44
+          },
+          "paths": 44,
+          "saved": 0
+        },
+        "individual": {
+          "method": {
+            "individual": 40
+          },
+          "paths": 40,
+          "saved": 0
+        },
+        "palette": {
+          "method": {
+            "palette": 162
+          },
+          "paths": 162,
+          "saved": 162
+        },
+        "single": {
+          "method": {
+            "single": 192
+          },
+          "paths": 192,
+          "saved": 0
+        }
+      },
+      "changed_paths": 156,
+      "exceptions": {
+        "local_disabled": 40
+      },
+      "inference_inputs": 276,
+      "method": {
+        "anchor": 44,
+        "individual": 40,
+        "palette": 162,
+        "single": 192
+      },
+      "paths": 438,
+      "saved": 162,
+      "selectors": 29
+    },
+    "validation_extended": {
+      "by_method": {
+        "anchor": {
+          "mae": {
+            "independent": 6.6033,
+            "nn": 8.7264,
+            "shared": 6.6033
+          },
+          "method": {
+            "anchor": 12
+          },
+          "paths": 12,
+          "saved": 0,
+          "vs_independent": {
+            "equal": 12
+          }
+        },
+        "local": {
+          "mae": {
+            "independent": 8.6483,
+            "nn": 12.4297,
+            "shared": 9.3019
+          },
+          "method": {
+            "local": 14
+          },
+          "paths": 14,
+          "saved": 14,
+          "vs_independent": {
+            "better": 6,
+            "worse": 8
+          }
+        },
+        "palette": {
+          "mae": {
+            "independent": 3.6666,
+            "nn": 4.4458,
+            "shared": 3.7755
+          },
+          "method": {
+            "palette": 76
+          },
+          "paths": 76,
+          "saved": 76,
+          "vs_independent": {
+            "better": 30,
+            "equal": 3,
+            "worse": 43
+          }
+        },
+        "single": {
+          "mae": {
+            "independent": 8.5386,
+            "nn": 9.2686,
+            "shared": 8.5386
+          },
+          "method": {
+            "single": 44
+          },
+          "paths": 44,
+          "saved": 0,
+          "vs_independent": {
+            "equal": 44
+          }
+        }
+      },
+      "changed_paths": 88,
+      "exceptions": {},
+      "inference_inputs": 56,
+      "mae": {
+        "independent": 5.854,
+        "nn": 7.0166,
+        "shared": 5.9733
+      },
+      "method": {
+        "anchor": 12,
+        "local": 14,
+        "palette": 76,
+        "single": 44
+      },
+      "paths": 146,
+      "saved": 90,
+      "selectors": 12,
+      "vs_independent": {
+        "better": 36,
+        "equal": 59,
+        "worse": 51
+      }
+    },
+    "validation_strict": {
+      "by_method": {
+        "anchor": {
+          "mae": {
+            "independent": 6.6033,
+            "nn": 8.7264,
+            "shared": 6.6033
+          },
+          "method": {
+            "anchor": 12
+          },
+          "paths": 12,
+          "saved": 0,
+          "vs_independent": {
+            "equal": 12
+          }
+        },
+        "individual": {
+          "mae": {
+            "independent": 8.6483,
+            "nn": 12.4297,
+            "shared": 8.6483
+          },
+          "method": {
+            "individual": 14
+          },
+          "paths": 14,
+          "saved": 0,
+          "vs_independent": {
+            "equal": 14
+          }
+        },
+        "palette": {
+          "mae": {
+            "independent": 3.6666,
+            "nn": 4.4458,
+            "shared": 3.7755
+          },
+          "method": {
+            "palette": 76
+          },
+          "paths": 76,
+          "saved": 76,
+          "vs_independent": {
+            "better": 30,
+            "equal": 3,
+            "worse": 43
+          }
+        },
+        "single": {
+          "mae": {
+            "independent": 8.5386,
+            "nn": 9.2686,
+            "shared": 8.5386
+          },
+          "method": {
+            "single": 44
+          },
+          "paths": 44,
+          "saved": 0,
+          "vs_independent": {
+            "equal": 44
+          }
+        }
+      },
+      "changed_paths": 74,
+      "exceptions": {
+        "local_disabled": 14
+      },
+      "inference_inputs": 70,
+      "mae": {
+        "independent": 5.854,
+        "nn": 7.0166,
+        "shared": 5.9106
+      },
+      "method": {
+        "anchor": 12,
+        "individual": 14,
+        "palette": 76,
+        "single": 44
+      },
+      "paths": 146,
+      "saved": 76,
+      "selectors": 7,
+      "vs_independent": {
+        "better": 30,
+        "equal": 73,
+        "worse": 43
+      }
+    }
+  },
+  "weights": {
+    "gt5-block": "01287548e83c5a7957313427d6b0363a2400285ee2d4ee89d636ae4c1fd3a33e",
+    "gt5-item": "b1f4400d2a51a0a42e6cfec2f1a47c267de7011fda9fb3292538abca067fb6c5",
+    "new-block": "e753c043c2ccdd0d361c96caea9300df2a0947eae3fa28611ecd6522f2cb5fff",
+    "new-item": "e6f78ac26a7dfc33c7c7dd209b2750ab04c83ac72f19cd502e270ee5d9691b78"
+  }
+}
