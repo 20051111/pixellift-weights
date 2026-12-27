@@ -1,0 +1,1202 @@
+{
+  "stats": {
+    "count": 118,
+    "avg_nearest": 15.355,
+    "avg_v81": 8.1906,
+    "avg_p62_strict": 8.2902,
+    "avg_p62_blend": 8.4619,
+    "strict_better": 43,
+    "strict_worse": 75,
+    "blend_better": 39,
+    "blend_worse": 79,
+    "in_p2_train": 4,
+    "in_p2_val": 7
+  },
+  "sheets": [
+    "/content/all_ingots_best20.png",
+    "/content/all_ingots_mid20.png",
+    "/content/all_ingots_worst20.png"
+  ],
+  "rows": [
+    {
+      "group": "B",
+      "path": "assets/thaumicbases/textures/items/thauminite/thauminite_ingot.png",
+      "nearest": 21.44,
+      "v81": 19.73,
+      "strict": 17.28,
+      "blend": 16.99,
+      "in_tr": false,
+      "in_va": false
+    },
+    {
+      "group": "B",
+      "path": "assets/gregtech/textures/items/materialicons/CUSTOM/energetic/ingotHot.png",
+      "nearest": 16.66,
+      "v81": 15.09,
+      "strict": 13.88,
+      "blend": 13.64,
+      "in_tr": false,
+      "in_va": false
+    },
+    {
+      "group": "A",
+      "path": "assets/minecraft/textures/item/iron_ingot.png",
+      "nearest": 12.48,
+      "v81": 10.25,
+      "strict": 9.1,
+      "blend": 9.33,
+      "in_tr": false,
+      "in_va": false
+    },
+    {
+      "group": "B",
+      "path": "assets/dreamcraft/textures/items/itemHeavyDutyAlloyIngotT5.png",
+      "nearest": 16.24,
+      "v81": 10.61,
+      "strict": 9.5,
+      "blend": 9.53,
+      "in_tr": false,
+      "in_va": true
+    },
+    {
+      "group": "B",
+      "path": "assets/extrautils/textures/items/unstableingot1.png",
+      "nearest": 26.96,
+      "v81": 26.75,
+      "strict": 25.77,
+      "blend": 25.85,
+      "in_tr": false,
+      "in_va": false
+    },
+    {
+      "group": "B",
+      "path": "assets/forbidden/textures/items/hexiteingot.png",
+      "nearest": 6.31,
+      "v81": 2.77,
+      "strict": 1.84,
+      "blend": 1.98,
+      "in_tr": false,
+      "in_va": false
+    },
+    {
+      "group": "B",
+      "path": "assets/gregtech/textures/items/materialicons/CUSTOM/vibrant/ingot.png",
+      "nearest": 16.48,
+      "v81": 14.43,
+      "strict": 13.53,
+      "blend": 13.32,
+      "in_tr": false,
+      "in_va": false
+    },
+    {
+      "group": "B",
+      "path": "assets/dreamcraft/textures/items/itemHeavyDutyAlloyIngotT8.png",
+      "nearest": 17.09,
+      "v81": 11.84,
+      "strict": 11.12,
+      "blend": 10.75,
+      "in_tr": false,
+      "in_va": true
+    },
+    {
+      "group": "B",
+      "path": "assets/projectred/textures/items/base/electrotine_ingot.png",
+      "nearest": 14.38,
+      "v81": 10.03,
+      "strict": 9.31,
+      "blend": 8.92,
+      "in_tr": false,
+      "in_va": false
+    },
+    {
+      "group": "B",
+      "path": "assets/enderio/textures/items/old/ingotBronze.png",
+      "nearest": 11.73,
+      "v81": 4.25,
+      "strict": 3.68,
+      "blend": 3.61,
+      "in_tr": false,
+      "in_va": false
+    },
+    {
+      "group": "B",
+      "path": "assets/gregtech/textures/items/materialicons/CUSTOM/darksteel/ingot.png",
+      "nearest": 14.47,
+      "v81": 10.56,
+      "strict": 10.0,
+      "blend": 9.63,
+      "in_tr": false,
+      "in_va": false
+    },
+    {
+      "group": "B",
+      "path": "assets/projectred/textures/items/base/silver_ingot.png",
+      "nearest": 16.76,
+      "v81": 3.94,
+      "strict": 3.44,
+      "blend": 4.21,
+      "in_tr": false,
+      "in_va": false
+    },
+    {
+      "group": "B",
+      "path": "assets/projectred/textures/items/base/tin_ingot.png",
+      "nearest": 17.63,
+      "v81": 4.11,
+      "strict": 3.62,
+      "blend": 4.34,
+      "in_tr": false,
+      "in_va": false
+    },
+    {
+      "group": "A",
+      "path": "assets/minecraft/textures/item/copper_ingot.png",
+      "nearest": 9.58,
+      "v81": 7.68,
+      "strict": 7.23,
+      "blend": 7.63,
+      "in_tr": false,
+      "in_va": false
+    },
+    {
+      "group": "B",
+      "path": "assets/minecraft/textures/items/copper_ingot.png",
+      "nearest": 10.23,
+      "v81": 6.25,
+      "strict": 5.8,
+      "blend": 6.2,
+      "in_tr": false,
+      "in_va": false
+    },
+    {
+      "group": "B",
+      "path": "assets/ic2/textures/items/resources/itemIngotAlloy.png",
+      "nearest": 20.34,
+      "v81": 10.86,
+      "strict": 10.46,
+      "blend": 10.42,
+      "in_tr": false,
+      "in_va": true
+    },
+    {
+      "group": "B",
+      "path": "assets/tinker/textures/items/materials/material_cobaltingot.png",
+      "nearest": 10.19,
+      "v81": 2.16,
+      "strict": 1.81,
+      "blend": 2.39,
+      "in_tr": false,
+      "in_va": false
+    },
+    {
+      "group": "B",
+      "path": "assets/projectred/textures/items/base/copper_ingot.png",
+      "nearest": 14.64,
+      "v81": 4.33,
+      "strict": 4.03,
+      "blend": 4.66,
+      "in_tr": false,
+      "in_va": false
+    },
+    {
+      "group": "B",
+      "path": "assets/galacticraftcore/textures/items/basicItem.ingotCopper.png",
+      "nearest": 14.85,
+      "v81": 7.55,
+      "strict": 7.25,
+      "blend": 6.94,
+      "in_tr": false,
+      "in_va": false
+    },
+    {
+      "group": "B",
+      "path": "assets/gregtech/textures/items/materialicons/DIAMOND/ingot.png",
+      "nearest": 14.92,
+      "v81": 11.27,
+      "strict": 10.97,
+      "blend": 10.42,
+      "in_tr": false,
+      "in_va": false
+    },
+    {
+      "group": "B",
+      "path": "assets/railcraft/textures/items/ingot.tin.png",
+      "nearest": 12.1,
+      "v81": 2.41,
+      "strict": 2.15,
+      "blend": 3.0,
+      "in_tr": false,
+      "in_va": false
+    },
+    {
+      "group": "B",
+      "path": "assets/gregtech/textures/items/materialicons/CUSTOM/WhiteDwarfMatter/ingotHot.png",
+      "nearest": 14.16,
+      "v81": 14.65,
+      "strict": 14.43,
+      "blend": 14.29,
+      "in_tr": false,
+      "in_va": false
+    },
+    {
+      "group": "B",
+      "path": "assets/enderio/textures/items/old/ingotElectrum.png",
+      "nearest": 12.52,
+      "v81": 3.74,
+      "strict": 3.53,
+      "blend": 3.46,
+      "in_tr": false,
+      "in_va": false
+    },
+    {
+      "group": "B",
+      "path": "assets/gregtech/textures/items/materialicons/CUSTOM/WhiteDwarfMatter/ingot.png",
+      "nearest": 15.5,
+      "v81": 13.31,
+      "strict": 13.1,
+      "blend": 12.41,
+      "in_tr": false,
+      "in_va": false
+    },
+    {
+      "group": "A",
+      "path": "assets/minecraft/textures/item/gold_ingot.png",
+      "nearest": 11.81,
+      "v81": 7.68,
+      "strict": 7.48,
+      "blend": 7.85,
+      "in_tr": false,
+      "in_va": false
+    },
+    {
+      "group": "B",
+      "path": "assets/miscutils/textures/items/itemIngotHot.png",
+      "nearest": 11.08,
+      "v81": 3.54,
+      "strict": 3.36,
+      "blend": 3.51,
+      "in_tr": false,
+      "in_va": false
+    },
+    {
+      "group": "B",
+      "path": "assets/gregtech/textures/items/materialicons/CUSTOM/Livingwood/ingotHot.png",
+      "nearest": 17.48,
+      "v81": 16.8,
+      "strict": 16.62,
+      "blend": 16.61,
+      "in_tr": false,
+      "in_va": false
+    },
+    {
+      "group": "B",
+      "path": "assets/gregtech/textures/items/materialicons/LEAF/ingot.png",
+      "nearest": 10.59,
+      "v81": 9.0,
+      "strict": 8.85,
+      "blend": 8.92,
+      "in_tr": true,
+      "in_va": false
+    },
+    {
+      "group": "B",
+      "path": "assets/gregtech/textures/items/materialicons/CUSTOM/universium/ingot.png",
+      "nearest": 18.24,
+      "v81": 17.45,
+      "strict": 17.32,
+      "blend": 17.4,
+      "in_tr": false,
+      "in_va": false
+    },
+    {
+      "group": "B",
+      "path": "assets/galacticraftmars/textures/items/ingotDesh.png",
+      "nearest": 5.85,
+      "v81": 1.46,
+      "strict": 1.34,
+      "blend": 1.61,
+      "in_tr": false,
+      "in_va": false
+    },
+    {
+      "group": "B",
+      "path": "assets/thaumcraft/textures/items/thaumiumingot.png",
+      "nearest": 14.37,
+      "v81": 8.74,
+      "strict": 8.62,
+      "blend": 8.55,
+      "in_tr": false,
+      "in_va": false
+    },
+    {
+      "group": "B",
+      "path": "assets/ic2/textures/items/resources/itemIngotCopper.png",
+      "nearest": 8.26,
+      "v81": 2.84,
+      "strict": 2.73,
+      "blend": 2.84,
+      "in_tr": false,
+      "in_va": false
+    },
+    {
+      "group": "B",
+      "path": "assets/enderio/textures/items/old/ingotLead.png",
+      "nearest": 8.54,
+      "v81": 2.17,
+      "strict": 2.06,
+      "blend": 2.1,
+      "in_tr": false,
+      "in_va": false
+    },
+    {
+      "group": "B",
+      "path": "assets/amunra/textures/items/steel_ingot.png",
+      "nearest": 11.26,
+      "v81": 1.62,
+      "strict": 1.54,
+      "blend": 2.06,
+      "in_tr": false,
+      "in_va": false
+    },
+    {
+      "group": "B",
+      "path": "assets/gregtech/textures/items/materialicons/CUSTOM/universium/ingotHot.png",
+      "nearest": 22.73,
+      "v81": 22.36,
+      "strict": 22.29,
+      "blend": 22.33,
+      "in_tr": false,
+      "in_va": false
+    },
+    {
+      "group": "B",
+      "path": "assets/enderio/textures/items/old/ingotSilver.png",
+      "nearest": 16.72,
+      "v81": 4.53,
+      "strict": 4.46,
+      "blend": 4.21,
+      "in_tr": false,
+      "in_va": false
+    },
+    {
+      "group": "B",
+      "path": "assets/projectred/textures/items/base/red_ingot.png",
+      "nearest": 10.23,
+      "v81": 4.57,
+      "strict": 4.52,
+      "blend": 4.61,
+      "in_tr": false,
+      "in_va": false
+    },
+    {
+      "group": "B",
+      "path": "assets/enderio/textures/items/old/ingotCopper.png",
+      "nearest": 8.54,
+      "v81": 2.44,
+      "strict": 2.39,
+      "blend": 2.33,
+      "in_tr": false,
+      "in_va": false
+    },
+    {
+      "group": "B",
+      "path": "assets/goodgenerator/textures/items/wrappedThoriumIngot.png",
+      "nearest": 12.63,
+      "v81": 4.51,
+      "strict": 4.48,
+      "blend": 4.82,
+      "in_tr": false,
+      "in_va": false
+    },
+    {
+      "group": "B",
+      "path": "assets/gregtech/textures/items/materialicons/CUSTOM/Livingwood/ingot.png",
+      "nearest": 16.49,
+      "v81": 14.97,
+      "strict": 14.94,
+      "blend": 14.92,
+      "in_tr": false,
+      "in_va": false
+    },
+    {
+      "group": "A",
+      "path": "assets/minecraft/textures/item/netherite_ingot.png",
+      "nearest": 6.3,
+      "v81": 6.06,
+      "strict": 6.04,
+      "blend": 6.26,
+      "in_tr": false,
+      "in_va": false
+    },
+    {
+      "group": "B",
+      "path": "assets/minecraft/textures/items/netherite_ingot.png",
+      "nearest": 7.41,
+      "v81": 4.78,
+      "strict": 4.77,
+      "blend": 5.03,
+      "in_tr": false,
+      "in_va": false
+    },
+    {
+      "group": "B",
+      "path": "assets/dreamcraft/textures/items/itemHeavyDutyAlloyIngotT4.png",
+      "nearest": 21.35,
+      "v81": 13.99,
+      "strict": 13.99,
+      "blend": 13.01,
+      "in_tr": false,
+      "in_va": true
+    },
+    {
+      "group": "B",
+      "path": "assets/gregtech/textures/items/materialicons/CUSTOM/energetic/ingot.png",
+      "nearest": 73.46,
+      "v81": 73.47,
+      "strict": 73.47,
+      "blend": 73.46,
+      "in_tr": false,
+      "in_va": false
+    },
+    {
+      "group": "B",
+      "path": "assets/extrautils/textures/items/unstableingot.png",
+      "nearest": 41.36,
+      "v81": 41.34,
+      "strict": 41.35,
+      "blend": 41.35,
+      "in_tr": false,
+      "in_va": false
+    },
+    {
+      "group": "B",
+      "path": "assets/twilightforest/textures/items/ironwoodIngot.png",
+      "nearest": 9.86,
+      "v81": 2.82,
+      "strict": 2.83,
+      "blend": 3.17,
+      "in_tr": false,
+      "in_va": false
+    },
+    {
+      "group": "B",
+      "path": "assets/galacticraftasteroids/textures/items/ingotTitanium.png",
+      "nearest": 5.88,
+      "v81": 1.5,
+      "strict": 1.51,
+      "blend": 1.79,
+      "in_tr": false,
+      "in_va": false
+    },
+    {
+      "group": "B",
+      "path": "assets/tinker/textures/items/materials/material_manyullyningot.png",
+      "nearest": 13.57,
+      "v81": 3.04,
+      "strict": 3.07,
+      "blend": 3.59,
+      "in_tr": false,
+      "in_va": false
+    },
+    {
+      "group": "B",
+      "path": "assets/enderio/textures/items/ingotEnderiumBase.png",
+      "nearest": 17.58,
+      "v81": 16.01,
+      "strict": 16.04,
+      "blend": 15.99,
+      "in_tr": false,
+      "in_va": false
+    },
+    {
+      "group": "B",
+      "path": "assets/gregtech/textures/items/materialicons/CUSTOM/Livingrock/ingot.png",
+      "nearest": 17.36,
+      "v81": 12.95,
+      "strict": 12.99,
+      "blend": 12.54,
+      "in_tr": false,
+      "in_va": false
+    },
+    {
+      "group": "B",
+      "path": "assets/witchery/textures/items/ingredient.kobolditeingot.png",
+      "nearest": 12.33,
+      "v81": 2.08,
+      "strict": 2.13,
+      "blend": 2.75,
+      "in_tr": false,
+      "in_va": false
+    },
+    {
+      "group": "B",
+      "path": "assets/gregtech/textures/items/materialicons/MAGNETIC/crateGtIngot.png",
+      "nearest": 7.93,
+      "v81": 7.94,
+      "strict": 8.0,
+      "blend": 8.0,
+      "in_tr": false,
+      "in_va": false
+    },
+    {
+      "group": "B",
+      "path": "assets/galaxyspace/textures/items/ingots/DuraluminIngot.png",
+      "nearest": 16.18,
+      "v81": 15.12,
+      "strict": 15.18,
+      "blend": 15.39,
+      "in_tr": false,
+      "in_va": false
+    },
+    {
+      "group": "B",
+      "path": "assets/sgcraft/textures/items/naquadahIngot.png",
+      "nearest": 10.27,
+      "v81": 4.69,
+      "strict": 4.76,
+      "blend": 4.74,
+      "in_tr": false,
+      "in_va": false
+    },
+    {
+      "group": "B",
+      "path": "assets/miscutils/textures/items/itemIngotBatteryAlloy.png",
+      "nearest": 5.4,
+      "v81": 1.24,
+      "strict": 1.33,
+      "blend": 1.43,
+      "in_tr": false,
+      "in_va": false
+    },
+    {
+      "group": "B",
+      "path": "assets/goodgenerator/textures/items/wrappedUraniumIngot.png",
+      "nearest": 11.24,
+      "v81": 1.54,
+      "strict": 1.63,
+      "blend": 2.4,
+      "in_tr": false,
+      "in_va": false
+    },
+    {
+      "group": "B",
+      "path": "assets/dreamcraft/textures/items/itemShapeIngot.png",
+      "nearest": 1.45,
+      "v81": 1.18,
+      "strict": 1.29,
+      "blend": 1.67,
+      "in_tr": true,
+      "in_va": false
+    },
+    {
+      "group": "B",
+      "path": "assets/gregtech/textures/items/materialicons/NONE/ingot.png",
+      "nearest": 13.31,
+      "v81": 12.35,
+      "strict": 12.46,
+      "blend": 12.7,
+      "in_tr": false,
+      "in_va": false
+    },
+    {
+      "group": "B",
+      "path": "assets/avaritia/textures/items/resource_neutronium_ingot_clean.png",
+      "nearest": 20.38,
+      "v81": 11.09,
+      "strict": 11.22,
+      "blend": 11.15,
+      "in_tr": false,
+      "in_va": false
+    },
+    {
+      "group": "B",
+      "path": "assets/goodgenerator/textures/items/wrappedPlutoniumIngot.png",
+      "nearest": 11.21,
+      "v81": 4.53,
+      "strict": 4.66,
+      "blend": 5.05,
+      "in_tr": false,
+      "in_va": false
+    },
+    {
+      "group": "B",
+      "path": "assets/twilightforest/textures/items/steeleafIngot.png",
+      "nearest": 7.56,
+      "v81": 5.97,
+      "strict": 6.1,
+      "blend": 6.1,
+      "in_tr": true,
+      "in_va": false
+    },
+    {
+      "group": "B",
+      "path": "assets/gregtech/textures/items/materialicons/CUSTOM/Livingrock/ingotHot.png",
+      "nearest": 11.5,
+      "v81": 10.08,
+      "strict": 10.22,
+      "blend": 9.9,
+      "in_tr": false,
+      "in_va": false
+    },
+    {
+      "group": "B",
+      "path": "assets/forestry/textures/items/ingotBronze.png",
+      "nearest": 12.73,
+      "v81": 1.79,
+      "strict": 1.94,
+      "blend": 2.44,
+      "in_tr": false,
+      "in_va": false
+    },
+    {
+      "group": "B",
+      "path": "assets/ic2/textures/items/resources/itemIngotBronze.png",
+      "nearest": 18.45,
+      "v81": 10.75,
+      "strict": 10.9,
+      "blend": 10.94,
+      "in_tr": false,
+      "in_va": false
+    },
+    {
+      "group": "B",
+      "path": "assets/gregtech/textures/items/materialicons/CUSTOM/bedrockium/ingot.png",
+      "nearest": 16.39,
+      "v81": 13.98,
+      "strict": 14.14,
+      "blend": 14.2,
+      "in_tr": false,
+      "in_va": false
+    },
+    {
+      "group": "B",
+      "path": "assets/draconicevolution/textures/items/draconicIngot.png",
+      "nearest": 10.65,
+      "v81": 3.0,
+      "strict": 3.16,
+      "blend": 3.22,
+      "in_tr": false,
+      "in_va": false
+    },
+    {
+      "group": "B",
+      "path": "assets/dreamcraft/textures/items/itemHeavyDutyAlloyIngotT7.png",
+      "nearest": 16.08,
+      "v81": 7.95,
+      "strict": 8.12,
+      "blend": 7.86,
+      "in_tr": false,
+      "in_va": true
+    },
+    {
+      "group": "B",
+      "path": "assets/gregtech/textures/items/materialicons/MAGNETIC/ingotHot.png",
+      "nearest": 12.71,
+      "v81": 8.33,
+      "strict": 8.5,
+      "blend": 9.15,
+      "in_tr": false,
+      "in_va": false
+    },
+    {
+      "group": "B",
+      "path": "assets/miscutils/textures/items/itemIngot.png",
+      "nearest": 12.87,
+      "v81": 5.91,
+      "strict": 6.1,
+      "blend": 5.89,
+      "in_tr": false,
+      "in_va": false
+    },
+    {
+      "group": "B",
+      "path": "assets/enderio/textures/items/old/ingotTin.png",
+      "nearest": 16.22,
+      "v81": 3.5,
+      "strict": 3.71,
+      "blend": 3.6,
+      "in_tr": false,
+      "in_va": false
+    },
+    {
+      "group": "B",
+      "path": "assets/dreamcraft/textures/items/itemHeavyDutyAlloyIngotT9.png",
+      "nearest": 18.65,
+      "v81": 10.13,
+      "strict": 10.35,
+      "blend": 10.0,
+      "in_tr": false,
+      "in_va": true
+    },
+    {
+      "group": "B",
+      "path": "assets/twilightforest/textures/items/fieryIngot.png",
+      "nearest": 20.39,
+      "v81": 10.77,
+      "strict": 10.99,
+      "blend": 11.43,
+      "in_tr": true,
+      "in_va": false
+    },
+    {
+      "group": "B",
+      "path": "assets/draconicevolution/textures/items/draconiumIngot.png",
+      "nearest": 15.02,
+      "v81": 3.67,
+      "strict": 3.89,
+      "blend": 3.96,
+      "in_tr": false,
+      "in_va": false
+    },
+    {
+      "group": "B",
+      "path": "assets/hardcoreenderexpansion/textures/items/endium_ingot.png",
+      "nearest": 14.94,
+      "v81": 1.97,
+      "strict": 2.22,
+      "blend": 2.89,
+      "in_tr": false,
+      "in_va": false
+    },
+    {
+      "group": "B",
+      "path": "assets/gregtech/textures/items/materialicons/WOOD/ingot.png",
+      "nearest": 15.48,
+      "v81": 11.24,
+      "strict": 11.51,
+      "blend": 11.3,
+      "in_tr": false,
+      "in_va": false
+    },
+    {
+      "group": "B",
+      "path": "assets/tinker/textures/items/materials/material_obsidianingot.png",
+      "nearest": 12.78,
+      "v81": 2.42,
+      "strict": 2.69,
+      "blend": 3.45,
+      "in_tr": false,
+      "in_va": false
+    },
+    {
+      "group": "B",
+      "path": "assets/tinker/textures/items/materials/material_copperingot.png",
+      "nearest": 10.02,
+      "v81": 1.89,
+      "strict": 2.17,
+      "blend": 2.75,
+      "in_tr": false,
+      "in_va": false
+    },
+    {
+      "group": "B",
+      "path": "assets/forestry/textures/items/ingotCopper.png",
+      "nearest": 13.1,
+      "v81": 1.75,
+      "strict": 2.04,
+      "blend": 2.58,
+      "in_tr": false,
+      "in_va": false
+    },
+    {
+      "group": "B",
+      "path": "assets/galaxyspace/textures/items/ingots/WolframiumIngot.png",
+      "nearest": 15.57,
+      "v81": 2.26,
+      "strict": 2.55,
+      "blend": 2.89,
+      "in_tr": false,
+      "in_va": false
+    },
+    {
+      "group": "B",
+      "path": "assets/tinker/textures/items/materials/material_alubrassingot.png",
+      "nearest": 13.11,
+      "v81": 2.16,
+      "strict": 2.5,
+      "blend": 3.29,
+      "in_tr": false,
+      "in_va": false
+    },
+    {
+      "group": "B",
+      "path": "assets/tinker/textures/items/materials/material_bronzeingot.png",
+      "nearest": 12.01,
+      "v81": 1.88,
+      "strict": 2.22,
+      "blend": 2.91,
+      "in_tr": false,
+      "in_va": false
+    },
+    {
+      "group": "B",
+      "path": "assets/forestry/textures/items/ingotTin.png",
+      "nearest": 11.86,
+      "v81": 1.8,
+      "strict": 2.15,
+      "blend": 2.63,
+      "in_tr": false,
+      "in_va": false
+    },
+    {
+      "group": "B",
+      "path": "assets/ic2/textures/items/resources/itemIngotTin.png",
+      "nearest": 12.56,
+      "v81": 1.4,
+      "strict": 1.74,
+      "blend": 2.33,
+      "in_tr": false,
+      "in_va": false
+    },
+    {
+      "group": "B",
+      "path": "assets/galacticraftmoon/textures/items/meteoricIronIngot.png",
+      "nearest": 14.42,
+      "v81": 5.07,
+      "strict": 5.44,
+      "blend": 5.86,
+      "in_tr": false,
+      "in_va": false
+    },
+    {
+      "group": "B",
+      "path": "assets/galaxyspace/textures/items/ingots/MithrilIngot.png",
+      "nearest": 14.3,
+      "v81": 1.87,
+      "strict": 2.24,
+      "blend": 2.63,
+      "in_tr": false,
+      "in_va": false
+    },
+    {
+      "group": "B",
+      "path": "assets/tinker/textures/items/materials/material_steelingot.png",
+      "nearest": 13.93,
+      "v81": 2.84,
+      "strict": 3.22,
+      "blend": 3.87,
+      "in_tr": false,
+      "in_va": false
+    },
+    {
+      "group": "B",
+      "path": "assets/tinker/textures/items/materials/pattern_ingot.png",
+      "nearest": 32.56,
+      "v81": 31.02,
+      "strict": 31.42,
+      "blend": 31.45,
+      "in_tr": false,
+      "in_va": false
+    },
+    {
+      "group": "B",
+      "path": "assets/tinker/textures/items/materials/material_tiningot.png",
+      "nearest": 14.06,
+      "v81": 1.99,
+      "strict": 2.41,
+      "blend": 2.94,
+      "in_tr": false,
+      "in_va": false
+    },
+    {
+      "group": "B",
+      "path": "assets/tinker/textures/items/materials/material_alumiteingot.png",
+      "nearest": 13.34,
+      "v81": 2.68,
+      "strict": 3.15,
+      "blend": 3.87,
+      "in_tr": false,
+      "in_va": false
+    },
+    {
+      "group": "B",
+      "path": "assets/gregtech/textures/items/materialicons/MAGNETIC/ingot.png",
+      "nearest": 22.07,
+      "v81": 13.74,
+      "strict": 14.22,
+      "blend": 13.64,
+      "in_tr": false,
+      "in_va": false
+    },
+    {
+      "group": "B",
+      "path": "assets/dreamcraft/textures/items/itemHeavyDutyAlloyIngotT6.png",
+      "nearest": 15.96,
+      "v81": 7.9,
+      "strict": 8.41,
+      "blend": 8.26,
+      "in_tr": false,
+      "in_va": true
+    },
+    {
+      "group": "B",
+      "path": "assets/galaxyspace/textures/items/ingots/PlatinumIngot.png",
+      "nearest": 14.11,
+      "v81": 1.75,
+      "strict": 2.3,
+      "blend": 2.66,
+      "in_tr": false,
+      "in_va": false
+    },
+    {
+      "group": "B",
+      "path": "assets/galaxyspace/textures/items/ingots/OriharukonIngot.png",
+      "nearest": 14.69,
+      "v81": 2.72,
+      "strict": 3.28,
+      "blend": 3.37,
+      "in_tr": false,
+      "in_va": false
+    },
+    {
+      "group": "B",
+      "path": "assets/avaritia/textures/items/resource_crystal_matrix_ingot.png",
+      "nearest": 24.04,
+      "v81": 18.94,
+      "strict": 19.5,
+      "blend": 18.4,
+      "in_tr": false,
+      "in_va": false
+    },
+    {
+      "group": "B",
+      "path": "assets/botania/textures/items/gaiaIngot.png",
+      "nearest": 12.76,
+      "v81": 3.86,
+      "strict": 4.44,
+      "blend": 4.31,
+      "in_tr": false,
+      "in_va": false
+    },
+    {
+      "group": "B",
+      "path": "assets/gregtech/textures/items/materialicons/CUSTOM/melodic/ingotHot.png",
+      "nearest": 21.62,
+      "v81": 15.52,
+      "strict": 16.1,
+      "blend": 16.07,
+      "in_tr": false,
+      "in_va": false
+    },
+    {
+      "group": "B",
+      "path": "assets/galaxyspace/textures/items/ingots/CobaltumIngot.png",
+      "nearest": 14.61,
+      "v81": 1.88,
+      "strict": 2.47,
+      "blend": 2.87,
+      "in_tr": false,
+      "in_va": false
+    },
+    {
+      "group": "B",
+      "path": "assets/tinker/textures/items/materials/material_arditeingot.png",
+      "nearest": 11.67,
+      "v81": 2.16,
+      "strict": 2.77,
+      "blend": 3.32,
+      "in_tr": false,
+      "in_va": false
+    },
+    {
+      "group": "B",
+      "path": "assets/tinkersdefense/textures/items/QueensGoldIngot.png",
+      "nearest": 17.49,
+      "v81": 4.49,
+      "strict": 5.12,
+      "blend": 5.77,
+      "in_tr": false,
+      "in_va": false
+    },
+    {
+      "group": "B",
+      "path": "assets/ic2/textures/items/resources/itemIngotAdvIron.png",
+      "nearest": 14.78,
+      "v81": 2.04,
+      "strict": 2.68,
+      "blend": 3.14,
+      "in_tr": false,
+      "in_va": false
+    },
+    {
+      "group": "B",
+      "path": "assets/advancedsolarpanel/textures/items/UranIngot.png",
+      "nearest": 15.33,
+      "v81": 5.9,
+      "strict": 6.54,
+      "blend": 7.04,
+      "in_tr": false,
+      "in_va": false
+    },
+    {
+      "group": "B",
+      "path": "assets/ic2/textures/items/resources/itemIngotLead.png",
+      "nearest": 14.67,
+      "v81": 1.93,
+      "strict": 2.57,
+      "blend": 3.11,
+      "in_tr": false,
+      "in_va": false
+    },
+    {
+      "group": "B",
+      "path": "assets/galaxyspace/textures/items/ingots/AdamantiteIngot.png",
+      "nearest": 14.42,
+      "v81": 1.74,
+      "strict": 2.43,
+      "blend": 2.83,
+      "in_tr": false,
+      "in_va": false
+    },
+    {
+      "group": "B",
+      "path": "assets/galaxyspace/textures/items/ingots/MagnesiumIngot.png",
+      "nearest": 14.77,
+      "v81": 1.85,
+      "strict": 2.54,
+      "blend": 2.94,
+      "in_tr": false,
+      "in_va": false
+    },
+    {
+      "group": "B",
+      "path": "assets/tinker/textures/items/materials/material_aluminumingot.png",
+      "nearest": 14.43,
+      "v81": 1.55,
+      "strict": 2.24,
+      "blend": 3.05,
+      "in_tr": false,
+      "in_va": false
+    },
+    {
+      "group": "B",
+      "path": "assets/galaxyspace/textures/items/ingots/NickelIngot.png",
+      "nearest": 14.67,
+      "v81": 1.74,
+      "strict": 2.45,
+      "blend": 2.87,
+      "in_tr": false,
+      "in_va": false
+    },
+    {
+      "group": "B",
+      "path": "assets/amunra/textures/items/uranium_ingot.png",
+      "nearest": 14.49,
+      "v81": 2.16,
+      "strict": 2.88,
+      "blend": 3.49,
+      "in_tr": false,
+      "in_va": false
+    },
+    {
+      "group": "B",
+      "path": "assets/railcraft/textures/items/ingot.copper.png",
+      "nearest": 12.16,
+      "v81": 1.94,
+      "strict": 2.69,
+      "blend": 3.17,
+      "in_tr": false,
+      "in_va": false
+    },
+    {
+      "group": "B",
+      "path": "assets/amunra/textures/items/lead_ingot.png",
+      "nearest": 14.82,
+      "v81": 1.86,
+      "strict": 2.62,
+      "blend": 3.18,
+      "in_tr": false,
+      "in_va": false
+    },
+    {
+      "group": "B",
+      "path": "assets/gregtech/textures/items/materialicons/CUSTOM/bedrockium/ingotHot.png",
+      "nearest": 62.17,
+      "v81": 58.65,
+      "strict": 59.43,
+      "blend": 59.46,
+      "in_tr": false,
+      "in_va": false
+    },
+    {
+      "group": "B",
+      "path": "assets/thaumcraft/textures/items/voidingot.png",
+      "nearest": 10.75,
+      "v81": 8.32,
+      "strict": 9.11,
+      "blend": 8.8,
+      "in_tr": false,
+      "in_va": false
+    },
+    {
+      "group": "B",
+      "path": "assets/galaxyspace/textures/items/ingots/LeadIngot.png",
+      "nearest": 15.02,
+      "v81": 1.98,
+      "strict": 2.78,
+      "blend": 3.18,
+      "in_tr": false,
+      "in_va": false
+    },
+    {
+      "group": "B",
+      "path": "assets/ic2/textures/items/resources/itemIngotSilver.png",
+      "nearest": 11.16,
+      "v81": 5.46,
+      "strict": 6.27,
+      "blend": 6.24,
+      "in_tr": false,
+      "in_va": false
+    },
+    {
+      "group": "B",
+      "path": "assets/galacticraftcore/textures/items/basicItem.ingotAluminum.png",
+      "nearest": 16.47,
+      "v81": 4.91,
+      "strict": 5.73,
+      "blend": 6.01,
+      "in_tr": false,
+      "in_va": false
+    },
+    {
+      "group": "B",
+      "path": "assets/galacticraftcore/textures/items/basicItem.ingotTin.png",
+      "nearest": 30.24,
+      "v81": 18.46,
+      "strict": 19.33,
+      "blend": 19.28,
+      "in_tr": false,
+      "in_va": false
+    },
+    {
+      "group": "B",
+      "path": "assets/railcraft/textures/items/ingot.lead.png",
+      "nearest": 13.03,
+      "v81": 1.74,
+      "strict": 2.62,
+      "blend": 3.21,
+      "in_tr": false,
+      "in_va": false
+    },
+    {
+      "group": "B",
+      "path": "assets/railcraft/textures/items/ingot.steel.png",
+      "nearest": 13.03,
+      "v81": 1.69,
+      "strict": 2.7,
+      "blend": 3.27,
+      "in_tr": false,
+      "in_va": false
+    },
+    {
+      "group": "B",
+      "path": "assets/extrautils/textures/items/bedrockiumIngot.png",
+      "nearest": 16.89,
+      "v81": 8.54,
+      "strict": 9.63,
+      "blend": 9.19,
+      "in_tr": false,
+      "in_va": false
+    }
+  ]
+}
