@@ -1,0 +1,186 @@
+{
+  "A": {
+    "examples": {
+      "assets/minecraft/textures/gui/container/crafting_table.png": {
+        "alpha_delta": 24,
+        "high_bbox": [
+          0,
+          0,
+          352,
+          332
+        ],
+        "hr": [
+          512,
+          512
+        ],
+        "low_bbox": [
+          0,
+          0,
+          176,
+          166
+        ],
+        "lr": [
+          256,
+          256
+        ]
+      },
+      "assets/minecraft/textures/gui/container/furnace.png": {
+        "alpha_delta": 24,
+        "high_bbox": [
+          0,
+          0,
+          352,
+          332
+        ],
+        "hr": [
+          512,
+          512
+        ],
+        "low_bbox": [
+          0,
+          0,
+          176,
+          166
+        ],
+        "lr": [
+          256,
+          256
+        ]
+      },
+      "assets/minecraft/textures/gui/container/inventory.png": {
+        "alpha_delta": 24,
+        "high_bbox": [
+          0,
+          0,
+          352,
+          332
+        ],
+        "hr": [
+          512,
+          512
+        ],
+        "low_bbox": [
+          0,
+          0,
+          176,
+          166
+        ],
+        "lr": [
+          256,
+          256
+        ]
+      },
+      "assets/minecraft/textures/gui/sprites/container/furnace/lit_progress.png": {
+        "alpha_delta": 0,
+        "high_bbox": [
+          0,
+          0,
+          28,
+          28
+        ],
+        "hr": [
+          28,
+          28
+        ],
+        "low_bbox": [
+          0,
+          0,
+          14,
+          14
+        ],
+        "lr": [
+          14,
+          14
+        ]
+      },
+      "assets/minecraft/textures/gui/sprites/container/slot.png": {
+        "alpha_delta": 140,
+        "high_bbox": [
+          1,
+          1,
+          35,
+          35
+        ],
+        "hr": [
+          36,
+          36
+        ],
+        "low_bbox": [
+          0,
+          0,
+          18,
+          18
+        ],
+        "lr": [
+          18,
+          18
+        ]
+      },
+      "assets/minecraft/textures/gui/sprites/widget/button.png": {
+        "alpha_delta": 0,
+        "high_bbox": [
+          0,
+          0,
+          400,
+          40
+        ],
+        "hr": [
+          400,
+          40
+        ],
+        "low_bbox": [
+          0,
+          0,
+          200,
+          20
+        ],
+        "lr": [
+          200,
+          20
+        ]
+      }
+    },
+    "stats": {
+      "all": {
+        "alpha_changed": 415,
+        "exact_nn": 0,
+        "metadata_present": 43,
+        "n": 524,
+        "visible_or_alpha_changed": 524
+      },
+      "sheet_or_icon": {
+        "alpha_changed": 52,
+        "exact_nn": 0,
+        "metadata_present": 1,
+        "n": 71,
+        "visible_or_alpha_changed": 71
+      },
+      "sprites": {
+        "alpha_changed": 363,
+        "exact_nn": 0,
+        "metadata_present": 42,
+        "n": 453,
+        "visible_or_alpha_changed": 453
+      }
+    }
+  },
+  "B": {
+    "examples": {},
+    "stats": {
+      "all": {
+        "alpha_changed": 754,
+        "exact_nn": 9,
+        "metadata_present": 1,
+        "n": 884,
+        "visible_or_alpha_changed": 869
+      },
+      "sheet_or_icon": {
+        "alpha_changed": 754,
+        "exact_nn": 9,
+        "metadata_present": 1,
+        "n": 884,
+        "visible_or_alpha_changed": 869
+      }
+    }
+  }
+}

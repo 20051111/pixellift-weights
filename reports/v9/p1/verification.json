@@ -1,0 +1,24 @@
+{
+  "A": {
+    "first_bad_chunk": {},
+    "sampled": {
+      "animation": 32,
+      "gui_2x": 32,
+      "static_16": 32
+    }
+  },
+  "B": {
+    "first_bad_chunk": {
+      "iCCP": 67
+    },
+    "sampled": {
+      "animation": 32,
+      "gui_2x": 32,
+      "static_16": 32
+    }
+  },
+  "container_alpha_delta_identical": true,
+  "p0_families": 39,
+  "rows": 58262,
+  "unique_free": 13720
+}

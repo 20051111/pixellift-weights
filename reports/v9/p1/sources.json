@@ -1,0 +1,29 @@
+{
+  "26.4.1.jar": {
+    "sha1": "c51ee711a01fe08367403248f57ab6be85b372ac",
+    "sha256": "32a48281531d930e37901a7dda4bfa945f4ad92cbd3bd00308bfcc63a52809a1",
+    "url": "https://piston-data.mojang.com/v1/objects/c51ee711a01fe08367403248f57ab6be85b372ac/client.jar",
+    "version": "26.4.1"
+  },
+  "26.4.jar": {
+    "sha1": "4c2bf9e253762186ec9d85a4583ace96caa2a82e",
+    "sha256": "14299f656b8cd21c26192296a43617c345479f7223e7e58b5383c90e3c459bb3",
+    "url": "https://piston-data.mojang.com/v1/objects/4c2bf9e253762186ec9d85a4583ace96caa2a82e/client.jar",
+    "version": "26.4"
+  },
+  "Faithful.32x.-.26.4.zip": {
+    "release": "december-2026-release",
+    "sha256": "d85ddfd0696310281c225027185e8174a94daf2ce9b0831b4c518f56a050e45a",
+    "url": "https://github.com/Faithful-Resource-Pack/Faithful-32x-Java/releases/download/december-2026-release/Faithful.32x.-.26.4.zip"
+  },
+  "GTNH-Faithful-x32.v2.2.1.zip": {
+    "release": "v2.2.1",
+    "sha256": "1fb9082441ecacff1d77a23948f69f9bb494ba8bb2a8fe99be73c14bc02a08a3",
+    "url": "https://github.com/Ethryan/GTNH-Faithful-Textures/releases/download/v2.2.1/GTNH-Faithful-x32.v2.2.1.zip"
+  },
+  "gtnh.zip": {
+    "sha256": "dab0362d995f99834b8a08ab97a5de416cb28e091acab49fd4defc2ac84581a1",
+    "url": "https://downloads.gtnewhorizons.com/Multi_mc_downloads/GT_New_Horizons_2.9.3_Java_17-26.zip",
+    "version": "2.9.3"
+  }
+}

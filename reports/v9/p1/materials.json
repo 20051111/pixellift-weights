@@ -1,0 +1,530 @@
+{
+  "CUSTOM/Livingrock": {
+    "hr": {
+      "colors": {
+        "dust": 148,
+        "ingot": 275,
+        "plate": 196,
+        "stick": 79
+      },
+      "gray": false,
+      "shared": 0,
+      "union": 670
+    },
+    "lr": {
+      "colors": {
+        "dust": 87,
+        "ingot": 131,
+        "plate": 123,
+        "stick": 37
+      },
+      "gray": false,
+      "shared": 0,
+      "union": 374
+    }
+  },
+  "CUSTOM/WhiteDwarfMatter": {
+    "hr": {
+      "colors": {
+        "dust": 5,
+        "ingot": 10,
+        "plate": 5,
+        "stick": 4
+      },
+      "gray": true,
+      "shared": 0,
+      "union": 20
+    },
+    "lr": {
+      "colors": {
+        "dust": 3,
+        "ingot": 9,
+        "plate": 3,
+        "stick": 3
+      },
+      "gray": true,
+      "shared": 1,
+      "union": 15
+    }
+  },
+  "CUSTOM/bedrockium": {
+    "hr": {
+      "colors": {
+        "dust": 9,
+        "ingot": 9,
+        "plate": 10,
+        "stick": 15
+      },
+      "gray": true,
+      "shared": 4,
+      "union": 23
+    },
+    "lr": {
+      "colors": {
+        "dust": 19,
+        "ingot": 30,
+        "plate": 22,
+        "stick": 10
+      },
+      "gray": true,
+      "shared": 2,
+      "union": 56
+    }
+  },
+  "CUSTOM/darksteel": {
+    "hr": {
+      "colors": {
+        "dust": 26,
+        "ingot": 127,
+        "plate": 54,
+        "stick": 49
+      },
+      "gray": true,
+      "shared": 0,
+      "union": 148
+    },
+    "lr": {
+      "colors": {
+        "dust": 6,
+        "ingot": 60,
+        "plate": 13,
+        "stick": 7
+      },
+      "gray": true,
+      "shared": 1,
+      "union": 73
+    }
+  },
+  "CUSTOM/energetic": {
+    "hr": {
+      "colors": {
+        "dust": 24,
+        "ingot": 76,
+        "plate": 56,
+        "stick": 51
+      },
+      "gray": true,
+      "shared": 5,
+      "union": 113
+    },
+    "lr": {
+      "colors": {
+        "dust": 1,
+        "ingot": 17,
+        "plate": 2,
+        "stick": 2
+      },
+      "gray": true,
+      "shared": 1,
+      "union": 17
+    }
+  },
+  "CUSTOM/vibrant": {
+    "hr": {
+      "colors": {
+        "dust": 24,
+        "ingot": 139,
+        "plate": 56,
+        "stick": 51
+      },
+      "gray": true,
+      "shared": 6,
+      "union": 160
+    },
+    "lr": {
+      "colors": {
+        "dust": 5,
+        "ingot": 58,
+        "plate": 13,
+        "stick": 7
+      },
+      "gray": true,
+      "shared": 1,
+      "union": 66
+    }
+  },
+  "DIAMOND": {
+    "hr": {
+      "colors": {
+        "dust": 5,
+        "ingot": 10,
+        "plate": 5,
+        "stick": 4
+      },
+      "gray": true,
+      "shared": 0,
+      "union": 21
+    },
+    "lr": {
+      "colors": {
+        "dust": 5,
+        "ingot": 10,
+        "plate": 5,
+        "stick": 3
+      },
+      "gray": true,
+      "shared": 1,
+      "union": 18
+    }
+  },
+  "EMERALD": {
+    "hr": {
+      "colors": {
+        "dust": 5,
+        "ingot": 10,
+        "plate": 5,
+        "stick": 4
+      },
+      "gray": true,
+      "shared": 0,
+      "union": 21
+    },
+    "lr": {
+      "colors": {
+        "dust": 5,
+        "ingot": 10,
+        "plate": 5,
+        "stick": 3
+      },
+      "gray": true,
+      "shared": 1,
+      "union": 18
+    }
+  },
+  "FIERY": {
+    "hr": {
+      "colors": {
+        "dust": 5,
+        "ingot": 10,
+        "plate": 5,
+        "stick": 4
+      },
+      "gray": true,
+      "shared": 0,
+      "union": 21
+    },
+    "lr": {
+      "colors": {
+        "dust": 5,
+        "ingot": 10,
+        "plate": 5,
+        "stick": 3
+      },
+      "gray": true,
+      "shared": 1,
+      "union": 18
+    }
+  },
+  "GEM_A": {
+    "hr": {
+      "colors": {
+        "dust": 5,
+        "ingot": 10,
+        "plate": 5,
+        "stick": 4
+      },
+      "gray": true,
+      "shared": 0,
+      "union": 21
+    },
+    "lr": {
+      "colors": {
+        "dust": 5,
+        "ingot": 10,
+        "plate": 5,
+        "stick": 3
+      },
+      "gray": true,
+      "shared": 1,
+      "union": 18
+    }
+  },
+  "GEM_HORIZONTAL": {
+    "hr": {
+      "colors": {
+        "dust": 5,
+        "ingot": 10,
+        "plate": 5,
+        "stick": 4
+      },
+      "gray": true,
+      "shared": 0,
+      "union": 21
+    },
+    "lr": {
+      "colors": {
+        "dust": 5,
+        "ingot": 10,
+        "plate": 5,
+        "stick": 3
+      },
+      "gray": true,
+      "shared": 1,
+      "union": 18
+    }
+  },
+  "GEM_VERTICAL": {
+    "hr": {
+      "colors": {
+        "dust": 5,
+        "ingot": 10,
+        "plate": 5,
+        "stick": 4
+      },
+      "gray": true,
+      "shared": 0,
+      "union": 21
+    },
+    "lr": {
+      "colors": {
+        "dust": 5,
+        "ingot": 10,
+        "plate": 5,
+        "stick": 3
+      },
+      "gray": true,
+      "shared": 1,
+      "union": 18
+    }
+  },
+  "GLASS": {
+    "hr": {
+      "colors": {
+        "dust": 5,
+        "ingot": 10,
+        "plate": 5,
+        "stick": 4
+      },
+      "gray": true,
+      "shared": 0,
+      "union": 21
+    },
+    "lr": {
+      "colors": {
+        "dust": 5,
+        "ingot": 10,
+        "plate": 5,
+        "stick": 3
+      },
+      "gray": true,
+      "shared": 1,
+      "union": 18
+    }
+  },
+  "MAGNETIC": {
+    "hr": {
+      "colors": {
+        "dust": 5,
+        "ingot": 10,
+        "plate": 5,
+        "stick": 4
+      },
+      "gray": true,
+      "shared": 0,
+      "union": 21
+    },
+    "lr": {
+      "colors": {
+        "dust": 5,
+        "ingot": 10,
+        "plate": 5,
+        "stick": 4
+      },
+      "gray": true,
+      "shared": 0,
+      "union": 23
+    }
+  },
+  "NETHERSTAR": {
+    "hr": {
+      "colors": {
+        "dust": 5,
+        "ingot": 10,
+        "plate": 5,
+        "stick": 4
+      },
+      "gray": true,
+      "shared": 0,
+      "union": 21
+    },
+    "lr": {
+      "colors": {
+        "dust": 5,
+        "ingot": 10,
+        "plate": 5,
+        "stick": 3
+      },
+      "gray": true,
+      "shared": 1,
+      "union": 18
+    }
+  },
+  "NONE": {
+    "hr": {
+      "colors": {
+        "dust": 5,
+        "ingot": 10,
+        "plate": 5,
+        "stick": 4
+      },
+      "gray": true,
+      "shared": 0,
+      "union": 21
+    },
+    "lr": {
+      "colors": {
+        "dust": 19,
+        "ingot": 8,
+        "plate": 5,
+        "stick": 4
+      },
+      "gray": true,
+      "shared": 0,
+      "union": 31
+    }
+  },
+  "NUCLEAR": {
+    "hr": {
+      "colors": {
+        "dust": 5,
+        "ingot": 10,
+        "plate": 5,
+        "stick": 4
+      },
+      "gray": true,
+      "shared": 0,
+      "union": 21
+    },
+    "lr": {
+      "colors": {
+        "dust": 5,
+        "ingot": 10,
+        "plate": 5,
+        "stick": 3
+      },
+      "gray": true,
+      "shared": 1,
+      "union": 18
+    }
+  },
+  "OPAL": {
+    "hr": {
+      "colors": {
+        "dust": 5,
+        "ingot": 10,
+        "plate": 5,
+        "stick": 4
+      },
+      "gray": true,
+      "shared": 0,
+      "union": 21
+    },
+    "lr": {
+      "colors": {
+        "dust": 5,
+        "ingot": 10,
+        "plate": 5,
+        "stick": 3
+      },
+      "gray": true,
+      "shared": 1,
+      "union": 18
+    }
+  },
+  "REFINED": {
+    "hr": {
+      "colors": {
+        "dust": 5,
+        "ingot": 10,
+        "plate": 5,
+        "stick": 4
+      },
+      "gray": true,
+      "shared": 0,
+      "union": 21
+    },
+    "lr": {
+      "colors": {
+        "dust": 5,
+        "ingot": 10,
+        "plate": 5,
+        "stick": 3
+      },
+      "gray": true,
+      "shared": 1,
+      "union": 18
+    }
+  },
+  "RUBY": {
+    "hr": {
+      "colors": {
+        "dust": 5,
+        "ingot": 10,
+        "plate": 5,
+        "stick": 4
+      },
+      "gray": true,
+      "shared": 0,
+      "union": 21
+    },
+    "lr": {
+      "colors": {
+        "dust": 5,
+        "ingot": 10,
+        "plate": 5,
+        "stick": 3
+      },
+      "gray": true,
+      "shared": 1,
+      "union": 18
+    }
+  },
+  "SHARDS": {
+    "hr": {
+      "colors": {
+        "dust": 5,
+        "ingot": 10,
+        "plate": 5,
+        "stick": 4
+      },
+      "gray": true,
+      "shared": 0,
+      "union": 21
+    },
+    "lr": {
+      "colors": {
+        "dust": 5,
+        "ingot": 10,
+        "plate": 5,
+        "stick": 3
+      },
+      "gray": true,
+      "shared": 1,
+      "union": 18
+    }
+  },
+  "SHINY": {
+    "hr": {
+      "colors": {
+        "dust": 5,
+        "ingot": 10,
+        "plate": 5,
+        "stick": 4
+      },
+      "gray": true,
+      "shared": 0,
+      "union": 21
+    },
+    "lr": {
+      "colors": {
+        "dust": 5,
+        "ingot": 10,
+        "plate": 5,
+        "stick": 3
+      },
+      "gray": true,
+      "shared": 1,
+      "union": 18
+    }
+  }
+}
