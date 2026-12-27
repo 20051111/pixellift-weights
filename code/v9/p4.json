@@ -1,0 +1,12 @@
+{
+  "seed": 41093, "batch": 16, "steps": 128, "interval": 32, "patience": 3,
+  "lr": 0.00006, "weight_decay": 0.0001, "clip": 1.0,
+  "experiments": {
+    "frozen": {"init":"transfer","train":false},
+    "tune": {"init":"transfer","train":true},
+    "scratch": {"init":"scratch","train":true},
+    "axis": {"init":"transfer","train":true,"axis":0.08,"only":"gt5-block"},
+    "mirror": {"init":"transfer","train":true,"mirror":true,"only":"new-block"},
+    "wrap": {"init":"transfer","train":true,"wrap":true,"only":"new-block"}
+  }
+}
