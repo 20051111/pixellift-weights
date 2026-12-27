@@ -100,6 +100,119 @@ def radial_scope_metrics_16(lr_rgba: np.ndarray) -> dict[str, float]:
     }
 
 
+def upper_radial_scope_metrics_16(lr_rgba: np.ndarray) -> dict[str, float]:
+    """Pure-LR radial/scope metrics resilient to an asymmetric bottom indicator/base.
+
+    Measures:
+      - lr_sym: full left-right bilateral luminance symmetry
+      - upper_lr_sym: left-right symmetry on rows 0..11 (above bottom status LED/bezel)
+      - upper_tb_sym: top-bottom symmetry inside the central scope window rows 2..11
+      - bezel_dark: dark outer boundary vs brighter interior
+      - checker: fine 1px alternating-gradient density
+    """
+    arr = pt.canonical_rgba(lr_rgba)
+    if arr.shape != (16, 16, 4):
+        return {"lr_sym": 0.0, "upper_lr_sym": 0.0, "upper_tb_sym": 0.0, "bezel_dark": 0.0, "vis_frac": 0.0, "checker": 0.0, "score": 0.0}
+    vis = arr[:, :, 3] > 0
+    vis_frac = float(vis.mean())
+    if vis_frac < 0.60:
+        return {"lr_sym": 0.0, "upper_lr_sym": 0.0, "upper_tb_sym": 0.0, "bezel_dark": 0.0, "vis_frac": round(vis_frac, 4), "checker": 0.0, "score": 0.0}
+
+    lum = _luma(arr)
+
+    def _pcorr(a: np.ndarray, b: np.ndarray, m: np.ndarray) -> float:
+        if int(m.sum()) < 12:
+            return 0.0
+        av = a[m].astype(np.float64)
+        bv = b[m].astype(np.float64)
+        av -= av.mean()
+        bv -= bv.mean()
+        d = float(np.linalg.norm(av) * np.linalg.norm(bv))
+        return float(np.dot(av, bv) / d) if d > 1e-6 else 0.0
+
+    lr_sym = max(0.0, _pcorr(lum, lum[:, ::-1], vis & vis[:, ::-1]))
+    up_v = vis[:12, :]
+    upper_lr_sym = max(0.0, _pcorr(lum[:12, :], lum[:12, ::-1], up_v & up_v[:, ::-1]))
+    win_l = lum[2:12, :]
+    win_v = vis[2:12, :]
+    upper_tb_sym = max(0.0, _pcorr(win_l, win_l[::-1, :], win_v & win_v[::-1, :]))
+
+    pv = np.pad(vis, 1, constant_values=False)
+    boundary = vis & ~(pv[:-2, 1:-1] & pv[2:, 1:-1] & pv[1:-1, :-2] & pv[1:-1, 2:])
+    interior = vis & ~boundary
+    b_lum = float(lum[boundary].mean()) if boundary.any() else 255.0
+    i_lum = float(lum[interior].mean()) if interior.any() else 0.0
+    bezel_dark = float(np.clip((i_lum - b_lum) / 80.0, 0.0, 1.0)) if b_lum < 95.0 else 0.0
+
+    checker = float(gg.grid_metrics_16(arr)["checker"])
+    score = lr_sym * (0.5 * upper_lr_sym + 0.5 * upper_tb_sym) * (0.5 + 0.5 * bezel_dark)
+    return {
+        "lr_sym": round(lr_sym, 4),
+        "upper_lr_sym": round(upper_lr_sym, 4),
+        "upper_tb_sym": round(upper_tb_sym, 4),
+        "bezel_dark": round(bezel_dark, 4),
+        "vis_frac": round(vis_frac, 4),
+        "checker": round(checker, 4),
+        "score": round(float(score), 4),
+    }
+
+
+def apply_combined_geometry_gate_v2(
+    lr_images: dict[str, np.ndarray],
+    pre_outputs: dict[str, np.ndarray],
+    corr_threshold: float = 0.72,
+    min_lr_sym: float = 0.74,
+    min_upper_tb_sym: float = 0.55,
+    min_bezel: float = 0.20,
+    min_checker: float = 0.22,
+    min_vis: float = 0.65,
+    min_series_vote_frac: float = 0.25,
+) -> tuple[dict[str, np.ndarray], list[dict]]:
+    """Combine P7.7c ortho gate with upper-hemisphere bezel/symmetry scope gate."""
+    ortho_out, ortho_hits = gf.apply_orthogonal_grid_gate(
+        lr_images, pre_outputs, corr_threshold=corr_threshold,
+        min_ortho_score=0.04, min_checker=0.18, min_lines_each=2, min_series_vote_frac=0.25,
+    )
+    ortho_paths = {h["path"] for h in ortho_hits}
+
+    member_to_anchor = gg.cluster_lr_for_grid_gate(lr_images, corr_threshold=corr_threshold)
+    ind_hits: dict[str, dict] = {}
+    for p, lr_arr in lr_images.items():
+        if p not in pre_outputs or p in ortho_paths:
+            continue
+        m = upper_radial_scope_metrics_16(lr_arr)
+        if (
+            m["lr_sym"] >= min_lr_sym
+            and m["upper_tb_sym"] >= min_upper_tb_sym
+            and m["bezel_dark"] >= min_bezel
+            and m["checker"] >= min_checker
+            and m["vis_frac"] >= min_vis
+        ):
+            ind_hits[p] = m
+
+    series_members: dict[str, list[str]] = {}
+    for p, anc in member_to_anchor.items():
+        series_members.setdefault(anc, []).append(p)
+    keep_anchors: set[str] = set()
+    for anc, members in series_members.items():
+        if len(members) < 2:
+            continue
+        votes = sum(1 for m in members if m in ind_hits)
+        if votes >= 2 and (votes / len(members)) >= min_series_vote_frac:
+            keep_anchors.add(anc)
+
+    out = dict(ortho_out)
+    hits = list(ortho_hits)
+    for p in pre_outputs:
+        if p in ortho_paths:
+            continue
+        anc = member_to_anchor.get(p)
+        if p in ind_hits or (anc is not None and anc in keep_anchors):
+            out[p] = pt.nn2(pt.canonical_rgba(lr_images[p]))
+            hits.append({"path": p, "reason": "upper_scope_ind" if p in ind_hits else "upper_scope_vote"})
+    return out, hits
+
+
 def apply_combined_geometry_gate(
     lr_images: dict[str, np.ndarray],
     pre_outputs: dict[str, np.ndarray],
