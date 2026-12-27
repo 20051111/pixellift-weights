@@ -1,0 +1,797 @@
+{
+  "GT/CUSTOM/Dragonstone": {
+    "forms": {
+      "dust": 68,
+      "ingot": 94,
+      "plate": 71,
+      "stick": 24
+    },
+    "grayscale": false,
+    "shared_rgb": 0,
+    "sources": [
+      "Modernity"
+    ],
+    "union_rgb": 187
+  },
+  "GT/CUSTOM/Dreamwood": {
+    "forms": {
+      "dust": 38,
+      "ingot": 58,
+      "plate": 39,
+      "stick": 29
+    },
+    "grayscale": false,
+    "shared_rgb": 13,
+    "sources": [
+      "Modernity"
+    ],
+    "union_rgb": 71
+  },
+  "GT/CUSTOM/Livingwood": {
+    "forms": {
+      "dust": 33,
+      "ingot": 42,
+      "plate": 36,
+      "stick": 23
+    },
+    "grayscale": false,
+    "shared_rgb": 10,
+    "sources": [
+      "Modernity"
+    ],
+    "union_rgb": 54
+  },
+  "GT/CUSTOM/ManaDiamond": {
+    "forms": {
+      "dust": 8,
+      "ingot": 8,
+      "plate": 7,
+      "stick": 7
+    },
+    "grayscale": false,
+    "shared_rgb": 1,
+    "sources": [
+      "Modernity"
+    ],
+    "union_rgb": 15
+  },
+  "GT/CUSTOM/Manasteel": {
+    "forms": {
+      "dust": 8,
+      "ingot": 8,
+      "plate": 7,
+      "stick": 7
+    },
+    "grayscale": true,
+    "shared_rgb": 6,
+    "sources": [
+      "Modernity"
+    ],
+    "union_rgb": 8
+  },
+  "GT/CUSTOM/WhiteDwarfMatter": {
+    "forms": {
+      "dust": 11,
+      "ingot": 11,
+      "plate": 9,
+      "stick": 10
+    },
+    "grayscale": true,
+    "shared_rgb": 5,
+    "sources": [
+      "Modernity"
+    ],
+    "union_rgb": 18
+  },
+  "GT/CUSTOM/awakeneddraconium": {
+    "forms": {
+      "dust": 8,
+      "ingot": 8,
+      "plate": 7,
+      "stick": 7
+    },
+    "grayscale": true,
+    "shared_rgb": 6,
+    "sources": [
+      "Modernity"
+    ],
+    "union_rgb": 8
+  },
+  "GT/CUSTOM/cosmicneutronium": {
+    "forms": {
+      "dust": 8,
+      "ingot": 8,
+      "plate": 9,
+      "stick": 7
+    },
+    "grayscale": false,
+    "shared_rgb": 0,
+    "sources": [
+      "Modernity"
+    ],
+    "union_rgb": 17
+  },
+  "GT/CUSTOM/crudesteel": {
+    "forms": {
+      "dust": 8,
+      "ingot": 8,
+      "plate": 7,
+      "stick": 7
+    },
+    "grayscale": true,
+    "shared_rgb": 6,
+    "sources": [
+      "Modernity"
+    ],
+    "union_rgb": 8
+  },
+  "GT/CUSTOM/crystalline": {
+    "forms": {
+      "dust": 7,
+      "ingot": 22,
+      "plate": 7,
+      "stick": 6
+    },
+    "grayscale": false,
+    "shared_rgb": 4,
+    "sources": [
+      "Modernity"
+    ],
+    "union_rgb": 22
+  },
+  "GT/CUSTOM/crystallinepinkslime": {
+    "forms": {
+      "dust": 8,
+      "ingot": 6,
+      "plate": 6,
+      "stick": 7
+    },
+    "grayscale": true,
+    "shared_rgb": 2,
+    "sources": [
+      "Modernity"
+    ],
+    "union_rgb": 12
+  },
+  "GT/CUSTOM/darksteel": {
+    "forms": {
+      "dust": 8,
+      "ingot": 7,
+      "plate": 7,
+      "stick": 7
+    },
+    "grayscale": true,
+    "shared_rgb": 0,
+    "sources": [
+      "Modernity"
+    ],
+    "union_rgb": 15
+  },
+  "GT/CUSTOM/draconium": {
+    "forms": {
+      "dust": 8,
+      "ingot": 8,
+      "plate": 7,
+      "stick": 7
+    },
+    "grayscale": true,
+    "shared_rgb": 6,
+    "sources": [
+      "Modernity"
+    ],
+    "union_rgb": 8
+  },
+  "GT/CUSTOM/endsteel": {
+    "forms": {
+      "dust": 8,
+      "ingot": 6,
+      "plate": 7,
+      "stick": 7
+    },
+    "grayscale": true,
+    "shared_rgb": 0,
+    "sources": [
+      "Modernity"
+    ],
+    "union_rgb": 19
+  },
+  "GT/CUSTOM/energetic": {
+    "forms": {
+      "dust": 8,
+      "ingot": 6,
+      "plate": 7,
+      "stick": 7
+    },
+    "grayscale": true,
+    "shared_rgb": 0,
+    "sources": [
+      "Modernity"
+    ],
+    "union_rgb": 19
+  },
+  "GT/CUSTOM/energeticsilver": {
+    "forms": {
+      "dust": 8,
+      "ingot": 6,
+      "plate": 7,
+      "stick": 7
+    },
+    "grayscale": true,
+    "shared_rgb": 2,
+    "sources": [
+      "Modernity"
+    ],
+    "union_rgb": 12
+  },
+  "GT/CUSTOM/ichorium": {
+    "forms": {
+      "dust": 10,
+      "ingot": 8,
+      "plate": 7,
+      "stick": 7
+    },
+    "grayscale": false,
+    "shared_rgb": 0,
+    "sources": [
+      "Modernity"
+    ],
+    "union_rgb": 17
+  },
+  "GT/CUSTOM/melodic": {
+    "forms": {
+      "dust": 8,
+      "ingot": 6,
+      "plate": 6,
+      "stick": 7
+    },
+    "grayscale": true,
+    "shared_rgb": 2,
+    "sources": [
+      "Modernity"
+    ],
+    "union_rgb": 12
+  },
+  "GT/CUSTOM/netherite": {
+    "forms": {
+      "dust": 8,
+      "ingot": 10,
+      "plate": 10,
+      "stick": 6
+    },
+    "grayscale": false,
+    "shared_rgb": 6,
+    "sources": [
+      "Modernity"
+    ],
+    "union_rgb": 10
+  },
+  "GT/CUSTOM/stellar": {
+    "forms": {
+      "dust": 53,
+      "ingot": 6,
+      "plate": 7,
+      "stick": 27
+    },
+    "grayscale": true,
+    "shared_rgb": 0,
+    "sources": [
+      "Modernity"
+    ],
+    "union_rgb": 78
+  },
+  "GT/CUSTOM/universium": {
+    "forms": {
+      "dust": 8,
+      "ingot": 8,
+      "plate": 7,
+      "stick": 7
+    },
+    "grayscale": false,
+    "shared_rgb": 6,
+    "sources": [
+      "Modernity"
+    ],
+    "union_rgb": 8
+  },
+  "GT/CUSTOM/vibrant": {
+    "forms": {
+      "dust": 8,
+      "ingot": 6,
+      "plate": 6,
+      "stick": 7
+    },
+    "grayscale": true,
+    "shared_rgb": 2,
+    "sources": [
+      "Modernity"
+    ],
+    "union_rgb": 12
+  },
+  "GT/CUSTOM/vivid": {
+    "forms": {
+      "dust": 8,
+      "ingot": 6,
+      "plate": 6,
+      "stick": 7
+    },
+    "grayscale": true,
+    "shared_rgb": 2,
+    "sources": [
+      "Modernity"
+    ],
+    "union_rgb": 12
+  },
+  "GT/DIAMOND": {
+    "forms": {
+      "dust": 8,
+      "ingot": 8,
+      "plate": 7,
+      "stick": 7
+    },
+    "grayscale": true,
+    "shared_rgb": 6,
+    "sources": [
+      "Modernity"
+    ],
+    "union_rgb": 8
+  },
+  "GT/DULL": {
+    "forms": {
+      "dust": 8,
+      "ingot": 8,
+      "plate": 8,
+      "stick": 7
+    },
+    "grayscale": true,
+    "shared_rgb": 7,
+    "sources": [
+      "Modernity"
+    ],
+    "union_rgb": 8
+  },
+  "GT/EMERALD": {
+    "forms": {
+      "dust": 8,
+      "ingot": 8,
+      "plate": 7,
+      "stick": 7
+    },
+    "grayscale": true,
+    "shared_rgb": 6,
+    "sources": [
+      "Modernity"
+    ],
+    "union_rgb": 8
+  },
+  "GT/ENRICHED": {
+    "forms": {
+      "dust": 8,
+      "ingot": 6,
+      "plate": 6,
+      "stick": 7
+    },
+    "grayscale": true,
+    "shared_rgb": 2,
+    "sources": [
+      "Modernity"
+    ],
+    "union_rgb": 12
+  },
+  "GT/FIERY": {
+    "forms": {
+      "dust": 8,
+      "ingot": 6,
+      "plate": 6,
+      "stick": 7
+    },
+    "grayscale": true,
+    "shared_rgb": 2,
+    "sources": [
+      "Modernity"
+    ],
+    "union_rgb": 12
+  },
+  "GT/FINE": {
+    "forms": {
+      "dust": 8,
+      "ingot": 6,
+      "plate": 6,
+      "stick": 7
+    },
+    "grayscale": true,
+    "shared_rgb": 2,
+    "sources": [
+      "Modernity"
+    ],
+    "union_rgb": 12
+  },
+  "GT/FLINT": {
+    "forms": {
+      "dust": 8,
+      "ingot": 8,
+      "plate": 7,
+      "stick": 7
+    },
+    "grayscale": true,
+    "shared_rgb": 6,
+    "sources": [
+      "Modernity"
+    ],
+    "union_rgb": 8
+  },
+  "GT/FLUID": {
+    "forms": {
+      "dust": 8,
+      "ingot": 8,
+      "plate": 7,
+      "stick": 7
+    },
+    "grayscale": true,
+    "shared_rgb": 6,
+    "sources": [
+      "Modernity"
+    ],
+    "union_rgb": 8
+  },
+  "GT/GEM_A": {
+    "forms": {
+      "dust": 8,
+      "ingot": 8,
+      "plate": 7,
+      "stick": 7
+    },
+    "grayscale": true,
+    "shared_rgb": 6,
+    "sources": [
+      "Modernity"
+    ],
+    "union_rgb": 8
+  },
+  "GT/GEM_HORIZONTAL": {
+    "forms": {
+      "dust": 8,
+      "ingot": 8,
+      "plate": 7,
+      "stick": 7
+    },
+    "grayscale": true,
+    "shared_rgb": 6,
+    "sources": [
+      "Modernity"
+    ],
+    "union_rgb": 8
+  },
+  "GT/GEM_VERTICAL": {
+    "forms": {
+      "dust": 8,
+      "ingot": 8,
+      "plate": 7,
+      "stick": 7
+    },
+    "grayscale": true,
+    "shared_rgb": 6,
+    "sources": [
+      "Modernity"
+    ],
+    "union_rgb": 8
+  },
+  "GT/GLASS": {
+    "forms": {
+      "dust": 8,
+      "ingot": 8,
+      "plate": 7,
+      "stick": 7
+    },
+    "grayscale": true,
+    "shared_rgb": 6,
+    "sources": [
+      "Modernity"
+    ],
+    "union_rgb": 8
+  },
+  "GT/LAPIS": {
+    "forms": {
+      "dust": 8,
+      "ingot": 8,
+      "plate": 7,
+      "stick": 7
+    },
+    "grayscale": true,
+    "shared_rgb": 6,
+    "sources": [
+      "Modernity"
+    ],
+    "union_rgb": 8
+  },
+  "GT/LEAF": {
+    "forms": {
+      "dust": 8,
+      "ingot": 5,
+      "plate": 7,
+      "stick": 7
+    },
+    "grayscale": true,
+    "shared_rgb": 0,
+    "sources": [
+      "Modernity"
+    ],
+    "union_rgb": 13
+  },
+  "GT/LIGNITE": {
+    "forms": {
+      "dust": 8,
+      "ingot": 8,
+      "plate": 7,
+      "stick": 7
+    },
+    "grayscale": true,
+    "shared_rgb": 6,
+    "sources": [
+      "Modernity"
+    ],
+    "union_rgb": 8
+  },
+  "GT/MAGNETIC": {
+    "forms": {
+      "dust": 8,
+      "ingot": 8,
+      "plate": 7,
+      "stick": 7
+    },
+    "grayscale": true,
+    "shared_rgb": 6,
+    "sources": [
+      "Modernity"
+    ],
+    "union_rgb": 8
+  },
+  "GT/METALLIC": {
+    "forms": {
+      "dust": 8,
+      "ingot": 8,
+      "plate": 7,
+      "stick": 7
+    },
+    "grayscale": true,
+    "shared_rgb": 6,
+    "sources": [
+      "Modernity"
+    ],
+    "union_rgb": 8
+  },
+  "GT/NETHERSTAR": {
+    "forms": {
+      "dust": 8,
+      "ingot": 8,
+      "plate": 7,
+      "stick": 7
+    },
+    "grayscale": true,
+    "shared_rgb": 6,
+    "sources": [
+      "Modernity"
+    ],
+    "union_rgb": 8
+  },
+  "GT/NONE": {
+    "forms": {
+      "dust": 8,
+      "ingot": 8,
+      "plate": 7,
+      "stick": 7
+    },
+    "grayscale": true,
+    "shared_rgb": 6,
+    "sources": [
+      "Modernity"
+    ],
+    "union_rgb": 8
+  },
+  "GT/NUCLEAR": {
+    "forms": {
+      "dust": 8,
+      "ingot": 6,
+      "plate": 6,
+      "stick": 7
+    },
+    "grayscale": true,
+    "shared_rgb": 2,
+    "sources": [
+      "Modernity"
+    ],
+    "union_rgb": 12
+  },
+  "GT/OPAL": {
+    "forms": {
+      "dust": 8,
+      "ingot": 8,
+      "plate": 7,
+      "stick": 7
+    },
+    "grayscale": true,
+    "shared_rgb": 6,
+    "sources": [
+      "Modernity"
+    ],
+    "union_rgb": 8
+  },
+  "GT/PAPER": {
+    "forms": {
+      "dust": 8,
+      "ingot": 8,
+      "plate": 8,
+      "stick": 7
+    },
+    "grayscale": true,
+    "shared_rgb": 0,
+    "sources": [
+      "Modernity"
+    ],
+    "union_rgb": 16
+  },
+  "GT/POWDER": {
+    "forms": {
+      "dust": 8,
+      "ingot": 6,
+      "plate": 6,
+      "stick": 7
+    },
+    "grayscale": true,
+    "shared_rgb": 2,
+    "sources": [
+      "Modernity"
+    ],
+    "union_rgb": 12
+  },
+  "GT/QUARTZ": {
+    "forms": {
+      "dust": 8,
+      "ingot": 8,
+      "plate": 7,
+      "stick": 7
+    },
+    "grayscale": true,
+    "shared_rgb": 6,
+    "sources": [
+      "Modernity"
+    ],
+    "union_rgb": 8
+  },
+  "GT/REFINED": {
+    "forms": {
+      "dust": 8,
+      "ingot": 6,
+      "plate": 6,
+      "stick": 7
+    },
+    "grayscale": true,
+    "shared_rgb": 2,
+    "sources": [
+      "Modernity"
+    ],
+    "union_rgb": 12
+  },
+  "GT/ROUGH": {
+    "forms": {
+      "dust": 12,
+      "ingot": 6,
+      "plate": 6,
+      "stick": 6
+    },
+    "grayscale": true,
+    "shared_rgb": 1,
+    "sources": [
+      "Modernity"
+    ],
+    "union_rgb": 17
+  },
+  "GT/RUBY": {
+    "forms": {
+      "dust": 8,
+      "ingot": 8,
+      "plate": 7,
+      "stick": 7
+    },
+    "grayscale": true,
+    "shared_rgb": 6,
+    "sources": [
+      "Modernity"
+    ],
+    "union_rgb": 8
+  },
+  "GT/SAND": {
+    "forms": {
+      "dust": 8,
+      "ingot": 8,
+      "plate": 7,
+      "stick": 7
+    },
+    "grayscale": true,
+    "shared_rgb": 6,
+    "sources": [
+      "Modernity"
+    ],
+    "union_rgb": 8
+  },
+  "GT/SHARDS": {
+    "forms": {
+      "dust": 8,
+      "ingot": 6,
+      "plate": 6,
+      "stick": 7
+    },
+    "grayscale": true,
+    "shared_rgb": 2,
+    "sources": [
+      "Modernity"
+    ],
+    "union_rgb": 12
+  },
+  "GT/SHINY": {
+    "forms": {
+      "dust": 6,
+      "ingot": 6,
+      "plate": 6,
+      "stick": 6
+    },
+    "grayscale": true,
+    "shared_rgb": 6,
+    "sources": [
+      "Modernity"
+    ],
+    "union_rgb": 6
+  },
+  "GT/WOOD": {
+    "forms": {
+      "dust": 8,
+      "ingot": 8,
+      "plate": 8,
+      "stick": 4
+    },
+    "grayscale": true,
+    "shared_rgb": 0,
+    "sources": [
+      "Modernity"
+    ],
+    "union_rgb": 16
+  },
+  "IC2/Bronze": {
+    "forms": {
+      "dust": 7,
+      "ingot": 7,
+      "plate": 7
+    },
+    "grayscale": false,
+    "shared_rgb": 4,
+    "sources": [
+      "Modernity"
+    ],
+    "union_rgb": 10
+  },
+  "IC2/Copper": {
+    "forms": {
+      "dust": 7,
+      "ingot": 8,
+      "plate": 7
+    },
+    "grayscale": false,
+    "shared_rgb": 2,
+    "sources": [
+      "Modernity"
+    ],
+    "union_rgb": 15
+  },
+  "IC2/Tin": {
+    "forms": {
+      "dust": 7,
+      "ingot": 7,
+      "plate": 7
+    },
+    "grayscale": false,
+    "shared_rgb": 2,
+    "sources": [
+      "Modernity"
+    ],
+    "union_rgb": 12
+  }
+}

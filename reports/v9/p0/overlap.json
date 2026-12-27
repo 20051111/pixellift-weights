@@ -1,0 +1,9 @@
+{
+  "different_metadata": 3061,
+  "different_rgba": 19048,
+  "different_size": 2969,
+  "same_bytes": 1441,
+  "same_rgba_and_metadata": 2103,
+  "same_rgba_only": 783,
+  "total": 24241
+}

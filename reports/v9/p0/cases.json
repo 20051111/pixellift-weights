@@ -1,0 +1,123 @@
+{
+  "cases_sha256": "93c14f53ab6f621c33a3b8e0083192ffe3762bb859168827261f5242f1ebe4a5",
+  "groups": {
+    "animation": {
+      "changed_alpha": 0,
+      "changed_vs_nn": 6,
+      "n": 6,
+      "sources": {
+        "GTNH": 3,
+        "Modernity": 3
+      }
+    },
+    "brick": {
+      "changed_alpha": 0,
+      "changed_vs_nn": 11,
+      "n": 12,
+      "sources": {
+        "GTNH": 6,
+        "Modernity": 6
+      }
+    },
+    "casing": {
+      "changed_alpha": 0,
+      "changed_vs_nn": 12,
+      "n": 12,
+      "sources": {
+        "GTNH": 6,
+        "Modernity": 6
+      }
+    },
+    "ingot": {
+      "changed_alpha": 6,
+      "changed_vs_nn": 6,
+      "n": 6,
+      "sources": {
+        "GTNH": 3,
+        "Modernity": 3
+      }
+    },
+    "nature": {
+      "changed_alpha": 0,
+      "changed_vs_nn": 12,
+      "n": 12,
+      "sources": {
+        "GTNH": 6,
+        "Modernity": 6
+      }
+    },
+    "ore": {
+      "changed_alpha": 0,
+      "changed_vs_nn": 12,
+      "n": 12,
+      "sources": {
+        "GTNH": 6,
+        "Modernity": 6
+      }
+    },
+    "overlay": {
+      "changed_alpha": 0,
+      "changed_vs_nn": 4,
+      "n": 6,
+      "sources": {
+        "GTNH": 3,
+        "Modernity": 3
+      }
+    },
+    "panel": {
+      "changed_alpha": 0,
+      "changed_vs_nn": 10,
+      "n": 12,
+      "sources": {
+        "GTNH": 6,
+        "Modernity": 6
+      }
+    },
+    "pipe": {
+      "changed_alpha": 0,
+      "changed_vs_nn": 9,
+      "n": 12,
+      "sources": {
+        "GTNH": 6,
+        "Modernity": 6
+      }
+    },
+    "ui": {
+      "changed_alpha": 0,
+      "changed_vs_nn": 0,
+      "n": 6,
+      "sources": {
+        "GTNH": 3,
+        "Modernity": 3
+      }
+    }
+  },
+  "ingot_families": [
+    {
+      "cases": [
+        "P0-073",
+        "P0-074"
+      ],
+      "output_partitions": 2
+    },
+    {
+      "cases": [
+        "P0-076",
+        "P0-077",
+        "P0-078"
+      ],
+      "output_partitions": 3
+    }
+  ],
+  "n": 96,
+  "routes": {
+    "V6": 6,
+    "V7.1/base": 3,
+    "V7.1/natural": 12,
+    "V7.1/scratch": 3,
+    "V7.1/transfer": 57,
+    "V8.1": 9,
+    "symbol_2x": 2,
+    "ui_2x": 4
+  }
+}
