@@ -1,0 +1,721 @@
+{
+  "meta": {
+    "device": "cpu",
+    "torch_version": "2.14.1+cpu",
+    "n_val": 515,
+    "elapsed_s": 67.6
+  },
+  "p79_pixel_verify_472": {
+    "total_flagged": 472,
+    "stats": {
+      "verified_clean": 472
+    },
+    "conflicts": []
+  },
+  "forestry_carton_vs_kit_guard": {
+    "alpha_iou": 1.0,
+    "interior_grad_corr": -0.0358,
+    "edge_orient_cos": 0.2583,
+    "highlight_iou": 0.0,
+    "shadow_iou": 0.2683,
+    "same_rgb_frac": 0.7721,
+    "diff_interior_frac": 0.297,
+    "diff_components": 3,
+    "largest_diff_cc_frac": 0.6122,
+    "lum_corr": 0.1123,
+    "relation": "C"
+  },
+  "p78_series_under_p710_guard": [
+    {
+      "anchor": "assets/ae2fc/textures/items/fluid_drop.png",
+      "size": 3,
+      "relations": {
+        "A": 1,
+        "C": 1
+      }
+    },
+    {
+      "anchor": "assets/alchemicalwizardry/textures/items/WarriorSigil_activated.png",
+      "size": 2,
+      "relations": {
+        "A": 1
+      }
+    },
+    {
+      "anchor": "assets/backpack/textures/items/backpack_yellow_medium.png",
+      "size": 16,
+      "relations": {
+        "A": 15
+      }
+    },
+    {
+      "anchor": "assets/betterquesting/textures/items/heart_full.png",
+      "size": 2,
+      "relations": {
+        "B": 1
+      }
+    },
+    {
+      "anchor": "assets/biomesoplenty/textures/items/biomeradar/10.png",
+      "size": 15,
+      "relations": {
+        "B": 5,
+        "A": 9
+      }
+    },
+    {
+      "anchor": "assets/botania/textures/items/manasteelAxe.png",
+      "size": 2,
+      "relations": {
+        "C": 1
+      }
+    },
+    {
+      "anchor": "assets/buildcraftcompat/textures/items/trigger_bundled_off.png",
+      "size": 2,
+      "relations": {
+        "B": 1
+      }
+    },
+    {
+      "anchor": "assets/dreamcraft/textures/items/itemBlaster.png",
+      "size": 2,
+      "relations": {
+        "C": 1
+      }
+    },
+    {
+      "anchor": "assets/dreamcraft/textures/items/itemHeavyDutyAlloyIngotT7.png",
+      "size": 6,
+      "relations": {
+        "B": 3,
+        "A": 2
+      }
+    },
+    {
+      "anchor": "assets/emt/textures/items/armor/goggles_electric.png",
+      "size": 3,
+      "relations": {
+        "C": 1,
+        "A": 1
+      }
+    },
+    {
+      "anchor": "assets/enderio/textures/items/darkSteel_shears.png",
+      "size": 2,
+      "relations": {
+        "C": 1
+      }
+    },
+    {
+      "anchor": "assets/forestry/textures/items/carton.png",
+      "size": 2,
+      "relations": {
+        "C": 1
+      }
+    },
+    {
+      "anchor": "assets/forestry/textures/items/crate.png",
+      "size": 2,
+      "relations": {
+        "B": 1
+      }
+    },
+    {
+      "anchor": "assets/genetics/textures/items/dish.png",
+      "size": 2,
+      "relations": {
+        "A": 1
+      }
+    },
+    {
+      "anchor": "assets/hardcoreenderexpansion/textures/items/music_disk_1.png",
+      "size": 17,
+      "relations": {
+        "C": 5,
+        "B": 7,
+        "A": 4
+      }
+    },
+    {
+      "anchor": "assets/harvestcraft/textures/items/beetseedItem.png",
+      "size": 11,
+      "relations": {
+        "C": 3,
+        "A": 7
+      }
+    },
+    {
+      "anchor": "assets/harvestcraft/textures/items/butteredpotatoItem.png",
+      "size": 3,
+      "relations": {
+        "A": 2
+      }
+    },
+    {
+      "anchor": "assets/harvestcraft/textures/items/cactusfruitseedItem.png",
+      "size": 2,
+      "relations": {
+        "B": 1
+      }
+    },
+    {
+      "anchor": "assets/harvestcraft/textures/items/colasodaItem.png",
+      "size": 8,
+      "relations": {
+        "C": 7
+      }
+    },
+    {
+      "anchor": "assets/harvestcraft/textures/items/cornmealItem.png",
+      "size": 2,
+      "relations": {
+        "A": 1
+      }
+    },
+    {
+      "anchor": "assets/harvestcraft/textures/items/cucumberseedboxItem.png",
+      "size": 7,
+      "relations": {
+        "A": 6
+      }
+    },
+    {
+      "anchor": "assets/harvestcraft/textures/items/gingerseedItem.png",
+      "size": 15,
+      "relations": {
+        "A": 12,
+        "C": 2
+      }
+    },
+    {
+      "anchor": "assets/harvestcraft/textures/items/grapeseedItem.png",
+      "size": 4,
+      "relations": {
+        "A": 1,
+        "C": 2
+      }
+    },
+    {
+      "anchor": "assets/harvestcraft/textures/items/lemonlimesodaItem.png",
+      "size": 2,
+      "relations": {
+        "A": 1
+      }
+    },
+    {
+      "anchor": "assets/harvestcraft/textures/items/muttonrawItem.png",
+      "size": 2,
+      "relations": {
+        "A": 1
+      }
+    },
+    {
+      "anchor": "assets/harvestcraft/textures/items/parsnipseedItem.png",
+      "size": 5,
+      "relations": {
+        "A": 3,
+        "C": 1
+      }
+    },
+    {
+      "anchor": "assets/harvestcraft/textures/items/seaweedseedItem.png",
+      "size": 11,
+      "relations": {
+        "C": 2,
+        "A": 8
+      }
+    },
+    {
+      "anchor": "assets/harvestcraft/textures/items/sweetpotatoseedItem.png",
+      "size": 2,
+      "relations": {
+        "C": 1
+      }
+    },
+    {
+      "anchor": "assets/ic2/textures/items/reactorCoolantTriple.png",
+      "size": 2,
+      "relations": {
+        "A": 1
+      }
+    },
+    {
+      "anchor": "assets/ic2/textures/items/reactorVent.png",
+      "size": 6,
+      "relations": {
+        "A": 2,
+        "C": 3
+      }
+    },
+    {
+      "anchor": "assets/minecraft/textures/item/bolt_armor_trim_smithing_template.png",
+      "size": 2,
+      "relations": {
+        "C": 1
+      }
+    },
+    {
+      "anchor": "assets/minecraft/textures/item/chest_minecart.png",
+      "size": 3,
+      "relations": {
+        "B": 1,
+        "C": 1
+      }
+    },
+    {
+      "anchor": "assets/minecraft/textures/item/creeper_banner_pattern.png",
+      "size": 2,
+      "relations": {
+        "C": 1
+      }
+    },
+    {
+      "anchor": "assets/minecraft/textures/item/host_armor_trim_smithing_template.png",
+      "size": 4,
+      "relations": {
+        "B": 2,
+        "C": 1
+      }
+    },
+    {
+      "anchor": "assets/minecraft/textures/item/mule_spawn_egg.png",
+      "size": 2,
+      "relations": {
+        "C": 1
+      }
+    },
+    {
+      "anchor": "assets/minecraft/textures/item/music_disc_creator_music_box.png",
+      "size": 2,
+      "relations": {
+        "A": 1
+      }
+    },
+    {
+      "anchor": "assets/minecraft/textures/item/music_disc_mall.png",
+      "size": 7,
+      "relations": {
+        "C": 3,
+        "B": 3
+      }
+    },
+    {
+      "anchor": "assets/minecraft/textures/item/music_disc_relic.png",
+      "size": 2,
+      "relations": {
+        "C": 1
+      }
+    },
+    {
+      "anchor": "assets/minecraft/textures/item/tide_armor_trim_smithing_template.png",
+      "size": 2,
+      "relations": {
+        "C": 1
+      }
+    },
+    {
+      "anchor": "assets/minecraft/textures/items/birch_boat.png",
+      "size": 2,
+      "relations": {
+        "A": 1
+      }
+    },
+    {
+      "anchor": "assets/railcraft/textures/items/buildcraft.gate.trigger.engine.yellow.png",
+      "size": 5,
+      "relations": {
+        "A": 3,
+        "C": 1
+      }
+    },
+    {
+      "anchor": "assets/spiceoflife/textures/items/lunchbag_open_full.png",
+      "size": 2,
+      "relations": {
+        "A": 1
+      }
+    },
+    {
+      "anchor": "assets/stevescarts/textures/items/basic_drill_icon.png",
+      "size": 4,
+      "relations": {
+        "A": 3
+      }
+    },
+    {
+      "anchor": "assets/stevescarts/textures/items/saw_blade_icon.png",
+      "size": 2,
+      "relations": {
+        "C": 1
+      }
+    },
+    {
+      "anchor": "assets/thaumcraft/textures/items/voidrobehelm.png",
+      "size": 2,
+      "relations": {
+        "A": 1
+      }
+    },
+    {
+      "anchor": "assets/thaumicbases/textures/items/metalleat_seeds.png",
+      "size": 2,
+      "relations": {
+        "A": 1
+      }
+    },
+    {
+      "anchor": "assets/thaumicbases/textures/items/tobacco_pile.png",
+      "size": 2,
+      "relations": {
+        "C": 1
+      }
+    },
+    {
+      "anchor": "assets/thaumichorizons/textures/items/boatthaumium.png",
+      "size": 2,
+      "relations": {
+        "C": 1
+      }
+    },
+    {
+      "anchor": "assets/tinker/textures/items/achievementIcons/preparedFight.png",
+      "size": 2,
+      "relations": {
+        "B": 1
+      }
+    },
+    {
+      "anchor": "assets/tinker/textures/items/axe/bronze_axe_head.png",
+      "size": 15,
+      "relations": {
+        "A": 13,
+        "C": 1
+      }
+    },
+    {
+      "anchor": "assets/tinker/textures/items/battlesign/bronze_battlesign_handle.png",
+      "size": 17,
+      "relations": {
+        "A": 11,
+        "C": 5
+      }
+    },
+    {
+      "anchor": "assets/tinker/textures/items/broadsword/alumite_sword_blade.png",
+      "size": 16,
+      "relations": {
+        "A": 15
+      }
+    },
+    {
+      "anchor": "assets/tinker/textures/items/broadsword/ice_sword_effect.png",
+      "size": 2,
+      "relations": {
+        "C": 1
+      }
+    },
+    {
+      "anchor": "assets/tinker/textures/items/cutlass/copper_cutlass_handle.png",
+      "size": 12,
+      "relations": {
+        "A": 11
+      }
+    },
+    {
+      "anchor": "assets/tinker/textures/items/cutlass/wood_cutlass_handle.png",
+      "size": 5,
+      "relations": {
+        "A": 4
+      }
+    },
+    {
+      "anchor": "assets/tinker/textures/items/parts/blueslime_fletching.png",
+      "size": 4,
+      "relations": {
+        "A": 2,
+        "C": 1
+      }
+    }
+  ],
+  "p710_benchmarks": [
+    {
+      "label": "v81_single",
+      "all_mae": 8.821,
+      "all_edge": 10.9162,
+      "all_rgb": 15.7,
+      "alpha_mismatches": 40.1223,
+      "no_rad_mae": 8.6609,
+      "radar_mae": 14.1557,
+      "heavy6_mae": 10.4055,
+      "semi_mae": 9.9801,
+      "family_mae": 9.7519,
+      "wins_vs_p72": 210,
+      "losses_vs_p72": 286,
+      "heavy6_consistency": {
+        "alpha_shapes": 6,
+        "alpha_mismatches": 100,
+        "varying_positions": 342,
+        "varying_outside_band": 135,
+        "ref_varying_positions": 220
+      },
+      "carton_mae": 3.1201,
+      "kit_shovel_mae": 10.1982
+    },
+    {
+      "label": "p72_single",
+      "all_mae": 8.5556,
+      "all_edge": 10.6089,
+      "all_rgb": 15.1881,
+      "alpha_mismatches": 40.266,
+      "no_rad_mae": 8.5562,
+      "radar_mae": 8.5331,
+      "heavy6_mae": 11.3381,
+      "semi_mae": 9.8679,
+      "family_mae": 9.5098,
+      "wins_vs_p72": 0,
+      "losses_vs_p72": 0,
+      "heavy6_consistency": {
+        "alpha_shapes": 6,
+        "alpha_mismatches": 138,
+        "varying_positions": 295,
+        "varying_outside_band": 94,
+        "ref_varying_positions": 220
+      },
+      "carton_mae": 3.1926,
+      "kit_shovel_mae": 10.1064
+    },
+    {
+      "label": "v81_single_index (K=1)",
+      "all_mae": 8.8211,
+      "all_edge": 10.9211,
+      "all_rgb": 15.722,
+      "alpha_mismatches": 39.9806,
+      "no_rad_mae": 8.6611,
+      "radar_mae": 14.1557,
+      "heavy6_mae": 9.5384,
+      "semi_mae": 9.9801,
+      "family_mae": 9.7727,
+      "wins_vs_p72": 211,
+      "losses_vs_p72": 285,
+      "heavy6_consistency": {
+        "alpha_shapes": 1,
+        "alpha_mismatches": 72,
+        "varying_positions": 187,
+        "varying_outside_band": 6,
+        "ref_varying_positions": 220
+      },
+      "carton_mae": 3.1201,
+      "kit_shovel_mae": 17.6484,
+      "series_count": 13,
+      "reused": 28
+    },
+    {
+      "label": "p72_single_index (K=1)",
+      "all_mae": 8.5446,
+      "all_edge": 10.6021,
+      "all_rgb": 15.1956,
+      "alpha_mismatches": 40.0641,
+      "no_rad_mae": 8.545,
+      "radar_mae": 8.5331,
+      "heavy6_mae": 10.7923,
+      "semi_mae": 9.8679,
+      "family_mae": 9.5125,
+      "wins_vs_p72": 16,
+      "losses_vs_p72": 11,
+      "heavy6_consistency": {
+        "alpha_shapes": 1,
+        "alpha_mismatches": 120,
+        "varying_positions": 195,
+        "varying_outside_band": 6,
+        "ref_varying_positions": 220
+      },
+      "carton_mae": 3.1926,
+      "kit_shovel_mae": 16.3877,
+      "series_count": 13,
+      "reused": 28
+    },
+    {
+      "label": "p710_v81_AB_prob (K=1)",
+      "all_mae": 8.8286,
+      "all_edge": 10.9362,
+      "all_rgb": 15.7345,
+      "alpha_mismatches": 40.1184,
+      "no_rad_mae": 8.6737,
+      "radar_mae": 13.9942,
+      "heavy6_mae": 10.487,
+      "semi_mae": 9.9801,
+      "family_mae": 9.7599,
+      "wins_vs_p72": 212,
+      "losses_vs_p72": 284,
+      "heavy6_consistency": {
+        "alpha_shapes": 2,
+        "alpha_mismatches": 92,
+        "varying_positions": 283,
+        "varying_outside_band": 90,
+        "ref_varying_positions": 220
+      },
+      "carton_mae": 3.1201,
+      "kit_shovel_mae": 10.1982,
+      "series_count": 17,
+      "reused": 36,
+      "edge_ties_resolved": 309
+    },
+    {
+      "label": "p710_v81_AB_prob (K=6)",
+      "all_mae": 8.8216,
+      "all_edge": 10.9304,
+      "all_rgb": 15.6917,
+      "alpha_mismatches": 40.1573,
+      "no_rad_mae": 8.6617,
+      "radar_mae": 14.1526,
+      "heavy6_mae": 10.1572,
+      "semi_mae": 9.9801,
+      "family_mae": 9.7506,
+      "wins_vs_p72": 211,
+      "losses_vs_p72": 285,
+      "heavy6_consistency": {
+        "alpha_shapes": 2,
+        "alpha_mismatches": 88,
+        "varying_positions": 275,
+        "varying_outside_band": 87,
+        "ref_varying_positions": 220
+      },
+      "carton_mae": 3.1201,
+      "kit_shovel_mae": 10.1982,
+      "series_count": 17,
+      "reused": 36,
+      "edge_ties_resolved": 348
+    },
+    {
+      "label": "p710_p72_AB_prob (K=1)",
+      "all_mae": 8.5568,
+      "all_edge": 10.6129,
+      "all_rgb": 15.1944,
+      "alpha_mismatches": 40.2874,
+      "no_rad_mae": 8.5607,
+      "radar_mae": 8.4257,
+      "heavy6_mae": 11.8015,
+      "semi_mae": 9.8679,
+      "family_mae": 9.5159,
+      "wins_vs_p72": 26,
+      "losses_vs_p72": 25,
+      "heavy6_consistency": {
+        "alpha_shapes": 2,
+        "alpha_mismatches": 150,
+        "varying_positions": 247,
+        "varying_outside_band": 50,
+        "ref_varying_positions": 220
+      },
+      "carton_mae": 3.1926,
+      "kit_shovel_mae": 10.1064,
+      "series_count": 17,
+      "reused": 36,
+      "edge_ties_resolved": 304
+    },
+    {
+      "label": "p710_p72_AB_prob (K=6)",
+      "all_mae": 8.5492,
+      "all_edge": 10.6031,
+      "all_rgb": 15.1781,
+      "alpha_mismatches": 40.2563,
+      "no_rad_mae": 8.5513,
+      "radar_mae": 8.478,
+      "heavy6_mae": 11.1905,
+      "semi_mae": 9.8679,
+      "family_mae": 9.5109,
+      "wins_vs_p72": 29,
+      "losses_vs_p72": 22,
+      "heavy6_consistency": {
+        "alpha_shapes": 2,
+        "alpha_mismatches": 134,
+        "varying_positions": 239,
+        "varying_outside_band": 47,
+        "ref_varying_positions": 220
+      },
+      "carton_mae": 3.1926,
+      "kit_shovel_mae": 10.1064,
+      "series_count": 17,
+      "reused": 36,
+      "edge_ties_resolved": 314
+    },
+    {
+      "label": "p710_dual_AB_prob (K=6)",
+      "all_mae": 8.5282,
+      "all_edge": 10.595,
+      "all_rgb": 15.1406,
+      "alpha_mismatches": 40.101,
+      "no_rad_mae": 8.5176,
+      "radar_mae": 8.8789,
+      "heavy6_mae": 10.1984,
+      "semi_mae": 9.8679,
+      "family_mae": 9.4961,
+      "wins_vs_p72": 36,
+      "losses_vs_p72": 15,
+      "heavy6_consistency": {
+        "alpha_shapes": 2,
+        "alpha_mismatches": 94,
+        "varying_positions": 261,
+        "varying_outside_band": 70,
+        "ref_varying_positions": 220
+      },
+      "carton_mae": 3.1926,
+      "kit_shovel_mae": 10.1064,
+      "series_count": 17,
+      "reused": 36,
+      "edge_ties_resolved": 402
+    },
+    {
+      "label": "p710_p72_Aonly_prob (K=1)",
+      "all_mae": 8.5637,
+      "all_edge": 10.6185,
+      "all_rgb": 15.222,
+      "alpha_mismatches": 40.1689,
+      "no_rad_mae": 8.553,
+      "radar_mae": 8.9182,
+      "heavy6_mae": 11.3103,
+      "semi_mae": 9.8679,
+      "family_mae": 9.5097,
+      "wins_vs_p72": 11,
+      "losses_vs_p72": 27,
+      "heavy6_consistency": {
+        "alpha_shapes": 3,
+        "alpha_mismatches": 135,
+        "varying_positions": 259,
+        "varying_outside_band": 62,
+        "ref_varying_positions": 220
+      },
+      "carton_mae": 3.1926,
+      "kit_shovel_mae": 10.1064,
+      "series_count": 15,
+      "reused": 23,
+      "edge_ties_resolved": 359
+    },
+    {
+      "label": "p710_dual_AB_prob (K=1)",
+      "all_mae": 8.537,
+      "all_edge": 10.6153,
+      "all_rgb": 15.1716,
+      "alpha_mismatches": 40.0699,
+      "no_rad_mae": 8.5293,
+      "radar_mae": 8.7954,
+      "heavy6_mae": 10.5699,
+      "semi_mae": 9.8679,
+      "family_mae": 9.501,
+      "wins_vs_p72": 28,
+      "losses_vs_p72": 23,
+      "heavy6_consistency": {
+        "alpha_shapes": 2,
+        "alpha_mismatches": 92,
+        "varying_positions": 274,
+        "varying_outside_band": 77,
+        "ref_varying_positions": 220
+      },
+      "carton_mae": 3.1926,
+      "kit_shovel_mae": 10.1064,
+      "series_count": 17,
+      "reused": 36,
+      "edge_ties_resolved": 409
+    }
+  ]
+}
