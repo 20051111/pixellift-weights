@@ -95,18 +95,18 @@ def _shredding_score(arr32: np.ndarray) -> float:
 
 def should_preserve_nearest_grid(
     lr_rgba: np.ndarray,
-    neural_hr32: np.ndarray,
+    neural_hr32: np.ndarray | None = None,
     min_checker: float = 0.22,
     min_symmetry: float = 0.55,
     min_vis_frac: float = 0.45,
+    require_shred_check: bool = False,
 ) -> tuple[bool, dict]:
-    """Decide whether to preserve crisp Nearest 2x for a regular grid/checkerboard texture.
+    """Pure-LR regular-grid / checkerboard / radar detector (zero neural-noise dependency!).
 
-    Triggers when:
-    - LR sprite has high alternating grid/checkerboard energy (`checker >= min_checker`), OR
-    - LR sprite is a highly symmetric, axis-aligned filled frame/radar (`symmetry >= 0.72`
-      and `vis_frac >= 0.70` and `checker >= 0.14`)
-    AND the neural output increases high-frequency shredding vs Nearest 2x.
+    In P7.5, neural outputs became slightly smoother on radar textures (`14.16 -> 8.38`),
+    causing the old `hr_shred > 1.15 * nn_shred` check to stop firing even though Nearest 2x
+    remained vastly sharper (`2.4394`). Setting `require_shred_check=False` (default)
+    decouples detection strictly to LR geometry.
     """
     m = grid_metrics_16(lr_rgba)
     is_grid = (
@@ -116,14 +116,14 @@ def should_preserve_nearest_grid(
     )
     if not is_grid:
         return False, m
-    nn32 = pt.nn2(pt.canonical_rgba(lr_rgba))
-    nn_shred = _shredding_score(nn32)
-    hr_shred = _shredding_score(pt.canonical_rgba(neural_hr32))
-    m["nn_shred"] = round(nn_shred, 3)
-    m["hr_shred"] = round(hr_shred, 3)
-    # Preserve NN when neural output fragments/shreds the regular pattern
-    preserve = hr_shred > nn_shred * 1.15
-    return preserve, m
+    if require_shred_check and neural_hr32 is not None:
+        nn32 = pt.nn2(pt.canonical_rgba(lr_rgba))
+        nn_shred = _shredding_score(nn32)
+        hr_shred = _shredding_score(pt.canonical_rgba(neural_hr32))
+        m["nn_shred"] = round(nn_shred, 3)
+        m["hr_shred"] = round(hr_shred, 3)
+        return hr_shred > nn_shred * 1.15, m
+    return True, m
 
 
 def cluster_lr_for_grid_gate(

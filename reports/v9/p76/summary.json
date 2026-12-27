@@ -1,0 +1,212 @@
+{
+  "p76_new_item": {
+    "series_count": 13,
+    "series_reused": 28,
+    "grid_hits": 71,
+    "grid_radar_hits": 15,
+    "grid_non_radar_hits": 56,
+    "all": {
+      "n": 515,
+      "v81": {
+        "mae": 8.821,
+        "edge_mae": 10.9162,
+        "alpha_mae": 9.85,
+        "alpha_mismatches": 42.334,
+        "extra_colors": 0.0,
+        "rgb_mean_err": 15.7
+      },
+      "p72": {
+        "mae": 8.5556,
+        "edge_mae": 10.6089,
+        "alpha_mae": 9.8782,
+        "alpha_mismatches": 42.4621,
+        "extra_colors": 0.0,
+        "rgb_mean_err": 15.1881
+      },
+      "p76": {
+        "mae": 8.4162,
+        "edge_mae": 10.4489,
+        "alpha_mae": 9.8139,
+        "alpha_mismatches": 42.2117,
+        "extra_colors": 7.1165,
+        "rgb_mean_err": 14.912
+      }
+    },
+    "without_radar": {
+      "n": 500,
+      "v81": {
+        "mae": 8.6609,
+        "edge_mae": 10.7721,
+        "alpha_mae": 9.9194,
+        "alpha_mismatches": 42.696,
+        "extra_colors": 0.0,
+        "rgb_mean_err": 15.5106
+      },
+      "p72": {
+        "mae": 8.5562,
+        "edge_mae": 10.5838,
+        "alpha_mae": 10.0162,
+        "alpha_mismatches": 43.1,
+        "extra_colors": 0.0,
+        "rgb_mean_err": 15.2539
+      },
+      "p76": {
+        "mae": 8.5956,
+        "edge_mae": 10.6205,
+        "alpha_mae": 10.0495,
+        "alpha_mismatches": 43.242,
+        "extra_colors": 7.33,
+        "rgb_mean_err": 15.252
+      }
+    },
+    "radar": {
+      "n": 15,
+      "v81": {
+        "mae": 14.1557,
+        "edge_mae": 15.7199,
+        "alpha_mae": 7.5371,
+        "alpha_mismatches": 30.2667,
+        "extra_colors": 0.0,
+        "rgb_mean_err": 22.0129
+      },
+      "p72": {
+        "mae": 8.5331,
+        "edge_mae": 11.447,
+        "alpha_mae": 5.2793,
+        "alpha_mismatches": 21.2,
+        "extra_colors": 0.0,
+        "rgb_mean_err": 12.993
+      },
+      "p76": {
+        "mae": 2.4394,
+        "edge_mae": 4.7308,
+        "alpha_mae": 1.959,
+        "alpha_mismatches": 7.8667,
+        "extra_colors": 0.0,
+        "rgb_mean_err": 3.5783
+      }
+    },
+    "heavy6": {
+      "n": 6,
+      "v81": {
+        "mae": 10.4055,
+        "edge_mae": 11.9139,
+        "alpha_mae": 4.1504,
+        "alpha_mismatches": 16.6667,
+        "extra_colors": 0.0,
+        "rgb_mean_err": 15.8229
+      },
+      "p72": {
+        "mae": 11.3381,
+        "edge_mae": 13.3148,
+        "alpha_mae": 5.7275,
+        "alpha_mismatches": 23.0,
+        "extra_colors": 0.0,
+        "rgb_mean_err": 16.7429
+      },
+      "p76": {
+        "mae": 10.8022,
+        "edge_mae": 12.9126,
+        "alpha_mae": 4.9805,
+        "alpha_mismatches": 20.0,
+        "extra_colors": 0.0,
+        "rgb_mean_err": 16.1525
+      }
+    },
+    "semi": {
+      "n": 29,
+      "v81": {
+        "mae": 9.9801,
+        "edge_mae": 10.6575,
+        "alpha_mae": 13.7817,
+        "alpha_mismatches": 100.8621,
+        "extra_colors": 0.0,
+        "rgb_mean_err": 18.774
+      },
+      "p72": {
+        "mae": 9.8679,
+        "edge_mae": 10.5305,
+        "alpha_mae": 13.7817,
+        "alpha_mismatches": 100.8621,
+        "extra_colors": 0.0,
+        "rgb_mean_err": 18.2354
+      },
+      "p76": {
+        "mae": 9.8441,
+        "edge_mae": 10.4521,
+        "alpha_mae": 13.7817,
+        "alpha_mismatches": 100.8621,
+        "extra_colors": 126.3793,
+        "rgb_mean_err": 18.1894
+      }
+    },
+    "heavy6_consistency": {
+      "v81": {
+        "alpha_shapes": 6,
+        "alpha_mismatches": 100,
+        "varying_positions": 342,
+        "varying_outside_band": 135,
+        "ref_varying_positions": 220
+      },
+      "p72": {
+        "alpha_shapes": 6,
+        "alpha_mismatches": 138,
+        "varying_positions": 295,
+        "varying_outside_band": 94,
+        "ref_varying_positions": 220
+      },
+      "p76": {
+        "alpha_shapes": 1,
+        "alpha_mismatches": 120,
+        "varying_positions": 195,
+        "varying_outside_band": 6,
+        "ref_varying_positions": 220
+      }
+    },
+    "grid_hit_sample": [
+      "assets/alchemicalwizardry/textures/items/EnergyBattery.png",
+      "assets/backpack/textures/items/backpack_gray_medium.png",
+      "assets/battlegear2/textures/items/shield/shield.diamond.back.png",
+      "assets/biomesoplenty/textures/items/biomeradar/0.png",
+      "assets/biomesoplenty/textures/items/biomeradar/10.png",
+      "assets/biomesoplenty/textures/items/biomeradar/11.png",
+      "assets/biomesoplenty/textures/items/biomeradar/14.png",
+      "assets/biomesoplenty/textures/items/biomeradar/15.png",
+      "assets/biomesoplenty/textures/items/biomeradar/18.png",
+      "assets/biomesoplenty/textures/items/biomeradar/19.png",
+      "assets/biomesoplenty/textures/items/biomeradar/2.png",
+      "assets/biomesoplenty/textures/items/biomeradar/22.png",
+      "assets/biomesoplenty/textures/items/biomeradar/23.png",
+      "assets/biomesoplenty/textures/items/biomeradar/26.png",
+      "assets/biomesoplenty/textures/items/biomeradar/3.png",
+      "assets/biomesoplenty/textures/items/biomeradar/30.png",
+      "assets/biomesoplenty/textures/items/biomeradar/6.png",
+      "assets/biomesoplenty/textures/items/biomeradar/7.png",
+      "assets/minecraft/textures/item/music_disc_5.png",
+      "assets/minecraft/textures/item/music_disc_bounce.png",
+      "assets/minecraft/textures/item/music_disc_lava_chicken.png",
+      "assets/minecraft/textures/item/music_disc_stal.png",
+      "assets/minecraft/textures/item/music_disc_flurry.png",
+      "assets/minecraft/textures/item/music_disc_precipice.png",
+      "assets/minecraft/textures/item/music_disc_relic.png",
+      "assets/botania/textures/items/terrasteelLegs.png",
+      "assets/dreamcraft/textures/items/itemAdsorptionFilterDirty.png",
+      "assets/harvestcraft/textures/items/cucumberseedboxItem.png",
+      "assets/harvestcraft/textures/items/blackberryseedboxItem.png",
+      "assets/harvestcraft/textures/items/blueberryseedboxItem.png"
+    ]
+  },
+  "gt_machine_layers": {
+    "total_static_16x16": 910,
+    "rendered_unique": 798,
+    "reused_dedup": 112,
+    "savings_pct": 12.31,
+    "layer_counts": {
+      "overlay": 403,
+      "glow": 183,
+      "casing": 238,
+      "coil": 38,
+      "chassis": 48
+    }
+  }
+}
