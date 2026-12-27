@@ -11,3 +11,6 @@ e753c043c2ccdd0d361c96caea9300df2a0947eae3fa28611ecd6522f2cb5fff     11.49 MB  w
 e6f78ac26a7dfc33c7c7dd209b2750ab04c83ac72f19cd502e270ee5d9691b78     11.49 MB  weights/v8.1/new-item.pt
 36511b47f98a726a361e68d86c5d224efa408c02c03d1e2084b5e57f61613e0f  weights/v9/new-item-p63-ema768.pt
 575d75f538150ca95a52ca7432086e3f45ef84a5046548ff7295a49f2aa3db9f  weights/v9/new-item-p66-ridge64.pt
+c238211e91ca75db242723f8a5cf343de309c57dea05c6c9f9950125b5de2250  weights/v9/new-item-p7-clean.pt
+18454de99fc55ab330e2448f133a345639a1eee233e2c3a63c55bb61dbb60aae  weights/v9/new-block-p7-clean.pt
+2bff701440e4811c4d94241dfe91357d1994c3b2b58026b6fb7c35d25cbaffdd  weights/v9/new-item-p72-clean.pt

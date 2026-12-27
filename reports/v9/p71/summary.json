@@ -1,0 +1,255 @@
+{
+  "series_count": 22,
+  "series_reused": 114,
+  "grid_gate_hits": 2,
+  "grid_gate_radar_hits": 2,
+  "all": {
+    "n": 515,
+    "nn": {
+      "mae": 8.8556,
+      "edge_mae": 10.905,
+      "alpha_mae": 9.9287,
+      "alpha_mismatches": 42.6563,
+      "extra_colors": 0.0,
+      "rgb_mean_err": 17.2796
+    },
+    "v81": {
+      "mae": 8.821,
+      "edge_mae": 10.9162,
+      "alpha_mae": 9.85,
+      "alpha_mismatches": 42.334,
+      "extra_colors": 0.0,
+      "rgb_mean_err": 15.7
+    },
+    "p7_strict": {
+      "mae": 8.5835,
+      "edge_mae": 10.6638,
+      "alpha_mae": 9.8961,
+      "alpha_mismatches": 42.534,
+      "extra_colors": 0.0,
+      "rgb_mean_err": 15.198
+    },
+    "p71_series": {
+      "mae": 8.6334,
+      "edge_mae": 10.7339,
+      "alpha_mae": 9.9527,
+      "alpha_mismatches": 42.765,
+      "extra_colors": 0.0,
+      "rgb_mean_err": 15.2949
+    },
+    "p71_full": {
+      "mae": 8.5991,
+      "edge_mae": 10.6927,
+      "alpha_mae": 9.9362,
+      "alpha_mismatches": 42.699,
+      "extra_colors": 7.7806,
+      "rgb_mean_err": 15.2411
+    }
+  },
+  "without_radar": {
+    "n": 500,
+    "nn": {
+      "mae": 9.0481,
+      "edge_mae": 11.0903,
+      "alpha_mae": 10.1678,
+      "alpha_mismatches": 43.7,
+      "extra_colors": 0.0,
+      "rgb_mean_err": 17.6907
+    },
+    "v81": {
+      "mae": 8.6609,
+      "edge_mae": 10.7721,
+      "alpha_mae": 9.9194,
+      "alpha_mismatches": 42.696,
+      "extra_colors": 0.0,
+      "rgb_mean_err": 15.5106
+    },
+    "p7_strict": {
+      "mae": 8.558,
+      "edge_mae": 10.6171,
+      "alpha_mae": 10.0301,
+      "alpha_mismatches": 43.156,
+      "extra_colors": 0.0,
+      "rgb_mean_err": 15.2176
+    },
+    "p71_series": {
+      "mae": 8.5755,
+      "edge_mae": 10.6496,
+      "alpha_mae": 10.0645,
+      "alpha_mismatches": 43.298,
+      "extra_colors": 0.0,
+      "rgb_mean_err": 15.2687
+    },
+    "p71_full": {
+      "mae": 8.5735,
+      "edge_mae": 10.6441,
+      "alpha_mae": 10.0645,
+      "alpha_mismatches": 43.298,
+      "extra_colors": 8.014,
+      "rgb_mean_err": 15.265
+    }
+  },
+  "radar": {
+    "n": 15,
+    "nn": {
+      "mae": 2.4394,
+      "edge_mae": 4.7308,
+      "alpha_mae": 1.959,
+      "alpha_mismatches": 7.8667,
+      "extra_colors": 0.0,
+      "rgb_mean_err": 3.5783
+    },
+    "v81": {
+      "mae": 14.1557,
+      "edge_mae": 15.7199,
+      "alpha_mae": 7.5371,
+      "alpha_mismatches": 30.2667,
+      "extra_colors": 0.0,
+      "rgb_mean_err": 22.0129
+    },
+    "p7_strict": {
+      "mae": 9.4324,
+      "edge_mae": 12.2211,
+      "alpha_mae": 5.4287,
+      "alpha_mismatches": 21.8,
+      "extra_colors": 0.0,
+      "rgb_mean_err": 14.5461
+    },
+    "p71_series": {
+      "mae": 10.5619,
+      "edge_mae": 13.543,
+      "alpha_mae": 6.2256,
+      "alpha_mismatches": 25.0,
+      "extra_colors": 0.0,
+      "rgb_mean_err": 16.1698
+    },
+    "p71_full": {
+      "mae": 9.4547,
+      "edge_mae": 12.3137,
+      "alpha_mae": 5.6611,
+      "alpha_mismatches": 22.7333,
+      "extra_colors": 0.0,
+      "rgb_mean_err": 14.4446
+    }
+  },
+  "heavy6": {
+    "n": 6,
+    "nn": {
+      "mae": 17.5599,
+      "edge_mae": 19.2391,
+      "alpha_mae": 9.7119,
+      "alpha_mismatches": 39.0,
+      "extra_colors": 0.0,
+      "rgb_mean_err": 25.2968
+    },
+    "v81": {
+      "mae": 10.4055,
+      "edge_mae": 11.9139,
+      "alpha_mae": 4.1504,
+      "alpha_mismatches": 16.6667,
+      "extra_colors": 0.0,
+      "rgb_mean_err": 15.8229
+    },
+    "p7_strict": {
+      "mae": 11.2191,
+      "edge_mae": 13.0263,
+      "alpha_mae": 5.769,
+      "alpha_mismatches": 23.1667,
+      "extra_colors": 0.0,
+      "rgb_mean_err": 16.5218
+    },
+    "p71_series": {
+      "mae": 10.8475,
+      "edge_mae": 12.86,
+      "alpha_mae": 5.4785,
+      "alpha_mismatches": 22.0,
+      "extra_colors": 0.0,
+      "rgb_mean_err": 16.0172
+    },
+    "p71_full": {
+      "mae": 10.8475,
+      "edge_mae": 12.86,
+      "alpha_mae": 5.4785,
+      "alpha_mismatches": 22.0,
+      "extra_colors": 0.0,
+      "rgb_mean_err": 16.0172
+    }
+  },
+  "semi": {
+    "n": 29,
+    "nn": {
+      "mae": 9.884,
+      "edge_mae": 10.5062,
+      "alpha_mae": 13.7817,
+      "alpha_mismatches": 100.8621,
+      "extra_colors": 0.0,
+      "rgb_mean_err": 18.4628
+    },
+    "v81": {
+      "mae": 9.9801,
+      "edge_mae": 10.6575,
+      "alpha_mae": 13.7817,
+      "alpha_mismatches": 100.8621,
+      "extra_colors": 0.0,
+      "rgb_mean_err": 18.774
+    },
+    "p7_strict": {
+      "mae": 9.8688,
+      "edge_mae": 10.5432,
+      "alpha_mae": 13.7817,
+      "alpha_mismatches": 100.8621,
+      "extra_colors": 0.0,
+      "rgb_mean_err": 18.2635
+    },
+    "p71_series": {
+      "mae": 9.8688,
+      "edge_mae": 10.5432,
+      "alpha_mae": 13.7817,
+      "alpha_mismatches": 100.8621,
+      "extra_colors": 0.0,
+      "rgb_mean_err": 18.2635
+    },
+    "p71_full": {
+      "mae": 9.8327,
+      "edge_mae": 10.4478,
+      "alpha_mae": 13.7817,
+      "alpha_mismatches": 100.8621,
+      "extra_colors": 138.1724,
+      "rgb_mean_err": 18.2011
+    }
+  },
+  "heavy6_consistency": {
+    "v81": {
+      "alpha_shapes": 6,
+      "alpha_mismatches": 100,
+      "varying_positions": 342,
+      "varying_outside_band": 135,
+      "ref_varying_positions": 220
+    },
+    "p7_strict": {
+      "alpha_shapes": 6,
+      "alpha_mismatches": 139,
+      "varying_positions": 309,
+      "varying_outside_band": 106,
+      "ref_varying_positions": 220
+    },
+    "p71_series": {
+      "alpha_shapes": 1,
+      "alpha_mismatches": 132,
+      "varying_positions": 193,
+      "varying_outside_band": 6,
+      "ref_varying_positions": 220
+    },
+    "p71_full": {
+      "alpha_shapes": 1,
+      "alpha_mismatches": 132,
+      "varying_positions": 193,
+      "varying_outside_band": 6,
+      "ref_varying_positions": 220
+    }
+  },
+  "grid_hit_paths": [
+    "assets/biomesoplenty/textures/items/biomeradar/0.png",
+    "assets/biomesoplenty/textures/items/biomeradar/2.png"
+  ]
+}

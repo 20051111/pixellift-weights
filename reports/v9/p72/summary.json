@@ -1,0 +1,370 @@
+{
+  "best_step": 384,
+  "history": [
+    {
+      "step": 64,
+      "elapsed": 9.7,
+      "fam": 9.5223,
+      "mae": 8.5667,
+      "edge": 10.6466,
+      "alpha": 9.8734,
+      "det": 23.5599
+    },
+    {
+      "step": 128,
+      "elapsed": 16.8,
+      "fam": 9.5236,
+      "mae": 8.5669,
+      "edge": 10.6408,
+      "alpha": 9.8748,
+      "det": 23.5722
+    },
+    {
+      "step": 192,
+      "elapsed": 24.5,
+      "fam": 9.5229,
+      "mae": 8.5583,
+      "edge": 10.6321,
+      "alpha": 9.8743,
+      "det": 23.5583
+    },
+    {
+      "step": 256,
+      "elapsed": 31.6,
+      "fam": 9.5173,
+      "mae": 8.5598,
+      "edge": 10.6338,
+      "alpha": 9.8787,
+      "det": 23.5672
+    },
+    {
+      "step": 320,
+      "elapsed": 39.2,
+      "fam": 9.5113,
+      "mae": 8.5524,
+      "edge": 10.6164,
+      "alpha": 9.8652,
+      "det": 23.5228
+    },
+    {
+      "step": 384,
+      "elapsed": 47.0,
+      "fam": 9.5098,
+      "mae": 8.5556,
+      "edge": 10.6089,
+      "alpha": 9.8782,
+      "det": 23.515
+    }
+  ],
+  "series_count": 22,
+  "series_reused": 114,
+  "grid_hits": 15,
+  "grid_radar_hits": 15,
+  "all": {
+    "n": 515,
+    "nn": {
+      "mae": 8.8556,
+      "edge_mae": 10.905,
+      "alpha_mae": 9.9287,
+      "alpha_mismatches": 42.6563,
+      "extra_colors": 0.0,
+      "rgb_mean_err": 17.2796
+    },
+    "v81": {
+      "mae": 8.821,
+      "edge_mae": 10.9162,
+      "alpha_mae": 9.85,
+      "alpha_mismatches": 42.334,
+      "extra_colors": 0.0,
+      "rgb_mean_err": 15.7
+    },
+    "p7": {
+      "mae": 8.5835,
+      "edge_mae": 10.6638,
+      "alpha_mae": 9.8961,
+      "alpha_mismatches": 42.534,
+      "extra_colors": 0.0,
+      "rgb_mean_err": 15.198
+    },
+    "p72": {
+      "mae": 8.5556,
+      "edge_mae": 10.6089,
+      "alpha_mae": 9.8782,
+      "alpha_mismatches": 42.4621,
+      "extra_colors": 0.0,
+      "rgb_mean_err": 15.1881
+    },
+    "p72_full": {
+      "mae": 8.4156,
+      "edge_mae": 10.4649,
+      "alpha_mae": 9.8264,
+      "alpha_mismatches": 42.2544,
+      "extra_colors": 7.6796,
+      "rgb_mean_err": 15.0065
+    }
+  },
+  "without_radar": {
+    "n": 500,
+    "nn": {
+      "mae": 9.0481,
+      "edge_mae": 11.0903,
+      "alpha_mae": 10.1678,
+      "alpha_mismatches": 43.7,
+      "extra_colors": 0.0,
+      "rgb_mean_err": 17.6907
+    },
+    "v81": {
+      "mae": 8.6609,
+      "edge_mae": 10.7721,
+      "alpha_mae": 9.9194,
+      "alpha_mismatches": 42.696,
+      "extra_colors": 0.0,
+      "rgb_mean_err": 15.5106
+    },
+    "p7": {
+      "mae": 8.558,
+      "edge_mae": 10.6171,
+      "alpha_mae": 10.0301,
+      "alpha_mismatches": 43.156,
+      "extra_colors": 0.0,
+      "rgb_mean_err": 15.2176
+    },
+    "p72": {
+      "mae": 8.5562,
+      "edge_mae": 10.5838,
+      "alpha_mae": 10.0162,
+      "alpha_mismatches": 43.1,
+      "extra_colors": 0.0,
+      "rgb_mean_err": 15.2539
+    },
+    "p72_full": {
+      "mae": 8.5949,
+      "edge_mae": 10.6369,
+      "alpha_mae": 10.0624,
+      "alpha_mismatches": 43.286,
+      "extra_colors": 7.91,
+      "rgb_mean_err": 15.3493
+    }
+  },
+  "radar": {
+    "n": 15,
+    "nn": {
+      "mae": 2.4394,
+      "edge_mae": 4.7308,
+      "alpha_mae": 1.959,
+      "alpha_mismatches": 7.8667,
+      "extra_colors": 0.0,
+      "rgb_mean_err": 3.5783
+    },
+    "v81": {
+      "mae": 14.1557,
+      "edge_mae": 15.7199,
+      "alpha_mae": 7.5371,
+      "alpha_mismatches": 30.2667,
+      "extra_colors": 0.0,
+      "rgb_mean_err": 22.0129
+    },
+    "p7": {
+      "mae": 9.4324,
+      "edge_mae": 12.2211,
+      "alpha_mae": 5.4287,
+      "alpha_mismatches": 21.8,
+      "extra_colors": 0.0,
+      "rgb_mean_err": 14.5461
+    },
+    "p72": {
+      "mae": 8.5331,
+      "edge_mae": 11.447,
+      "alpha_mae": 5.2793,
+      "alpha_mismatches": 21.2,
+      "extra_colors": 0.0,
+      "rgb_mean_err": 12.993
+    },
+    "p72_full": {
+      "mae": 2.4394,
+      "edge_mae": 4.7308,
+      "alpha_mae": 1.959,
+      "alpha_mismatches": 7.8667,
+      "extra_colors": 0.0,
+      "rgb_mean_err": 3.5783
+    }
+  },
+  "heavy6": {
+    "n": 6,
+    "nn": {
+      "mae": 17.5599,
+      "edge_mae": 19.2391,
+      "alpha_mae": 9.7119,
+      "alpha_mismatches": 39.0,
+      "extra_colors": 0.0,
+      "rgb_mean_err": 25.2968
+    },
+    "v81": {
+      "mae": 10.4055,
+      "edge_mae": 11.9139,
+      "alpha_mae": 4.1504,
+      "alpha_mismatches": 16.6667,
+      "extra_colors": 0.0,
+      "rgb_mean_err": 15.8229
+    },
+    "p7": {
+      "mae": 11.2191,
+      "edge_mae": 13.0263,
+      "alpha_mae": 5.769,
+      "alpha_mismatches": 23.1667,
+      "extra_colors": 0.0,
+      "rgb_mean_err": 16.5218
+    },
+    "p72": {
+      "mae": 11.3381,
+      "edge_mae": 13.3148,
+      "alpha_mae": 5.7275,
+      "alpha_mismatches": 23.0,
+      "extra_colors": 0.0,
+      "rgb_mean_err": 16.7429
+    },
+    "p72_full": {
+      "mae": 10.8022,
+      "edge_mae": 12.9126,
+      "alpha_mae": 4.9805,
+      "alpha_mismatches": 20.0,
+      "extra_colors": 0.0,
+      "rgb_mean_err": 16.1525
+    }
+  },
+  "semi": {
+    "n": 29,
+    "nn": {
+      "mae": 9.884,
+      "edge_mae": 10.5062,
+      "alpha_mae": 13.7817,
+      "alpha_mismatches": 100.8621,
+      "extra_colors": 0.0,
+      "rgb_mean_err": 18.4628
+    },
+    "v81": {
+      "mae": 9.9801,
+      "edge_mae": 10.6575,
+      "alpha_mae": 13.7817,
+      "alpha_mismatches": 100.8621,
+      "extra_colors": 0.0,
+      "rgb_mean_err": 18.774
+    },
+    "p7": {
+      "mae": 9.8688,
+      "edge_mae": 10.5432,
+      "alpha_mae": 13.7817,
+      "alpha_mismatches": 100.8621,
+      "extra_colors": 0.0,
+      "rgb_mean_err": 18.2635
+    },
+    "p72": {
+      "mae": 9.8679,
+      "edge_mae": 10.5305,
+      "alpha_mae": 13.7817,
+      "alpha_mismatches": 100.8621,
+      "extra_colors": 0.0,
+      "rgb_mean_err": 18.2354
+    },
+    "p72_full": {
+      "mae": 9.8321,
+      "edge_mae": 10.4415,
+      "alpha_mae": 13.7817,
+      "alpha_mismatches": 100.8621,
+      "extra_colors": 136.3793,
+      "rgb_mean_err": 18.1643
+    }
+  },
+  "heavy6_consistency": {
+    "v81": {
+      "alpha_shapes": 6,
+      "alpha_mismatches": 100,
+      "varying_positions": 342,
+      "varying_outside_band": 135,
+      "ref_varying_positions": 220
+    },
+    "p7": {
+      "alpha_shapes": 6,
+      "alpha_mismatches": 139,
+      "varying_positions": 309,
+      "varying_outside_band": 106,
+      "ref_varying_positions": 220
+    },
+    "p72": {
+      "alpha_shapes": 6,
+      "alpha_mismatches": 138,
+      "varying_positions": 295,
+      "varying_outside_band": 94,
+      "ref_varying_positions": 220
+    },
+    "p72_full": {
+      "alpha_shapes": 1,
+      "alpha_mismatches": 120,
+      "varying_positions": 195,
+      "varying_outside_band": 6,
+      "ref_varying_positions": 220
+    }
+  },
+  "grid_hit_details": [
+    {
+      "path": "assets/biomesoplenty/textures/items/biomeradar/10.png",
+      "reason": "series_vote"
+    },
+    {
+      "path": "assets/biomesoplenty/textures/items/biomeradar/0.png",
+      "reason": "individual"
+    },
+    {
+      "path": "assets/biomesoplenty/textures/items/biomeradar/11.png",
+      "reason": "series_vote"
+    },
+    {
+      "path": "assets/biomesoplenty/textures/items/biomeradar/14.png",
+      "reason": "series_vote"
+    },
+    {
+      "path": "assets/biomesoplenty/textures/items/biomeradar/15.png",
+      "reason": "series_vote"
+    },
+    {
+      "path": "assets/biomesoplenty/textures/items/biomeradar/18.png",
+      "reason": "series_vote"
+    },
+    {
+      "path": "assets/biomesoplenty/textures/items/biomeradar/19.png",
+      "reason": "series_vote"
+    },
+    {
+      "path": "assets/biomesoplenty/textures/items/biomeradar/2.png",
+      "reason": "individual"
+    },
+    {
+      "path": "assets/biomesoplenty/textures/items/biomeradar/22.png",
+      "reason": "series_vote"
+    },
+    {
+      "path": "assets/biomesoplenty/textures/items/biomeradar/23.png",
+      "reason": "individual"
+    },
+    {
+      "path": "assets/biomesoplenty/textures/items/biomeradar/26.png",
+      "reason": "series_vote"
+    },
+    {
+      "path": "assets/biomesoplenty/textures/items/biomeradar/3.png",
+      "reason": "series_vote"
+    },
+    {
+      "path": "assets/biomesoplenty/textures/items/biomeradar/30.png",
+      "reason": "series_vote"
+    },
+    {
+      "path": "assets/biomesoplenty/textures/items/biomeradar/6.png",
+      "reason": "series_vote"
+    },
+    {
+      "path": "assets/biomesoplenty/textures/items/biomeradar/7.png",
+      "reason": "series_vote"
+    }
+  ]
+}

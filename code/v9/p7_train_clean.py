@@ -126,8 +126,12 @@ def evaluate_clean(net, data, route: str, wrap: bool, blend: float, device):
 
 
 def load_route_data(pairs_path: pathlib.Path, route: str):
-    """Load strictly isolated, verified P2 train & validation batches for one route."""
-    ms = cd.load_clean_manifests(verify_decisions=True)
+    """Load strictly isolated, verified P2 train & validation batches for one route.
+
+    Uses `p4_data.manifests()` so `export8.policy(path) == "model"` (bypassing UI,
+    font, symbol, and aux textures) matches `p4_data.prepare` identically.
+    """
+    ms = p4_data.manifests()
     with ZipFile(pairs_path) as z:
         train = p4_data.batches(z, ms["train"], route)
         val = p4_data.batches(z, ms["validation"], route)
