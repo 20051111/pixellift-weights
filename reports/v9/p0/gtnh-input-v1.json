@@ -1,0 +1,449 @@
+{
+  "bad_png": {},
+  "bytes": 161341940,
+  "counts": {
+    "16x16": 39239,
+    "animation_key": 2929,
+    "decoded": 51929,
+    "visible_16x16_block": 20041,
+    "visible_16x16_item": 17813,
+    "visible_16x16_no_animation_key": 39033,
+    "visible_16x16_other": 1179
+  },
+  "crc_ok": true,
+  "input_jars": 258,
+  "invalid_metadata": [
+    "assets/avaritia/textures/blocks/block_crystal_matrix.png",
+    "assets/avaritia/textures/blocks/block_infinity.png",
+    "assets/avaritia/textures/blocks/dire_crafting_side.png",
+    "assets/avaritia/textures/items/infinity_armor_1.png",
+    "assets/avaritia/textures/items/infinity_armor_1_mask.png",
+    "assets/avaritia/textures/items/infinity_armor_2.png",
+    "assets/avaritia/textures/items/infinity_armor_2_mask.png",
+    "assets/avaritia/textures/items/infinity_bow_pulling_0.png",
+    "assets/avaritia/textures/items/infinity_bow_pulling_1.png",
+    "assets/avaritia/textures/items/infinity_bow_pulling_2.png",
+    "assets/avaritia/textures/items/infinity_bow_pulling_mask_0.png",
+    "assets/avaritia/textures/items/infinity_bow_pulling_mask_1.png",
+    "assets/avaritia/textures/items/infinity_bow_pulling_mask_2.png",
+    "assets/avaritia/textures/items/infinity_bow_standby.png",
+    "assets/avaritia/textures/items/infinity_bow_standby_mask.png",
+    "assets/avaritia/textures/items/infinity_hammer.png",
+    "assets/avaritia/textures/items/infinity_pickaxe.png",
+    "assets/avaritia/textures/items/infinity_shovel.png",
+    "assets/avaritia/textures/items/infinity_sword.png",
+    "assets/avaritia/textures/items/infinity_sword_mask.png",
+    "assets/avaritia/textures/items/meatballs.png",
+    "assets/avaritia/textures/items/resource_infinity_catalyst.png",
+    "assets/avaritia/textures/items/resource_infinity_ingot.png",
+    "assets/avaritiaddons/textures/blocks/extremeAutoCrafterBottom.png",
+    "assets/avaritiaddons/textures/blocks/extremeAutoCrafterSide.png",
+    "assets/chisel/textures/blocks/animations/strobe.png",
+    "assets/chisel/textures/blocks/arcane/arcaneCrackAnim-v9.png",
+    "assets/chisel/textures/blocks/arcane/conduitGlowAnim-ctm.png",
+    "assets/chisel/textures/blocks/arcane/conduitGlowAnim.png",
+    "assets/chisel/textures/blocks/arcane/moonGlowAnim.png",
+    "assets/chisel/textures/blocks/arcane/oldFiles/conduitAnim.png",
+    "assets/chisel/textures/blocks/futura/WIP/screenCyanWIP-ctm.png",
+    "assets/chisel/textures/blocks/futura/WIP/screenMetallicWIP-ctm.png",
+    "assets/chisel/textures/blocks/technical/fanFast-side.png",
+    "assets/chisel/textures/blocks/technical/fanFastTransparent-side.png",
+    "assets/chisel/textures/blocks/technical/fanMalfunction-side.png",
+    "assets/chisel/textures/blocks/technical/malfunctionFan-side.png",
+    "assets/chisel/textures/blocks/technical/new/OldeTimeyServerAnim.png",
+    "assets/chisel/textures/blocks/technical/new/TapeDrive.png",
+    "assets/chisel/textures/blocks/technical/spinningStuffAnim-ctm.png",
+    "assets/chisel/textures/blocks/technical/spinningStuffAnim.png",
+    "assets/chisel/textures/blocks/voidstone/animated/pillar-top.png",
+    "assets/chisel/textures/blocks/voidstone/animated/void.png",
+    "assets/enderio/textures/blocks/alloySmelterFrontOn.png",
+    "assets/enderio/textures/blocks/endSteelBlock.png",
+    "assets/enderio/textures/blocks/painterFrontOn.png",
+    "assets/enderio/textures/items/endSteel.png",
+    "assets/enderio/textures/items/endSteelGrindingBall.png",
+    "assets/enderio/textures/items/endSteelNugget.png",
+    "assets/enderio/textures/items/endSteel_axe.png",
+    "assets/enderio/textures/items/endSteel_pickaxe.png",
+    "assets/enderio/textures/items/endSteel_sword.png",
+    "assets/taintedmagic/textures/items/ItemFocusTaintedBlast.png",
+    "assets/taintedmagic/textures/items/ItemMaterial7.png",
+    "assets/taintedmagic/textures/items/ItemVoidsentBlood.png",
+    "assets/witchinggadgets/textures/items/bagOverlay_ender.png",
+    "assets/witchinggadgets/textures/items/bagOverlay_hungry.png",
+    "assets/witchinggadgets/textures/items/bauble_primordialRing_gem0.png",
+    "assets/witchinggadgets/textures/items/bauble_primordialRing_gem1.png",
+    "assets/witchinggadgets/textures/items/bauble_primordialRing_gem2.png",
+    "assets/witchinggadgets/textures/items/elitearmoranimation.png",
+    "assets/witchinggadgets/textures/items/mat_developedPhoto.png",
+    "assets/witchinggadgets/textures/items/mat_developedPhoto_overlay.png",
+    "assets/witchinggadgets/textures/items/mat_photoPlate.png",
+    "assets/witchinggadgets/textures/items/mat_photoPlate_overlay.png"
+  ],
+  "metadata": 3146,
+  "orphan_metadata": [],
+  "png": 51929,
+  "release": "gtnh-input-v1",
+  "sha256": "d0a1b489da2c8736d4dd7707fbf3dcb5ca0780cfc6bbe1340ed46b6f8c22bddd",
+  "source_duplicate_records": 43,
+  "source_errors": [
+    [
+      "Draconic-Evolution-1.5.38-GTNH.jar",
+      "assets/draconicevolution/textures/models/Earth.png",
+      "Error: PNG 文件头错误"
+    ],
+    [
+      "adventurebackpack-1.4.30-GTNH.jar",
+      "assets/adventurebackpack/textures/backpack/ModdedNetwork.png",
+      "Error: PNG 文件头错误"
+    ],
+    [
+      "adventurebackpack-1.4.30-GTNH.jar",
+      "assets/adventurebackpack/textures/backpack/USA.png",
+      "Error: PNG 文件头错误"
+    ],
+    [
+      "gregtech-5.09.54.279.jar",
+      "assets/tectech/models/StarLayer0.png",
+      "Error: PNG 文件头错误"
+    ],
+    [
+      "gregtech-5.09.54.279.jar",
+      "assets/tectech/models/StarLayer2.png",
+      "Error: PNG 文件头错误"
+    ],
+    [
+      "gregtech-5.09.54.279.jar",
+      "assets/tectech/models/spaceLayer.png",
+      "Error: PNG 文件头错误"
+    ],
+    [
+      "thaumicboots-1.5.13.jar",
+      "assets/thaumicboots/textures/logo.png",
+      "Error: PNG 文件头错误"
+    ],
+    [
+      "thaumicinsurgence-0.4.1.jar",
+      "assets/thaumicinsurgence/textures/logo.png",
+      "Error: PNG 文件头错误"
+    ]
+  ],
+  "unique_visible_16x16_rgba": 34386,
+  "v7_block_dependencies": {
+    "gt5-block/scratch/best.pt": {
+      "in_manifest": false,
+      "mode": "ink",
+      "sha256": "6da3d6af500d1772a8bcfff8a7ce8eb2f2b5adf73c8ec1bbd4f5bad2644d20cf"
+    },
+    "gt5-block/transfer/best.pt": {
+      "in_manifest": false,
+      "mode": "snap",
+      "sha256": "3d5fe95f0f4768fded5f7125ef7532bab23479b1b866e4405f67d40f484bfcd1"
+    },
+    "new-block/scratch/best.pt": {
+      "in_manifest": false,
+      "mode": "ink_move",
+      "sha256": "c332a2b98a339a35080e9eb14525135c1386de7679f8346145170dab50c1f0dc"
+    },
+    "new-block/transfer/best.pt": {
+      "in_manifest": false,
+      "mode": "snap_move",
+      "sha256": "ef720365b029156d4232161f021a079fd53eaf454a8cf4abf7acbce5761eb312"
+    }
+  },
+  "v81_path_examples": [
+    {
+      "exact": false,
+      "example": "assets/tectech/textures/block/iconsets/HINT_ERROR.png",
+      "possible_paths": [
+        "assets/tectech/textures/blocks/iconsets/HINT_ERROR.png"
+      ]
+    },
+    {
+      "exact": false,
+      "example": "assets/gregtech/textures/block/iconsets/BLOCK_YELLOWGARNET.png",
+      "possible_paths": [
+        "assets/gregtech/textures/blocks/iconsets/BLOCK_YELLOWGARNET.png"
+      ]
+    },
+    {
+      "exact": false,
+      "example": "assets/gregtech/textures/block/iconsets/DRONE_CENTRE_INACTIVE.png",
+      "possible_paths": [
+        "assets/gregtech/textures/blocks/iconsets/DRONE_CENTRE_INACTIVE.png"
+      ]
+    },
+    {
+      "exact": false,
+      "example": "assets/gregtech/textures/block/iconsets/INSULATION_TINY.png",
+      "possible_paths": [
+        "assets/gregtech/textures/blocks/iconsets/INSULATION_TINY.png"
+      ]
+    },
+    {
+      "exact": false,
+      "example": "assets/gregtech/textures/block/iconsets/INSULATION_MEDIUM_PLUS.png",
+      "possible_paths": [
+        "assets/gregtech/textures/blocks/iconsets/INSULATION_MEDIUM_PLUS.png"
+      ]
+    },
+    {
+      "exact": false,
+      "example": "assets/gregtech/textures/block/iconsets/MACHINE_CASING_GEARBOX_BRONZE.png",
+      "possible_paths": [
+        "assets/gregtech/textures/blocks/iconsets/MACHINE_CASING_GEARBOX_BRONZE.png"
+      ]
+    },
+    {
+      "exact": false,
+      "example": "assets/gregtech/textures/block/iconsets/BEC_CASING.png",
+      "possible_paths": [
+        "assets/gregtech/textures/blocks/iconsets/BEC_CASING.png"
+      ]
+    },
+    {
+      "exact": false,
+      "example": "assets/gregtech/textures/block/iconsets/BLOCK_BLAZE.png",
+      "possible_paths": [
+        "assets/gregtech/textures/blocks/iconsets/BLOCK_BLAZE.png"
+      ]
+    },
+    {
+      "exact": false,
+      "example": "assets/gregtech/textures/block/iconsets/EXOFOUNDRY_GLASS.png",
+      "possible_paths": [
+        "assets/gregtech/textures/blocks/iconsets/EXOFOUNDRY_GLASS.png"
+      ]
+    },
+    {
+      "exact": false,
+      "example": "assets/gregtech/textures/block/iconsets/BLOCK_SOLDERINGALLOY.png",
+      "possible_paths": [
+        "assets/gregtech/textures/blocks/iconsets/BLOCK_SOLDERINGALLOY.png"
+      ]
+    },
+    {
+      "exact": false,
+      "example": "assets/gregtech/textures/item/materialicons/CUSTOM/electrotine/dustImpure_OVERLAY.png",
+      "possible_paths": [
+        "assets/gregtech/textures/items/materialicons/CUSTOM/electrotine/dustImpure_OVERLAY.png"
+      ]
+    },
+    {
+      "exact": false,
+      "example": "assets/gregtech/textures/item/gt.metaitem.01/100.png",
+      "possible_paths": [
+        "assets/gregtech/textures/items/gt.metaitem.01/100.png"
+      ]
+    },
+    {
+      "exact": false,
+      "example": "assets/gregtech/textures/item/gt.metaitem.01/620.png",
+      "possible_paths": [
+        "assets/gregtech/textures/items/gt.metaitem.01/620.png"
+      ]
+    },
+    {
+      "exact": false,
+      "example": "assets/gregtech/textures/item/materialicons/CUSTOM/awakeneddraconium/toolWrench_OVERLAY.png",
+      "possible_paths": [
+        "assets/gregtech/textures/items/materialicons/CUSTOM/awakeneddraconium/toolWrench_OVERLAY.png"
+      ]
+    },
+    {
+      "exact": false,
+      "example": "assets/gregtech/textures/item/materialicons/CUSTOM/bedrockium/toolHeadAngleGrinder.png",
+      "possible_paths": [
+        "assets/gregtech/textures/items/materialicons/CUSTOM/bedrockium/toolHeadAngleGrinder.png"
+      ]
+    },
+    {
+      "exact": false,
+      "example": "assets/gregtech/textures/item/materialicons/CUSTOM/ichorium/toolHeadAngleGrinder_OVERLAY.png",
+      "possible_paths": [
+        "assets/gregtech/textures/items/materialicons/CUSTOM/ichorium/toolHeadAngleGrinder_OVERLAY.png"
+      ]
+    },
+    {
+      "exact": false,
+      "example": "assets/goodgenerator/textures/item/microHeater.png",
+      "possible_paths": [
+        "assets/goodgenerator/textures/items/microHeater.png"
+      ]
+    },
+    {
+      "exact": false,
+      "example": "assets/gregtech/textures/item/gt.360k_Space_Coolantcell.png",
+      "possible_paths": [
+        "assets/gregtech/textures/items/gt.360k_Space_Coolantcell.png"
+      ]
+    },
+    {
+      "exact": false,
+      "example": "assets/gregtech/textures/item/gt.metaitem.02/124.png",
+      "possible_paths": [
+        "assets/gregtech/textures/items/gt.metaitem.02/124.png"
+      ]
+    },
+    {
+      "exact": false,
+      "example": "assets/gregtech/textures/item/gt.depletedRodHighDensityPlutonium.png",
+      "possible_paths": [
+        "assets/gregtech/textures/items/gt.depletedRodHighDensityPlutonium.png"
+      ]
+    },
+    {
+      "exact": false,
+      "example": "assets/chisel/textures/block/marbleslab/marble-arranged-bricks-side.png",
+      "possible_paths": [
+        "assets/chisel/textures/blocks/marbleslab/marble-arranged-bricks-side.png"
+      ]
+    },
+    {
+      "exact": false,
+      "example": "assets/botania/textures/block/flower5Tall1.png",
+      "possible_paths": [
+        "assets/botania/textures/blocks/flower5Tall1.png"
+      ]
+    },
+    {
+      "exact": false,
+      "example": "assets/botany/textures/block/ceramic/splitbarredtsection4.1.png",
+      "possible_paths": [
+        "assets/botany/textures/blocks/ceramic/splitbarredtsection4.1.png"
+      ]
+    },
+    {
+      "exact": false,
+      "example": "assets/chisel/textures/block/glass/terrain-glass-thickgrid.png",
+      "possible_paths": [
+        "assets/chisel/textures/blocks/glass/terrain-glass-thickgrid.png"
+      ]
+    },
+    {
+      "exact": false,
+      "example": "assets/chisel/textures/block/ice/a1-stoneslab-ice-side.png",
+      "possible_paths": [
+        "assets/chisel/textures/blocks/ice/a1-stoneslab-ice-side.png"
+      ]
+    },
+    {
+      "exact": false,
+      "example": "assets/chisel/textures/block/sandstone-scribbles/scribbles-8-side.png",
+      "possible_paths": [
+        "assets/chisel/textures/blocks/sandstone-scribbles/scribbles-8-side.png"
+      ]
+    },
+    {
+      "exact": false,
+      "example": "assets/appliedenergistics2/textures/block/BlockMolecularAssembler.png",
+      "possible_paths": [
+        "assets/appliedenergistics2/textures/blocks/BlockMolecularAssembler.png"
+      ]
+    },
+    {
+      "exact": false,
+      "example": "assets/appliedenergistics2/textures/block/controller/BlockController_LightGray.png",
+      "possible_paths": [
+        "assets/appliedenergistics2/textures/blocks/controller/BlockController_LightGray.png"
+      ]
+    },
+    {
+      "exact": false,
+      "example": "assets/extratrees/textures/block/patterns/barredend.1.png",
+      "possible_paths": [
+        "assets/extratrees/textures/blocks/patterns/barredend.1.png"
+      ]
+    },
+    {
+      "exact": false,
+      "example": "assets/appliedenergistics2/textures/block/controller/BlockController_Red.png",
+      "possible_paths": [
+        "assets/appliedenergistics2/textures/blocks/controller/BlockController_Red.png"
+      ]
+    },
+    {
+      "exact": false,
+      "example": "assets/dreamcraft/textures/item/coins/background/big2.png",
+      "possible_paths": [
+        "assets/dreamcraft/textures/items/coins/background/big2.png"
+      ]
+    },
+    {
+      "exact": false,
+      "example": "assets/tinker/textures/item/longsword/cactus_longsword_accessory.png",
+      "possible_paths": [
+        "assets/tinker/textures/items/longsword/cactus_longsword_accessory.png"
+      ]
+    },
+    {
+      "exact": false,
+      "example": "assets/tinker/textures/item/parts/ardite_hammer_head.png",
+      "possible_paths": [
+        "assets/tinker/textures/items/parts/ardite_hammer_head.png"
+      ]
+    },
+    {
+      "exact": false,
+      "example": "assets/forestry/textures/item/apiaristChest.png",
+      "possible_paths": [
+        "assets/forestry/textures/items/apiaristChest.png"
+      ]
+    },
+    {
+      "exact": false,
+      "example": "assets/forestry/textures/item/triggers/lowSoil.png",
+      "possible_paths": [
+        "assets/forestry/textures/items/triggers/lowSoil.png"
+      ]
+    },
+    {
+      "exact": false,
+      "example": "assets/dreamcraft/textures/item/itemIrradiantReinforcedAluminiumPlate.png",
+      "possible_paths": [
+        "assets/dreamcraft/textures/items/itemIrradiantReinforcedAluminiumPlate.png"
+      ]
+    },
+    {
+      "exact": false,
+      "example": "assets/tinker/textures/item/broadsword/wood_sword_accessory.png",
+      "possible_paths": [
+        "assets/tinker/textures/items/broadsword/wood_sword_accessory.png"
+      ]
+    },
+    {
+      "exact": false,
+      "example": "assets/tinker/textures/item/dagger/thaumium_dagger_blade_broken.png",
+      "possible_paths": [
+        "assets/tinker/textures/items/dagger/thaumium_dagger_blade_broken.png"
+      ]
+    },
+    {
+      "exact": false,
+      "example": "assets/tinker/textures/item/parts/obsidian_medium_guard.png",
+      "possible_paths": [
+        "assets/tinker/textures/items/parts/obsidian_medium_guard.png"
+      ]
+    },
+    {
+      "exact": false,
+      "example": "assets/tinker/textures/item/excavator/thaumium_excavator_head.png",
+      "possible_paths": [
+        "assets/tinker/textures/items/excavator/thaumium_excavator_head.png"
+      ]
+    }
+  ],
+  "weights": {
+    "weights/v2/replica_best.pt": "08eb40f1db3e94caaaf2e6005d6c74db002025fdc44cbb12c230122fe50be31c",
+    "weights/v2/w80_nearest_detail_best.pt": "6f2e35b54d67e81af6f5e318a39286400e943db9a757a07df3227f3c40ea9dc1",
+    "weights/v3/gtnh.pt": "fec0407e2a76adce6cf1e24b3f648064b8df0b9a332d995e791fb3af84430ba5",
+    "weights/v3/java.pt": "bf293cd43c883304feee7199cbc0dafcdf574dda27396cb857d6b8894a270cee",
+    "weights/v4/gtnh.pt": "966c5091038a042ddc59b521e2044d7864185d0beb562864c5d67a7c131cbca1",
+    "weights/v4/java.pt": "4324f33bfd61de50c90d53e1b436c01c9fae203cd01319d4872b303abbcae2f8",
+    "weights/v6/routes.pt": "e568ec41b8d95a199702081681c25bd8b59ed5ec4de84058649ba57b5f698d1d",
+    "weights/v8.1/gt5-block.pt": "01287548e83c5a7957313427d6b0363a2400285ee2d4ee89d636ae4c1fd3a33e",
+    "weights/v8.1/gt5-item.pt": "b1f4400d2a51a0a42e6cfec2f1a47c267de7011fda9fb3292538abca067fb6c5",
+    "weights/v8.1/new-block.pt": "e753c043c2ccdd0d361c96caea9300df2a0947eae3fa28611ecd6522f2cb5fff",
+    "weights/v8.1/new-item.pt": "e6f78ac26a7dfc33c7c7dd209b2750ab04c83ac72f19cd502e270ee5d9691b78"
+  },
+  "zip_entries": 55077
+}
