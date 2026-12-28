@@ -1,0 +1,215 @@
+{
+  "test1_blind_p72_only_templates": {
+    "v81_single": {
+      "n": 546,
+      "mae": 9.9544,
+      "edge": 11.4234,
+      "rgb": 18.0303,
+      "fam": 9.8974,
+      "wins": 260,
+      "losses": 270
+    },
+    "p72_single": {
+      "n": 546,
+      "mae": 9.8254,
+      "edge": 11.2341,
+      "rgb": 17.952,
+      "fam": 9.76,
+      "wins": 0,
+      "losses": 0
+    },
+    "nearest_2x": {
+      "n": 546,
+      "mae": 10.4262,
+      "edge": 11.8614,
+      "rgb": 21.6274,
+      "fam": 10.2124,
+      "wins": 156,
+      "losses": 382
+    },
+    "p72_A_idx_K1": {
+      "n": 546,
+      "mae": 9.8563,
+      "edge": 11.2681,
+      "rgb": 17.995,
+      "fam": 9.7718,
+      "wins": 16,
+      "losses": 39,
+      "series": 21,
+      "reused": 37
+    },
+    "p72_A_prob_K6": {
+      "n": 546,
+      "mae": 9.8279,
+      "edge": 11.237,
+      "rgb": 17.9379,
+      "fam": 9.7546,
+      "wins": 22,
+      "losses": 33,
+      "series": 21,
+      "reused": 37
+    },
+    "p72_AB_idx_K1": {
+      "n": 546,
+      "mae": 9.8785,
+      "edge": 11.2703,
+      "rgb": 18.0095,
+      "fam": 9.7842,
+      "wins": 8,
+      "losses": 27,
+      "series": 15,
+      "reused": 24
+    },
+    "p72_AB_prob_K6": {
+      "n": 546,
+      "mae": 9.8641,
+      "edge": 11.2545,
+      "rgb": 17.9436,
+      "fam": 9.7672,
+      "wins": 10,
+      "losses": 26,
+      "series": 15,
+      "reused": 24
+    }
+  },
+  "test2_blind_gt5_item_p711": {
+    "all_v81": {
+      "n": 61,
+      "mae": 11.561,
+      "edge": 10.4069,
+      "rgb": 12.2298,
+      "fam": 9.6734
+    },
+    "all_p711": {
+      "n": 61,
+      "mae": 11.6964,
+      "edge": 10.6392,
+      "rgb": 12.5571,
+      "fam": 9.6882,
+      "wins": 23,
+      "losses": 38
+    },
+    "all_routed_gray_p711": {
+      "n": 61,
+      "mae": 11.6411,
+      "edge": 10.497,
+      "rgb": 12.3154,
+      "fam": 9.7815,
+      "wins": 10,
+      "losses": 13
+    },
+    "gray_v81": {
+      "n": 23,
+      "mae": 10.4008,
+      "edge": 10.5973,
+      "rgb": 15.6939,
+      "fam": 9.2998
+    },
+    "gray_p711": {
+      "n": 23,
+      "mae": 10.613,
+      "edge": 10.8362,
+      "rgb": 15.9212,
+      "fam": 9.492,
+      "wins": 10,
+      "losses": 13
+    },
+    "color_v81": {
+      "n": 38,
+      "mae": 12.2633,
+      "edge": 10.2916,
+      "rgb": 10.133,
+      "fam": 10.432
+    },
+    "color_p711": {
+      "n": 38,
+      "mae": 12.3522,
+      "edge": 10.52,
+      "rgb": 10.5209,
+      "fam": 10.2388,
+      "wins": 13,
+      "losses": 25
+    }
+  },
+  "test3_blind_blocks": {
+    "new_block_v81": {
+      "n": 521,
+      "mae": 7.9043,
+      "edge": 7.2604,
+      "rgb": 12.8247,
+      "fam": 7.3835,
+      "seam_diff": 4.019
+    },
+    "new_block_p7_clean": {
+      "n": 521,
+      "mae": 7.8542,
+      "edge": 7.2098,
+      "rgb": 12.7305,
+      "fam": 7.3368,
+      "wins": 259,
+      "losses": 161,
+      "seam_diff": 3.9909
+    },
+    "gt5_block_v81": {
+      "n": 20,
+      "mae": 8.6083,
+      "edge": 6.5667,
+      "rgb": 15.7265,
+      "fam": 11.0203,
+      "seam_diff": 2.9465
+    }
+  },
+  "test4_lock_5fold_oof_selector": {
+    "train_n": 4421,
+    "nn_better_frac": 0.1853,
+    "cv_base_mae": 7.9067,
+    "cv_best_thr": 0.65,
+    "cv_best_mae": 7.9067,
+    "cv_delta": -0.0,
+    "val_eval": {
+      "n": 515,
+      "nn_selected": 0,
+      "mae_p72": 8.5556,
+      "mae_sel": 8.5556,
+      "delta": 0.0,
+      "wins": 0,
+      "losses": 0
+    },
+    "blind_test_v2_eval": {
+      "n": 546,
+      "nn_selected": 0,
+      "mae_p72": 9.8254,
+      "mae_sel": 9.8254,
+      "delta": 0.0,
+      "wins": 0,
+      "losses": 0
+    }
+  },
+  "test5_gt_machines_coverage": {
+    "gt_machines_total": 1030,
+    "gt_machines_by_split": {
+      "excluded": 601,
+      "separate": 25,
+      "train": 43,
+      "review": 287,
+      "p0_holdout": 42,
+      "test": 9,
+      "duplicate": 15,
+      "validation": 8
+    },
+    "gt_machines_by_role": {
+      "": 631,
+      "basic_overlay:front:surface": 64,
+      "casing": 64,
+      "other_overlay:front:surface": 53,
+      "other_overlay:front:glow": 35,
+      "basic_overlay:side:surface": 31,
+      "basic_overlay:top:surface": 25,
+      "tier_face:bottom": 15,
+      "tier_face:side": 15,
+      "tier_face:top": 15,
+      "basic_overlay:front:glow": 13,
+      "other_machine": 13
+    }
+  }
+}
