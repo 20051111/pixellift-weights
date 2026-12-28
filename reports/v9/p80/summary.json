@@ -1,0 +1,80 @@
+{
+  "bytes": 591431967,
+  "changed_pixels_by_path_count": {
+    "gt5-block": 1912,
+    "gt5-item": 1220,
+    "new-block": 17450,
+    "new-item": 12896
+  },
+  "checks": {
+    "animations_carried": 5771,
+    "decoded": 67323,
+    "doubled": 65028,
+    "mask32_fabrication": 90,
+    "mask32_integration": 120,
+    "multi_channel_nn": 126,
+    "non_png_protected": 1,
+    "other_identical": 8077,
+    "permitted_alpha_changes": 6942,
+    "protected": 2086,
+    "sidecars_identical": 6558,
+    "static16": 49519,
+    "timer_mask32": 6
+  },
+  "entries": 75402,
+  "in_game_tested": false,
+  "method": {
+    "carry": 17595,
+    "legacy": 3347,
+    "model": 44767,
+    "nearest": 1405,
+    "original": 210
+  },
+  "model_by_route": {
+    "gt5-block": 1854,
+    "gt5-item": 11098,
+    "new-block": 19198,
+    "new-item": 12617
+  },
+  "models": {
+    "gt5-block": "01287548e83c5a7957313427d6b0363a2400285ee2d4ee89d636ae4c1fd3a33e",
+    "gt5-item": "b1f4400d2a51a0a42e6cfec2f1a47c267de7011fda9fb3292538abca067fb6c5",
+    "new-block": "18454de99fc55ab330e2448f133a345639a1eee233e2c3a63c55bb61dbb60aae",
+    "new-item": "2bff701440e4811c4d94241dfe91357d1994c3b2b58026b6fb7c35d25cbaffdd"
+  },
+  "pack": "Modernity-GTNH-PixelLift-V9-Beta1-2x.zip",
+  "png_paths": 67324,
+  "protected_exceptions": [
+    "assets/dreamcraft/textures/blocks/blockPixieDust.png"
+  ],
+  "reason": {
+    "animation": 5632,
+    "aux_2x": 19,
+    "border_drift": 43,
+    "connected_texture": 1449,
+    "keep_bad_metadata": 55,
+    "keep_data": 1,
+    "keep_fixed_animation": 93,
+    "keep_font": 11,
+    "keep_transparent": 1925,
+    "keep_unreadable": 1,
+    "line_loss": 605,
+    "multi_channel_grid": 126,
+    "non16": 7069,
+    "pipe_guard": 722,
+    "projectred_mask32": 210,
+    "seam_guard": 170,
+    "silhouette": 1146,
+    "structure_drift": 491,
+    "symbol_2x": 166,
+    "ui_2x": 2623
+  },
+  "routes_sha256": "b929bc13611863c4aeee9b2cc6d0dde7d0473c91317e69d1517fed626de1d628",
+  "sha256": "de14ea7bd31f83b5959d12b9f2064da623d8dbbe9de7a1c495fe37cd12b04ef8",
+  "source_sha256": {
+    "Modernity-29x-2d265ed.zip": "af8cc4dee95ff99650d329e353abf10431c2fcf6d780d1124291c01d65f2b908",
+    "Modernity-GTNH-V8.1-V7.1-2x-c54c2ca0.zip": "2442ca877827424de4bcd9382f9d42410da628b68ee2785f2a1558611ea61615",
+    "PixelLift-GTNH-input.zip": "d0a1b489da2c8736d4dd7707fbf3dcb5ca0780cfc6bbe1340ed46b6f8c22bddd"
+  },
+  "version": "v9-beta1"
+}

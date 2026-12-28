@@ -24,3 +24,9 @@ routes.csv.gz 每行对应一个 PNG 路径。input_sha256 为输入文件摘要
 ## 反馈
 
 下载同一预发布下的离线页面与 ZIP。页面内置 80 组对照，加载 ZIP 可逐张查看其余成品。使用与复核流程见[反馈说明](../feedback/README.md)。
+
+附加 Java 检查使用 OpenJDK 21 的 ZipFile 与 ImageIO。以 GTNH 输入目录为准逐张读取编号遮罩并比较文件内容，防止导出漏项。
+
+```sh
+java -Djava.awt.headless=true code/v9/CheckProjectRed.java "$ZIP" "$SRC/PixelLift-GTNH-input.zip"
+```

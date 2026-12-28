@@ -28,12 +28,10 @@ def sample(records):
     take("计时门", 1, lambda n, r: n.endswith("integration/surface/TIME-0.png"))
     take("多孔管", 2, lambda n, r: "pipeQuadruple" in n and "gregtech/" in n)
     take("金属锭", 6, lambda n, r: "/ic2/" in n and "itemIngot" in n)
-    take(
-        "板杆粉",
-        5,
-        lambda n, r: re.search(r"/(plate|stick|dust|rod)[A-Z.][^/]*$", n)
-        and r["method"] == "model",
-    )
+    for form in ("ingot", "plate", "stick", "dust", "wireFine"):
+        n = f"assets/gregtech/textures/items/materialicons/METALLIC/{form}.png"
+        if n in records:
+            picked[n] = "GT 金属系列"
     take(
         "机器面板",
         5,
