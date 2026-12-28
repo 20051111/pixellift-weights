@@ -1,0 +1,2 @@
+id,reported_version,mod,case,severity,source,triage,expected,game_retest
+PR-001,hybrid-v8.1-v7.1-c54c2ca0,projectred,Timer,crash,user_report,C,210 numbered surface masks preserved at native 32x32,pending

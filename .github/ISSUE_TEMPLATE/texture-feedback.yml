@@ -1,0 +1,38 @@
+name: 材质包问题或改进
+description: 提交游戏内问题、对比反馈或人工修正
+title: "[V9 Beta1] "
+body:
+  - type: input
+    id: versions
+    attributes:
+      label: 资源包与游戏版本
+      placeholder: V9 Beta1、GTNH 版本和其他叠加的材质包
+    validations:
+      required: true
+  - type: input
+    id: texture
+    attributes:
+      label: 贴图路径或物品名
+      description: 可从 HTML 复制路径，也可写模组名、注册名、机器等级与朝向。
+    validations:
+      required: true
+  - type: dropdown
+    id: severity
+    attributes:
+      label: 影响程度
+      options: [轻微, 明显, 影响识别, 崩溃]
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: 如何复现，旧包表现如何，希望如何改进
+      description: 可附反馈 JSON、去除个人信息的截图或日志片段。如有人工修正，请单独附原始 32×32 PNG，说明作者与使用授权。
+    validations:
+      required: true
+  - type: checkboxes
+    id: consent
+    attributes:
+      label: 可选授权
+      options:
+        - label: 我有权提交相关内容，并同意经审核的修正或偏好用于 PixelLift 项目训练。

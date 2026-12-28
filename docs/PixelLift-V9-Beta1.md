@@ -20,3 +20,7 @@ routes.csv.gz 每行对应一个 PNG 路径。input_sha256 为输入文件摘要
 ## ProjectRed 计时门崩溃回归
 
 依据玩家提供的旧版 Timer 崩溃记录，integration/surface 下 120 张和 fabrication/surface 下 90 张编号遮罩改用原始 32×32 文件。method 为 original。这 210 张是逻辑输入，不能随材质包放大。无编号的 base、wirematte 等普通图层不在此规则中。校验要求所有编号图与 GTNH 输入逐字节一致，包括两组 TIME 各三张。安装后需要彻底退出游戏再启动，分别检查计时门、其他集成门、芯片及渲染恢复情况。离线检查不能代替上述实机回归。
+
+## 反馈
+
+下载同一预发布下的离线页面与 ZIP。页面内置 80 组对照，加载 ZIP 可逐张查看其余成品。使用与复核流程见[反馈说明](../feedback/README.md)。
