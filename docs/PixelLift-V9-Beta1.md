@@ -1,0 +1,18 @@
+# PixelLift V9 Beta 1 · 私有试用版
+
+本阶段只做推理。底包按 P0 清单冻结，Modernity 29x 优先，GTNH 缺失路径由输入归档补齐。历史混搭成品提供动画、GUI、特殊尺寸和保护资源。保留 pack_format 1 及 myctmlib 设置。复制 ZIP 到对应 GTNH 实例的 resourcepacks 文件夹，在资源包页面选用。请先停用同路径覆盖包，保留旧包以便切回。
+
+## 本地复现
+
+使用 Python 3.12、NumPy、Pillow、SciPy 和 CPU PyTorch。在仓库外设置 SRC、WORK、OUT 三个不同目录。将 reports/v9/p0/baseline.json 中列出的三个原始归档放在 SRC。不要在 Git 内保存素材、缓存、测试反馈或导出文件。
+
+```sh
+python code/v9/freeze_p0.py "$SRC" "$SRC/audit"
+python code/v9/p80_render.py "$SRC" "$WORK"
+python code/v9/p80_pack.py "$SRC" "$WORK" "$OUT"
+python code/v9/p80_verify.py "$SRC" "$OUT/Modernity-GTNH-PixelLift-V9-Beta1-2x.zip" "$WORK/routes.csv.gz" "$WORK/qa.json"
+```
+
+推理使用 P7.13 四路选型，Java 归入 new。静态 16×16 按输入像素、路线和透明轮廓权限复用计算。物品使用 P7.2，方块用 P7，两个 GT5 分支保留 V8.1。高风险结构、透明轮廓、接缝、管道多孔布局按规则回退至原混搭结果或最近邻。规则用于减少明显结构破坏，不能证明观感提升。保护项保留原有文件，包括 55 个元数据异常项目及 blockPixieDust.png。后者扩展名与实际编码不一致。
+
+routes.csv.gz 每行对应一个 PNG 路径。input_sha256 为输入文件摘要，output_sha256 指历史包，result_sha 为 Beta1。method 区分 model、nearest、legacy 和 carry。anchor 是复用预测的首个路径，chosen 对应实际选择。drift、edge_delta、delta_px 描述候选预测，发生回退时不能当作最终成品的指标。family 是 P0 的精确布局签名，不能代替训练隔离组。
