@@ -20,7 +20,7 @@ from p80_render import (
     EXTRA,
     ROOT,
 )
-from p80_pack import NAME, TAG, MULTI, decode, topology
+from p80_pack import MASK, NAME, TAG, MULTI, decode, topology
 
 
 def check(ok, n):
@@ -109,7 +109,18 @@ def verify(src, archive, routes, out):
                 check(method == "carry", n)
                 count["non_png_protected"] += 1
                 continue
-            mult = 1 if r["action"].startswith("keep") else 2
+            match = MASK.fullmatch(n)
+            if match:
+                check(
+                    method == "original"
+                    and data == extra.read(n)
+                    and r["width"] == r["height"] == "32",
+                    n,
+                )
+                count["mask32_" + match[1]] += 1
+                if "/TIME-" in n:
+                    count["timer_mask32"] += 1
+            mult = 1 if match or r["action"].startswith("keep") else 2
             with Image.open(io.BytesIO(data)) as im:
                 check(
                     im.format == "PNG"
@@ -123,7 +134,7 @@ def verify(src, archive, routes, out):
             if r["animated"] == "1":
                 count["animations_carried"] += 1
             if not eligible(r):
-                check(method == "carry", n)
+                check(method == ("original" if match else "carry"), n)
                 continue
             check(method in ("model", "legacy", "nearest"), n)
             count["static16"] += 1
@@ -150,7 +161,10 @@ def verify(src, archive, routes, out):
         check(
             count["static16"] == sum(BASE["static16_model"].values())
             and count["animations_carried"] == BASE["metadata_animation"]
-            and count["doubled"] == BASE["size"]["double"],
+            and count["mask32_integration"] == 120
+            and count["mask32_fabrication"] == 90
+            and count["timer_mask32"] == 6
+            and count["doubled"] + 210 == BASE["size"]["double"],
             "coverage",
         )
         report.update(

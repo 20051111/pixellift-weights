@@ -16,3 +16,7 @@ python code/v9/p80_verify.py "$SRC" "$OUT/Modernity-GTNH-PixelLift-V9-Beta1-2x.z
 推理使用 P7.13 四路选型，Java 归入 new。静态 16×16 按输入像素、路线和透明轮廓权限复用计算。物品使用 P7.2，方块用 P7，两个 GT5 分支保留 V8.1。高风险结构、透明轮廓、接缝、管道多孔布局按规则回退至原混搭结果或最近邻。规则用于减少明显结构破坏，不能证明观感提升。保护项保留原有文件，包括 55 个元数据异常项目及 blockPixieDust.png。后者扩展名与实际编码不一致。
 
 routes.csv.gz 每行对应一个 PNG 路径。input_sha256 为输入文件摘要，output_sha256 指历史包，result_sha 为 Beta1。method 区分 model、nearest、legacy 和 carry。anchor 是复用预测的首个路径，chosen 对应实际选择。drift、edge_delta、delta_px 描述候选预测，发生回退时不能当作最终成品的指标。family 是 P0 的精确布局签名，不能代替训练隔离组。
+
+## ProjectRed 计时门崩溃回归
+
+依据玩家提供的旧版 Timer 崩溃记录，integration/surface 下 120 张和 fabrication/surface 下 90 张编号遮罩改用原始 32×32 文件。method 为 original。这 210 张是逻辑输入，不能随材质包放大。无编号的 base、wirematte 等普通图层不在此规则中。校验要求所有编号图与 GTNH 输入逐字节一致，包括两组 TIME 各三张。安装后需要彻底退出游戏再启动，分别检查计时门、其他集成门、芯片及渲染恢复情况。离线检查不能代替上述实机回归。

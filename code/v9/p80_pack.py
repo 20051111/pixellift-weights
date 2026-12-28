@@ -143,6 +143,7 @@ def prepare(src, work, rows, wait):
             rr = [r for r in rows if eligible(r) and route(r) == rt]
             assert paths == [r["path"] for r in rr]
             choices = Counter()
+            first = np.maximum.accumulate(ids)
             with zipfile.ZipFile(work / (rt + ".zip"), "w") as spool:
                 for r, i in zip(rr, ids):
                     n = r["path"]
@@ -167,16 +168,19 @@ def prepare(src, work, rows, wait):
                             else ("NN2" if kind == "nearest" else "old/" + r["inferred"])
                         ),
                         result_sha=sha(raw),
-                        anchor=(
-                            paths[int(np.searchsorted(np.maximum.accumulate(ids), i))]
-                            if kind == "model"
-                            else ""
-                        ),
+                        anchor=(paths[int(np.searchsorted(first, i))] if kind == "model" else ""),
                     )
                     spool.writestr(n, raw)
             print(rt, len(rr), choices, flush=True)
     for z in zs.values():
         z.close()
+
+
+# ProjectRed uses numbered surface bitmaps as 32x32 logic masks.
+# The unnumbered base and wirematte sprites are ordinary artwork.
+MASK = re.compile(
+    r"assets/projectred/textures/blocks/(integration|fabrication)/surface/(?:[^/]+/)?[^/]+-[0-9]+[.]png"
+)
 
 
 def pack(src, work, out, wait):
@@ -186,10 +190,26 @@ def pack(src, work, out, wait):
     meta = {r["path"]: r for r in rows}
     tmp = work / (NAME + ".part")
     parts = {rt: zipfile.ZipFile(work / (rt + ".zip")) for rt in MODELS}
-    with zipfile.ZipFile(src / OLD) as old, zipfile.ZipFile(tmp, "w", allowZip64=True) as dest:
+    with zipfile.ZipFile(src / EXTRA) as original, zipfile.ZipFile(
+        src / OLD
+    ) as old, zipfile.ZipFile(tmp, "w", allowZip64=True) as dest:
         for n in old.namelist():
             r = meta.get(n)
-            if r and eligible(r):
+            if MASK.fullmatch(n):
+                raw = original.read(n)
+                if (
+                    r["source"] != "GTNH"
+                    or sha(raw) != r["input_sha256"]
+                    or decode(raw).shape != (32, 32, 4)
+                ):
+                    raise ValueError(n)
+                r.update(
+                    method="original",
+                    reason="projectred_mask32",
+                    chosen="GTNH",
+                    result_sha=sha(raw),
+                )
+            elif r and eligible(r):
                 raw = parts[route(r)].read(n)
             else:
                 raw = old.read(n)
